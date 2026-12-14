@@ -2,6 +2,7 @@
   Zcash Community Forum RFC — Ready to Post
   Target: https://forum.zcashcommunity.com/ (Category: Technology or Grants)
   Tags: frost, pczt, orchard, hardware-wallet, zcg
+  Attachments: docs/assets/pcb_review_3panel.png, docs/assets/stage0_terminal_demo.gif
 -->
 
 # [RFC] Air-gapped QR Orchard FROST 2-of-3 hardware signer (STM32U585 + TROPIC01 / OPTIGA Trust M)

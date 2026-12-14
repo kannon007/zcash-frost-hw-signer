@@ -11,6 +11,14 @@ Built on **`STM32U585VIT6`** (LQFP100, ARM Cortex-M33, TrustZone-M, hardware `TA
 
 ---
 
+## Stage-0 Live Proof (QEMU Cortex-M33 + 0-DRC 4-Layer PCB)
+
+![Bare-metal ARM Cortex-M33 QEMU 6/6 and 2-of-3 Orchard FROST ceremony with 33% optical QR frame loss](./docs/assets/stage0_terminal_demo.gif)
+
+![4-Layer PCB 3-panel review: Top, Bottom, and All 4 Layers with 0 DRC violations](./docs/assets/pcb_review_3panel.png)
+
+---
+
 ## System Architecture
 
 ```mermaid
@@ -116,6 +124,7 @@ zcash-frost-hw-signer/
 │   ├── enclosure/                     # Parametric OpenSCAD 2-piece enclosure, STLs & extreme-tolerance stackup analysis
 │   └── scripts/verify_hardware.py     # Automated 145-check pinmux, copper DRC, BOM & 1.72mm/+0.10mm enclosure verifier
 └── docs/
+    ├── assets/                        # High-res 3-panel 0-DRC PCB review render & live QEMU/CLI terminal demo GIF
     ├── ZCG_GRANT_PROPOSAL.md          # Stage-1 ($26,500 / 13-week) ZCG grant proposal & Stage-2 roadmap
     ├── FORUM_RFC_POST.md              # Ready-to-post English Zcash Community Forum RFC for pre-grant ecosystem review
     ├── EVT0_ORDER_AND_BRINGUP_GUIDE.md # Bilingual JLCPCB EVT-0 ordering checklist, Route A/B DNP split & 8-step bring-up SOP
