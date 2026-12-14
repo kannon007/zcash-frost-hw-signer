@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "place_P3",
+    "doc": "3d41b1c8d6f3cfca"
+  },
+  "defaults": {
+    "timeoutSec": 60,
+    "retry": 1,
+    "continueOnError": false
+  },
+  "steps": [
+    {
+      "id": "move_TP_SWD_3V3",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "55e82c2619ddc836",
+        "patch": {
+          "x": 640,
+          "y": 320
+        }
+      }
+    },
+    {
+      "id": "save_P3",
+      "action": "schematic.save",
+      "payload": {},
+      "assert": {
+        "$.saved": "true"
+      }
+    }
+  ]
+}

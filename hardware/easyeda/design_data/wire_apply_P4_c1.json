@@ -1,0 +1,170 @@
+{
+  "ok": true,
+  "succeeded": [
+    "C33:2",
+    "C34:1",
+    "C34:2"
+  ],
+  "connections": [
+    {
+      "pin": "C33:2",
+      "net": "GND",
+      "kind": "gnd",
+      "pinX": 860,
+      "pinY": 270,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 880,
+          "y": 270
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010501.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "aff58280c2188c91",
+      "flagPrimitiveId": "e45fe78f049ae967",
+      "state": "new"
+    },
+    {
+      "pin": "C34:1",
+      "net": "BTN_OK",
+      "kind": "net_port_bi",
+      "pinX": 930,
+      "pinY": 270,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 910,
+          "y": 270
+        },
+        "score": 11981.8,
+        "reasons": [
+          {
+            "cost": 10000,
+            "desc": "label overlaps a part bbox"
+          },
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "label lies on an existing wire"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000001492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000000151.8,
+          "reason": "label enters title-block keep-out (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "d2276210bdf80e2c",
+      "flagPrimitiveId": "ef9ed1aab9147e0d",
+      "warning": "落点带痕(score=11982):label overlaps a part bbox; label collides with an existing flag/port/label; label lies on an existing wire —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "C34:2",
+      "net": "GND",
+      "kind": "gnd",
+      "pinX": 970,
+      "pinY": 270,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 990,
+          "y": 270
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010501.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "c65726a59d2e7601",
+      "flagPrimitiveId": "8fd6c74101c9c1ff",
+      "state": "new"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "projectName": "zcash-frost-hw-signer",
+  "projectUuid": "8ade4154f255403ca156fa041575152c",
+  "boardName": "Board1",
+  "schematic": {
+    "name": "Schematic1",
+    "uuid": "c63136ecb69e6266",
+    "pages": [
+      { "name": "P1", "title": "Power_USBC", "uuid": "a2046e3e9535cad7" },
+      { "name": "P2", "title": "MCU_Core_Clocks", "uuid": "a70277a4c63a8fb1" },
+      { "name": "P3", "title": "SE_Tamper_Debug", "uuid": "3d41b1c8d6f3cfca" },
+      { "name": "P4", "title": "Camera_LCD_UI", "uuid": "d918b052723824a3" }
+    ]
+  },
+  "pcb": {
+    "name": "PCB1",
+    "uuid": "031ddce73bf3cd5e"
+  },
+  "libraries": {
+    "systemLibraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "projectLibraryUuid": "project"
+  },
+  "environment": {
+    "cliVersion": "v1.26.0",
+    "daemonVersion": "v1.26.0",
+    "connectorVersion": "1.26.0",
+    "easyedaHostVersion": "4.1.128",
+    "hostKind": "browser",
+    "hostCompatibility": "ok",
+    "versionGateVerdict": "ok"
+  }
+}

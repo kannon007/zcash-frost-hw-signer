@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "U1:94",
+      "kind": "net_port_bi",
+      "net": "BOOT0"
+    },
+    {
+      "pin": "U1:99",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:100",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "D3:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "D3:3",
+      "kind": "power",
+      "net": "VBAT_RET"
+    },
+    {
+      "pin": "D3:2",
+      "kind": "net_port_bi",
+      "net": "VBAT_CAP_OPT"
+    },
+    {
+      "pin": "FB1:2",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "FB1:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "Y1:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Y1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Y1:1",
+      "kind": "net_port_bi",
+      "net": "OSC_IN"
+    },
+    {
+      "pin": "Y1:3",
+      "kind": "net_port_bi",
+      "net": "OSC_OUT"
+    },
+    {
+      "pin": "Y2:1",
+      "kind": "net_port_bi",
+      "net": "OSC32_IN"
+    },
+    {
+      "pin": "Y2:2",
+      "kind": "net_port_bi",
+      "net": "OSC32_OUT"
+    },
+    {
+      "pin": "R4:2",
+      "kind": "power",
+      "net": "3V3"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

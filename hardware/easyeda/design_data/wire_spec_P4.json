@@ -1,0 +1,480 @@
+{
+  "connections": [
+    {
+      "pin": "J2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J2:3",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SDA"
+    },
+    {
+      "pin": "J2:4",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "J2:5",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SCL"
+    },
+    {
+      "pin": "J2:6",
+      "kind": "net_port_bi",
+      "net": "CAM_RST_N"
+    },
+    {
+      "pin": "J2:7",
+      "kind": "net_port_bi",
+      "net": "CAM_VSYNC"
+    },
+    {
+      "pin": "J2:8",
+      "kind": "net_port_bi",
+      "net": "CAM_PWDN"
+    },
+    {
+      "pin": "J2:9",
+      "kind": "net_port_bi",
+      "net": "CAM_HSYNC"
+    },
+    {
+      "pin": "J2:10",
+      "kind": "power",
+      "net": "1V5_CAM"
+    },
+    {
+      "pin": "J2:11",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "J2:12",
+      "kind": "net_port_bi",
+      "net": "CAM_D7"
+    },
+    {
+      "pin": "J2:13",
+      "kind": "net_port_bi",
+      "net": "CAM_XCLK_FPC"
+    },
+    {
+      "pin": "J2:14",
+      "kind": "net_port_bi",
+      "net": "CAM_D6"
+    },
+    {
+      "pin": "J2:15",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J2:16",
+      "kind": "net_port_bi",
+      "net": "CAM_D5"
+    },
+    {
+      "pin": "J2:17",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK_FPC"
+    },
+    {
+      "pin": "J2:18",
+      "kind": "net_port_bi",
+      "net": "CAM_D4"
+    },
+    {
+      "pin": "J2:19",
+      "kind": "net_port_bi",
+      "net": "CAM_D3"
+    },
+    {
+      "pin": "J2:20",
+      "kind": "net_port_bi",
+      "net": "CAM_D0"
+    },
+    {
+      "pin": "J2:21",
+      "kind": "net_port_bi",
+      "net": "CAM_D2"
+    },
+    {
+      "pin": "J2:22",
+      "kind": "net_port_bi",
+      "net": "CAM_D1"
+    },
+    {
+      "pin": "J2:25",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J2:26",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J3:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J3:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "J3:3",
+      "kind": "net_port_bi",
+      "net": "LCD_SCK_HDR"
+    },
+    {
+      "pin": "J3:4",
+      "kind": "net_port_bi",
+      "net": "LCD_MOSI"
+    },
+    {
+      "pin": "J3:5",
+      "kind": "net_port_bi",
+      "net": "LCD_RST_N"
+    },
+    {
+      "pin": "J3:6",
+      "kind": "net_port_bi",
+      "net": "LCD_DC"
+    },
+    {
+      "pin": "J3:7",
+      "kind": "net_port_bi",
+      "net": "LCD_CS_N"
+    },
+    {
+      "pin": "J3:8",
+      "kind": "net_port_bi",
+      "net": "LCD_BL_PWM"
+    },
+    {
+      "pin": "SW1:2",
+      "kind": "net_port_bi",
+      "net": "BTN_UP"
+    },
+    {
+      "pin": "SW1:1",
+      "kind": "net_port_bi",
+      "net": "BTN_UP"
+    },
+    {
+      "pin": "SW1:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW1:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW2:2",
+      "kind": "net_port_bi",
+      "net": "BTN_DOWN"
+    },
+    {
+      "pin": "SW2:1",
+      "kind": "net_port_bi",
+      "net": "BTN_DOWN"
+    },
+    {
+      "pin": "SW2:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW2:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW3:2",
+      "kind": "net_port_bi",
+      "net": "BTN_LEFT"
+    },
+    {
+      "pin": "SW3:1",
+      "kind": "net_port_bi",
+      "net": "BTN_LEFT"
+    },
+    {
+      "pin": "SW3:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW3:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW4:2",
+      "kind": "net_port_bi",
+      "net": "BTN_RIGHT"
+    },
+    {
+      "pin": "SW4:1",
+      "kind": "net_port_bi",
+      "net": "BTN_RIGHT"
+    },
+    {
+      "pin": "SW4:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW4:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW5:2",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "SW5:1",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "SW5:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW5:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "LED1:2",
+      "kind": "net_port_bi",
+      "net": "LED_G_A"
+    },
+    {
+      "pin": "LED1:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "LED2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "LED2:1",
+      "kind": "net_port_bi",
+      "net": "LED_R_A"
+    },
+    {
+      "pin": "R8:2",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "R8:1",
+      "kind": "net_port_bi",
+      "net": "CAM_RST_N"
+    },
+    {
+      "pin": "R9:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R9:1",
+      "kind": "net_port_bi",
+      "net": "CAM_PWDN"
+    },
+    {
+      "pin": "R10:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R10:1",
+      "kind": "net_port_bi",
+      "net": "LCD_RST_N"
+    },
+    {
+      "pin": "R11:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R11:1",
+      "kind": "net_port_bi",
+      "net": "LCD_CS_N"
+    },
+    {
+      "pin": "R14:2",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "R14:1",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SDA"
+    },
+    {
+      "pin": "R15:2",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "R15:1",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SCL"
+    },
+    {
+      "pin": "R16:2",
+      "kind": "net_port_bi",
+      "net": "LED_G_A"
+    },
+    {
+      "pin": "R16:1",
+      "kind": "net_port_bi",
+      "net": "LED_STATUS_G"
+    },
+    {
+      "pin": "R17:2",
+      "kind": "net_port_bi",
+      "net": "LED_R_A"
+    },
+    {
+      "pin": "R17:1",
+      "kind": "net_port_bi",
+      "net": "LED_TAMPER_R"
+    },
+    {
+      "pin": "R20:2",
+      "kind": "net_port_bi",
+      "net": "CAM_XCLK_FPC"
+    },
+    {
+      "pin": "R20:1",
+      "kind": "net_port_bi",
+      "net": "CAM_XCLK"
+    },
+    {
+      "pin": "R21:2",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK_FPC"
+    },
+    {
+      "pin": "R21:1",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK"
+    },
+    {
+      "pin": "R22:2",
+      "kind": "net_port_bi",
+      "net": "LCD_SCK_HDR"
+    },
+    {
+      "pin": "R22:1",
+      "kind": "net_port_bi",
+      "net": "LCD_SCK"
+    },
+    {
+      "pin": "R23:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R23:1",
+      "kind": "net_port_bi",
+      "net": "LCD_BL_PWM"
+    },
+    {
+      "pin": "C19:1",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "C19:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C29:1",
+      "kind": "power",
+      "net": "1V5_CAM"
+    },
+    {
+      "pin": "C29:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C30:1",
+      "kind": "net_port_bi",
+      "net": "BTN_UP"
+    },
+    {
+      "pin": "C30:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C31:1",
+      "kind": "net_port_bi",
+      "net": "BTN_DOWN"
+    },
+    {
+      "pin": "C31:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C32:1",
+      "kind": "net_port_bi",
+      "net": "BTN_LEFT"
+    },
+    {
+      "pin": "C32:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C33:1",
+      "kind": "net_port_bi",
+      "net": "BTN_RIGHT"
+    },
+    {
+      "pin": "C33:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C34:1",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "C34:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

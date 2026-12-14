@@ -1,0 +1,147 @@
+{
+  "pages": {
+    "P1": {
+      "uuid": "a2046e3e9535cad7",
+      "saved": true,
+      "reloadRc": 0,
+      "parts": 25,
+      "flags": 59,
+      "pinsConnected": 60,
+      "pinsNc": 9,
+      "pinsFloating": [],
+      "checkRc": 0,
+      "checkBySeverity": {
+        "warn": 10
+      },
+      "checkByRule": {
+        "marker-overlap": 8,
+        "missing-partition": 1,
+        "missing-titleblock": 1
+      },
+      "bridgeRc": 0,
+      "bridgeSummary": {
+        "raw": "sch bridge-check: 0 problem tree(s) — 0 wire-bridge(s) (real short), 0 orphan-stub(s) (dangling stub), 0 orphan-flag(s) (flag on no wire), 0 orphan-tree(s) (tree touching no pin) across 59 wire tree(s)\n✓ no bridges or orphans"
+      },
+      "drcRc": 0,
+      "drcResult": {
+        "raw": "sch drc: 2 reported violation(s) — 0 fatal, 0 error, 2 warn, 0 info\n  WARN   SHOWDANDLING  \n  WARN   SHOWDANDLING  \n✓ Native DRC passed — 2 reported item(s) remain advisory in this mode"
+      },
+      "layoutLintRc": 0,
+      "snapshotExported": true
+    },
+    "P2": {
+      "uuid": "a70277a4c63a8fb1",
+      "saved": true,
+      "reloadRc": 0,
+      "parts": 23,
+      "flags": 114,
+      "pinsConnected": 115,
+      "pinsNc": 32,
+      "pinsFloating": [],
+      "checkRc": 0,
+      "checkBySeverity": {
+        "warn": 12
+      },
+      "checkByRule": {
+        "marker-overlap": 7,
+        "designator-overlap": 3,
+        "missing-partition": 1,
+        "missing-titleblock": 1
+      },
+      "bridgeRc": 0,
+      "bridgeSummary": {
+        "raw": "sch bridge-check: 0 problem tree(s) — 0 wire-bridge(s) (real short), 0 orphan-stub(s) (dangling stub), 0 orphan-flag(s) (flag on no wire), 0 orphan-tree(s) (tree touching no pin) across 115 wire tree(s)\n✓ no bridges or orphans"
+      },
+      "drcRc": 0,
+      "drcResult": {
+        "raw": "sch drc: 2 reported violation(s) — 0 fatal, 0 error, 2 warn, 0 info\n  WARN   SHOWDANDLING  \n  WARN   SHOWDANDLING  \n✓ Native DRC passed — 2 reported item(s) remain advisory in this mode"
+      },
+      "layoutLintRc": 0,
+      "snapshotExported": true
+    },
+    "P3": {
+      "uuid": "3d41b1c8d6f3cfca",
+      "saved": true,
+      "reloadRc": 0,
+      "parts": 23,
+      "flags": 55,
+      "pinsConnected": 55,
+      "pinsNc": 25,
+      "pinsFloating": [],
+      "checkRc": 0,
+      "checkBySeverity": {
+        "warn": 9
+      },
+      "checkByRule": {
+        "marker-overlap": 5,
+        "designator-overlap": 2,
+        "missing-partition": 1,
+        "missing-titleblock": 1
+      },
+      "bridgeRc": 0,
+      "bridgeSummary": {
+        "raw": "sch bridge-check: 0 problem tree(s) — 0 wire-bridge(s) (real short), 0 orphan-stub(s) (dangling stub), 0 orphan-flag(s) (flag on no wire), 0 orphan-tree(s) (tree touching no pin) across 55 wire tree(s)\n✓ no bridges or orphans"
+      },
+      "drcRc": 0,
+      "drcResult": {
+        "raw": "sch drc: 2 reported violation(s) — 0 fatal, 0 error, 2 warn, 0 info\n  WARN   SHOWDANDLING  \n  WARN   SHOWDANDLING  \n✓ Native DRC passed — 2 reported item(s) remain advisory in this mode"
+      },
+      "layoutLintRc": 0,
+      "snapshotExported": true
+    },
+    "P4": {
+      "uuid": "d918b052723824a3",
+      "saved": true,
+      "reloadRc": 0,
+      "parts": 28,
+      "flags": 92,
+      "pinsConnected": 93,
+      "pinsNc": 3,
+      "pinsFloating": [],
+      "checkRc": 0,
+      "checkBySeverity": {
+        "warn": 43
+      },
+      "checkByRule": {
+        "marker-overlap": 32,
+        "designator-overlap": 9,
+        "missing-partition": 1,
+        "missing-titleblock": 1
+      },
+      "bridgeRc": 0,
+      "bridgeSummary": {
+        "raw": "sch bridge-check: 0 problem tree(s) — 0 wire-bridge(s) (real short), 0 orphan-stub(s) (dangling stub), 0 orphan-flag(s) (flag on no wire), 0 orphan-tree(s) (tree touching no pin) across 93 wire tree(s)\n✓ no bridges or orphans"
+      },
+      "drcRc": 0,
+      "drcResult": {
+        "raw": "sch drc: 2 reported violation(s) — 0 fatal, 0 error, 2 warn, 0 info\n  WARN   SHOWDANDLING  \n  WARN   SHOWDANDLING  \n✓ Native DRC passed — 2 reported item(s) remain advisory in this mode"
+      },
+      "layoutLintRc": 0,
+      "snapshotExported": true
+    }
+  },
+  "parity": {
+    "totalParts": 99,
+    "totalPins": 392,
+    "expectedNetCount": 73,
+    "liveNetCount": 73,
+    "missingNets": [],
+    "extraNets": [],
+    "wrongNetPins": [],
+    "missingNcPins": [],
+    "unexpectedNetOnNcPins": [],
+    "invariants": {
+      "usbc_data_airgap_nc": true,
+      "mcu_pa11_pa12_airgap_nc": true,
+      "r6_tied_to_se_3v3": true,
+      "q2_highside_se_switch": true,
+      "q1_reverse_polarity_pmos": true,
+      "led1_led2_polarity": true,
+      "sw6_tamper_pairs": true
+    },
+    "allPassed": true
+  },
+  "crossPageNets": {
+    "raw": "sch nets — 73 张网(**全工程,跨页**)\n\n  ⚠ 单引脚网 \"VBAT_CAP_OPT\" —— 只挂着 D3,那个引脚什么也没接上\n  ⚠ 单引脚网 \"VBAT_EXT_DNP\" —— 只挂着 D_BAT_DNP,那个引脚什么也没接上"
+  }
+}

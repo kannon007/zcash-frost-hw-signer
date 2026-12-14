@@ -1,0 +1,315 @@
+{
+  "connections": [
+    {
+      "pin": "R1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R1:1",
+      "kind": "net_port_bi",
+      "net": "USB_CC1"
+    },
+    {
+      "pin": "J1:A1B12",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:A4B9",
+      "kind": "power",
+      "net": "VBUS_RAW"
+    },
+    {
+      "pin": "J1:A5",
+      "kind": "net_port_bi",
+      "net": "USB_CC1"
+    },
+    {
+      "pin": "J1:B5",
+      "kind": "net_port_bi",
+      "net": "USB_CC2"
+    },
+    {
+      "pin": "J1:B4A9",
+      "kind": "power",
+      "net": "VBUS_RAW"
+    },
+    {
+      "pin": "J1:B1A12",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "F1:2",
+      "kind": "power",
+      "net": "VBUS_FUSED"
+    },
+    {
+      "pin": "F1:1",
+      "kind": "power",
+      "net": "VBUS_RAW"
+    },
+    {
+      "pin": "D1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D1:1",
+      "kind": "power",
+      "net": "VBUS_FUSED"
+    },
+    {
+      "pin": "Q1:3",
+      "kind": "power",
+      "net": "VBUS_FUSED"
+    },
+    {
+      "pin": "Q1:1",
+      "kind": "net_port_bi",
+      "net": "VBUS_GATE"
+    },
+    {
+      "pin": "Q1:2",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "D2:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "D2:2",
+      "kind": "net_port_bi",
+      "net": "VBUS_GATE"
+    },
+    {
+      "pin": "D_BAT_DNP:2",
+      "kind": "net_port_bi",
+      "net": "VBAT_EXT_DNP"
+    },
+    {
+      "pin": "D_BAT_DNP:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "U2:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "U2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U2:3",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "U2:5",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U3:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "U3:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U3:3",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "U3:5",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "U4:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U4:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U4:3",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U4:5",
+      "kind": "power",
+      "net": "1V5_CAM"
+    },
+    {
+      "pin": "R2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R2:1",
+      "kind": "net_port_bi",
+      "net": "USB_CC2"
+    },
+    {
+      "pin": "R3:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R3:1",
+      "kind": "net_port_bi",
+      "net": "VBUS_GATE"
+    },
+    {
+      "pin": "C1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C1:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "C2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C2:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C3:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C3:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "C4:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C4:1",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "C5:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C5:1",
+      "kind": "power",
+      "net": "1V5_CAM"
+    },
+    {
+      "pin": "C6:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C6:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C7:1",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "C7:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C23:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C23:1",
+      "kind": "power",
+      "net": "1V5_CAM"
+    },
+    {
+      "pin": "TP_5V:1",
+      "kind": "power",
+      "net": "5V_PROT"
+    },
+    {
+      "pin": "TP_3V3:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "TP_2V8:1",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "TP_1V5:1",
+      "kind": "power",
+      "net": "1V5_CAM"
+    },
+    {
+      "pin": "TP_GND:1",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

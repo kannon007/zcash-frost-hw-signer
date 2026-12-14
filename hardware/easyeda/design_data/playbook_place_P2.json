@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "place_P2",
+    "doc": "a70277a4c63a8fb1"
+  },
+  "defaults": {
+    "timeoutSec": 60,
+    "retry": 1,
+    "continueOnError": false
+  },
+  "steps": [
+    {
+      "id": "move_R4",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "398ae68f0fb18fe2",
+        "patch": {
+          "x": 160,
+          "y": 130
+        }
+      }
+    },
+    {
+      "id": "move_R5",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "fd12b1f7b5e8071c",
+        "patch": {
+          "x": 380,
+          "y": 130
+        }
+      }
+    },
+    {
+      "id": "move_C16",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "d87a470a8acce997",
+        "patch": {
+          "x": 270,
+          "y": 130
+        }
+      }
+    },
+    {
+      "id": "save_P2",
+      "action": "schematic.save",
+      "payload": {},
+      "assert": {
+        "$.saved": "true"
+      }
+    }
+  ]
+}

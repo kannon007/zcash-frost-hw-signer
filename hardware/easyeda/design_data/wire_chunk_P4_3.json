@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "J3:8",
+      "kind": "net_port_bi",
+      "net": "LCD_BL_PWM"
+    },
+    {
+      "pin": "SW1:2",
+      "kind": "net_port_bi",
+      "net": "BTN_UP"
+    },
+    {
+      "pin": "SW1:1",
+      "kind": "net_port_bi",
+      "net": "BTN_UP"
+    },
+    {
+      "pin": "SW1:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW1:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW2:2",
+      "kind": "net_port_bi",
+      "net": "BTN_DOWN"
+    },
+    {
+      "pin": "SW2:1",
+      "kind": "net_port_bi",
+      "net": "BTN_DOWN"
+    },
+    {
+      "pin": "SW2:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW2:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW3:2",
+      "kind": "net_port_bi",
+      "net": "BTN_LEFT"
+    },
+    {
+      "pin": "SW3:1",
+      "kind": "net_port_bi",
+      "net": "BTN_LEFT"
+    },
+    {
+      "pin": "SW3:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW3:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW4:2",
+      "kind": "net_port_bi",
+      "net": "BTN_RIGHT"
+    },
+    {
+      "pin": "SW4:1",
+      "kind": "net_port_bi",
+      "net": "BTN_RIGHT"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "SW4:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW4:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW5:2",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "SW5:1",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "SW5:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW5:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "LED1:2",
+      "kind": "net_port_bi",
+      "net": "LED_G_A"
+    },
+    {
+      "pin": "LED1:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "LED2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "LED2:1",
+      "kind": "net_port_bi",
+      "net": "LED_R_A"
+    },
+    {
+      "pin": "R8:2",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "R8:1",
+      "kind": "net_port_bi",
+      "net": "CAM_RST_N"
+    },
+    {
+      "pin": "R9:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R9:1",
+      "kind": "net_port_bi",
+      "net": "CAM_PWDN"
+    },
+    {
+      "pin": "R10:2",
+      "kind": "power",
+      "net": "3V3"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

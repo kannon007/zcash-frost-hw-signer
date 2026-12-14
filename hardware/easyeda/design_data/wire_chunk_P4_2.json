@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "J2:17",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK_FPC"
+    },
+    {
+      "pin": "J2:18",
+      "kind": "net_port_bi",
+      "net": "CAM_D4"
+    },
+    {
+      "pin": "J2:19",
+      "kind": "net_port_bi",
+      "net": "CAM_D3"
+    },
+    {
+      "pin": "J2:20",
+      "kind": "net_port_bi",
+      "net": "CAM_D0"
+    },
+    {
+      "pin": "J2:21",
+      "kind": "net_port_bi",
+      "net": "CAM_D2"
+    },
+    {
+      "pin": "J2:22",
+      "kind": "net_port_bi",
+      "net": "CAM_D1"
+    },
+    {
+      "pin": "J2:25",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J2:26",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J3:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J3:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "J3:3",
+      "kind": "net_port_bi",
+      "net": "LCD_SCK_HDR"
+    },
+    {
+      "pin": "J3:4",
+      "kind": "net_port_bi",
+      "net": "LCD_MOSI"
+    },
+    {
+      "pin": "J3:5",
+      "kind": "net_port_bi",
+      "net": "LCD_RST_N"
+    },
+    {
+      "pin": "J3:6",
+      "kind": "net_port_bi",
+      "net": "LCD_DC"
+    },
+    {
+      "pin": "J3:7",
+      "kind": "net_port_bi",
+      "net": "LCD_CS_N"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

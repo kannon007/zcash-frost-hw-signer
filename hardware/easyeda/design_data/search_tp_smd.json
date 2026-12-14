@@ -1,0 +1,124 @@
+﻿{
+  "id": "req_49",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-13T08:31:54.9621023Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_14P-P2.54-R2-C7-D2.0-S2.54",
+        "lcsc": "C9900000617",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "POGO PIN 顶针组合(长)",
+        "name": "POGO PIN 顶针组合(长)",
+        "score": 2,
+        "symbolName": "POGO PIN 顶针组合(长)",
+        "uuid": "005a56ee69064cbb85d29a204416d0c2"
+      },
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_MYTESTPIN3.7-2P",
+        "lcsc": "C9900008055",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "MYTESTPIN3.7-2P",
+        "name": "MYTESTPIN3.7-2P",
+        "score": 2,
+        "symbolName": "MYTESTPIN3.7-2P",
+        "uuid": "24d6649d9bbb4b4883edc937eed1a7e7"
+      },
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_CM1024_11_3P3V",
+        "lcsc": "C9900018486",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "CM1024_11_3P3V",
+        "name": "CM1024_11_3P3V",
+        "score": 2,
+        "symbolName": "CM1024_11_3P3V",
+        "uuid": "5fcec45ef90347ecb9d6f37a59f13ef4"
+      },
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_ECT818000906",
+        "lcsc": "C495009",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "ECT(电连)",
+        "manufacturerId": "ECT818000906",
+        "name": "ECT818000906",
+        "score": 2,
+        "symbolName": "ECT818000906",
+        "uuid": "dfe05bc4f0ed436bba8e73ba37edf2dd"
+      },
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_RCTCTE",
+        "lcsc": "C9900013792",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "RCTCTE",
+        "name": "RCTCTE_C9900013792",
+        "score": 2,
+        "symbolName": "RCTCTE_C9900013792",
+        "uuid": "2e849651741345348e98cd474403731a"
+      },
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_120220-0206",
+        "lcsc": "C3308718",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "ITT CANNON",
+        "manufacturerId": "120220-0206",
+        "name": "120220-0206",
+        "score": 2,
+        "symbolName": "120220-0206",
+        "uuid": "8de66dd2b9004e9f81f5dd8b48e81f8d"
+      },
+      {
+        "description": "",
+        "footprintName": "TESTPOINT-SMD_L4.0-W3.0",
+        "lcsc": "C9900022621",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "0R/250V/35A/黄铜镀锡/QM1-40X3X3",
+        "name": "0R/250V/35A/黄铜镀锡/QM1-40X3X3",
+        "score": 2,
+        "symbolName": "0R/250V/35A/黄铜镀锡/QM1-40X3X3",
+        "uuid": "15a1bab0f7344a07b69f40f5192983ce"
+      },
+      {
+        "description": "天线弹片 BW0034AG-L3.5W0.9H1.5  长3.5mm宽0.9mm高1.5mm",
+        "footprintName": "TESTPOINT-SMD_L3.4-W0.9_BW0033AG",
+        "lcsc": "C2826533",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "BAT WIRELESS(蝙蝠无线)",
+        "manufacturerId": "BW0034AG-L3.5W0.9H1.5",
+        "name": "BW0034AG-L3.5W0.9H1.5",
+        "score": 2,
+        "symbolName": "BW0034AG-L3.5W0.9H1.5",
+        "uuid": "1ac97173ec744531b3605160d55dcbdf"
+      }
+    ],
+    "count": 8,
+    "query": "TESTPOINT-SMD"
+  },
+  "context": {
+    "projectUuid": "e6f1a900829a891aac572fdc79c13d71aca7e065eeaad4401bf07ebbb165bec9",
+    "projectName": "zcash-frost-hw-signer"
+  },
+  "seq": 31,
+  "seqAbandoned": 7,
+  "abandonedIds": [
+    "req_2",
+    "req_5",
+    "req_9",
+    "req_12",
+    "req_14",
+    "req_27",
+    "req_32"
+  ]
+}

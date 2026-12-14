@@ -1,0 +1,7 @@
+[net]
+git-fetch-with-cli = true
+
+[target.thumbv8m.main-none-eabihf]
+# Cortex-M33 with FPU (STM32U585 / QEMU MPS2-AN505).
+# Individual firmware crates provide their own linker scripts (-Tlink.x).
+rustflags = []

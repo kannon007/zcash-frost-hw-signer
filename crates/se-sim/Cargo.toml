@@ -1,0 +1,42 @@
+[package]
+name = "se-sim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "no_std behavioral simulator for TROPIC01 (Noise_XX SPI) and Infineon OPTIGA Trust M (Shielded I2C) Secure Elements"
+
+[features]
+default = []
+std = ["frost-signer-core/std"]
+
+[dependencies]
+frost-signer-core.workspace = true
+chacha20poly1305.workspace = true
+x25519-dalek.workspace = true
+ed25519-dalek.workspace = true
+sha2.workspace = true
+hkdf.workspace = true
+blake2b_simd.workspace = true
+subtle.workspace = true
+zeroize.workspace = true
+rand_core.workspace = true
+rand_chacha.workspace = true
+
+[dev-dependencies]
+pczt = { version = "0.10.0", features = ["std", "orchard", "signer", "io-finalizer", "zcp-builder", "spend-finalizer", "transparent"] }
+orchard = { version = "0.16.0", features = ["std", "zeroize", "unstable-frost"] }
+zcash_primitives = { version = "0.31.1", features = ["std", "transparent-inputs"] }
+zcash_protocol = { version = "0.11.0", features = ["std"] }
+zcash_address = { version = "0.14.1", features = ["std"] }
+zcash_transparent = { version = "0.11.1", features = ["transparent-inputs"] }
+zip32 = "0.3"
+zcash_note_encryption = { version = "0.5.1" }
+incrementalmerkletree = "0.9"
+ff = "0.14"
+group = "0.14"
+pasta_curves = "0.6.4"
+rand = "0.8"
+rand_chacha_10 = { package = "rand_chacha", version = "0.10" }
+rand_core_10 = { package = "rand_core", version = "0.10.1" }
+

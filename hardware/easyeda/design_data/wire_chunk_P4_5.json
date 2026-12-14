@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "R10:1",
+      "kind": "net_port_bi",
+      "net": "LCD_RST_N"
+    },
+    {
+      "pin": "R11:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R11:1",
+      "kind": "net_port_bi",
+      "net": "LCD_CS_N"
+    },
+    {
+      "pin": "R14:2",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "R14:1",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SDA"
+    },
+    {
+      "pin": "R15:2",
+      "kind": "power",
+      "net": "2V8_CAM"
+    },
+    {
+      "pin": "R15:1",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SCL"
+    },
+    {
+      "pin": "R16:2",
+      "kind": "net_port_bi",
+      "net": "LED_G_A"
+    },
+    {
+      "pin": "R16:1",
+      "kind": "net_port_bi",
+      "net": "LED_STATUS_G"
+    },
+    {
+      "pin": "R17:2",
+      "kind": "net_port_bi",
+      "net": "LED_R_A"
+    },
+    {
+      "pin": "R17:1",
+      "kind": "net_port_bi",
+      "net": "LED_TAMPER_R"
+    },
+    {
+      "pin": "R20:2",
+      "kind": "net_port_bi",
+      "net": "CAM_XCLK_FPC"
+    },
+    {
+      "pin": "R20:1",
+      "kind": "net_port_bi",
+      "net": "CAM_XCLK"
+    },
+    {
+      "pin": "R21:2",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK_FPC"
+    },
+    {
+      "pin": "R21:1",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

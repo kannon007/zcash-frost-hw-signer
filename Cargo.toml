@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/frost-signer-core",
+    "crates/se-sim",
+    "crates/qr-ur-transport",
+    "tools/host-coordinator-cli",
+]
+# Bare-metal Cortex-M33 firmware binaries carry dedicated linker scripts (`-Tlink.x`),
+# size-optimized target rustflags, and `panic = "abort"` release profiles.
+exclude = [
+    "crates/firmware-qemu",
+    "crates/firmware-stm32u5",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kannon007/zcash-frost-hw-signer"
+
+[workspace.dependencies]
+# Real upstream Zcash / FROST cryptography crates (no_std + alloc compatible)
+pczt = { version = "0.10.0", default-features = false, features = ["orchard"] }
+orchard = { version = "0.16.0", default-features = false, features = ["zeroize", "unstable-frost"] }
+reddsa = { version = "0.5.2", default-features = false, features = ["frost", "alloc"] }
+frost-rerandomized = { version = "3.0.0", default-features = false, features = ["serialization"] }
+frost-core = { version = "3.0.0", default-features = false, features = ["serialization"] }
+pasta_curves = { version = "0.6.4", default-features = false, features = ["alloc", "zeroize"] }
+ff = { version = "0.14", default-features = false }
+group = { version = "0.14", default-features = false }
+zcash_protocol = { version = "0.11.0", default-features = false }
+zcash_address = { version = "0.14.1", default-features = false }
+zcash_note_encryption = { version = "0.5.1", default-features = false, features = ["alloc"] }
+blake2b_simd = { version = "1.0.5", default-features = false }
+
+# Symmetric AEAD, Noise/ECDH, attestation, CBOR, constant-time & zeroize
+chacha20poly1305 = { version = "0.10.1", default-features = false, features = ["alloc"] }
+x25519-dalek = { version = "2.0.1", default-features = false, features = ["static_secrets", "zeroize"] }
+ed25519-dalek = { version = "2.1.1", default-features = false, features = ["zeroize"] }
+sha2 = { version = "0.10.8", default-features = false }
+hkdf = { version = "0.12.4", default-features = false }
+minicbor = { version = "2.3.1", default-features = false, features = ["alloc", "derive"] }
+zeroize = { version = "1.8.2", default-features = false, features = ["alloc", "derive"] }
+subtle = { version = "2.6.1", default-features = false }
+rand_core = { version = "0.6.4", default-features = false }
+rand_chacha = { version = "0.3.1", default-features = false }
+lazy_static = { version = "1.5.0", default-features = false, features = ["spin_no_std"] }
+
+# Internal workspace crates
+frost-signer-core = { path = "crates/frost-signer-core", default-features = false }
+se-sim = { path = "crates/se-sim", default-features = false }
+qr-ur-transport = { path = "crates/qr-ur-transport", default-features = false }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1

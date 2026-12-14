@@ -1,0 +1,35 @@
+{
+  "connections": [
+    {
+      "pin": "R1:1",
+      "kind": "net_port_bi",
+      "net": "USB_CC1"
+    },
+    {
+      "pin": "J1:A1B12",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:A4B9",
+      "kind": "power",
+      "net": "VBUS_RAW"
+    },
+    {
+      "pin": "R2:1",
+      "kind": "net_port_bi",
+      "net": "USB_CC2"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

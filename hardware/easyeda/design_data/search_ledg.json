@@ -1,0 +1,52 @@
+﻿{
+  "id": "req_47",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-13T08:31:22.4022922Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:翠绿色;正向压降(Vf):3.1V;功率:100mW;正向电流:5mA;波长:513nm~528nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:430mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+        "footprintName": "LED0603-RD",
+        "lcsc": "C12624",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "KENTO",
+        "manufacturerId": "KT-0603G",
+        "name": "KT-0603G",
+        "score": 3,
+        "symbolName": "0603 Green 509-620mcd",
+        "uuid": "17e44128d9844dfbbaa973c52676ba94"
+      },
+      {
+        "description": "",
+        "footprintName": "LED0603-RD_GREEN",
+        "lcsc": "C9900005170",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "KT-0603GH",
+        "name": "KT-0603GH",
+        "score": 3,
+        "symbolName": "KT-0603GH",
+        "uuid": "541caea2caf7455c8024a1a8b6c3c62d"
+      }
+    ],
+    "count": 2,
+    "query": "KT-0603G"
+  },
+  "context": {
+    "projectUuid": "e6f1a900829a891aac572fdc79c13d71aca7e065eeaad4401bf07ebbb165bec9",
+    "projectName": "zcash-frost-hw-signer"
+  },
+  "seq": 29,
+  "seqAbandoned": 7,
+  "abandonedIds": [
+    "req_2",
+    "req_5",
+    "req_9",
+    "req_12",
+    "req_14",
+    "req_27",
+    "req_32"
+  ]
+}

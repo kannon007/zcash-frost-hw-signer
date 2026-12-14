@@ -1,0 +1,88 @@
+﻿{
+  "id": "req_46",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-13T08:30:53.5753083Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "CONN-SMD_2P-P2.54_XH2.54-2AB",
+        "lcsc": "C9900011663",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "M2.54x2P-SMD",
+        "name": "M2.54x2P-SMD",
+        "score": 3,
+        "symbolName": "M2.54X2P-SMD",
+        "uuid": "dcf99c390b064c7195bf34731a8d74e1"
+      },
+      {
+        "description": "",
+        "footprintName": "SMD_BD5.0-L5.0-D2.6",
+        "lcsc": "C9900023457",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "M2.5固定螺柱",
+        "name": "M2.5固定螺柱",
+        "score": 3,
+        "symbolName": "M2.5固定螺柱",
+        "uuid": "ae4e435735654a9fb387504405baa282"
+      },
+      {
+        "description": "",
+        "footprintName": "SMD_BD4.5-D3.0",
+        "lcsc": "C9900046570",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "M2.5_BD4.5-D3.0_H1.5",
+        "name": "M2.5_BD4.5-D3.0_H1.5",
+        "score": 3,
+        "symbolName": "M2.5_BD4.5-D3.0_H1.5",
+        "uuid": "7ece2b80697e48eb9ee478f5b8bb8c52"
+      },
+      {
+        "description": "压力范围:0Kpa~40Kpa;接口类型:UART;",
+        "footprintName": "SOP-6_L7.0-W7.0-P2.54-LS10.5-BL",
+        "lcsc": "C22368253",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TG(南方泰科)",
+        "manufacturerId": "TKJP040A2",
+        "name": "TKJP040A2",
+        "score": 0,
+        "symbolName": "TKJP040A2",
+        "uuid": "5aae4802763b4b5c9cedb46b780ee95f"
+      },
+      {
+        "description": "压力范围:0Kpa~2bar;接口类型:I2C;",
+        "footprintName": "SMD-6_L7.0-W7.0-P2.50-LS10.6-BL_TKJN102D",
+        "lcsc": "C22368256",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TG(南方泰科)",
+        "manufacturerId": "TKJW500_200KPA",
+        "name": "TKJW500_200KPA",
+        "score": 0,
+        "symbolName": "TKJW500_200KPA",
+        "uuid": "98837b0e026d4b30b2f50887ab06e977"
+      }
+    ],
+    "count": 5,
+    "query": "M2.5"
+  },
+  "context": {
+    "projectUuid": "e6f1a900829a891aac572fdc79c13d71aca7e065eeaad4401bf07ebbb165bec9",
+    "projectName": "zcash-frost-hw-signer"
+  },
+  "seq": 28,
+  "seqAbandoned": 7,
+  "abandonedIds": [
+    "req_2",
+    "req_5",
+    "req_9",
+    "req_12",
+    "req_14",
+    "req_27",
+    "req_32"
+  ]
+}

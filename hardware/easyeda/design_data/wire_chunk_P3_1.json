@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "R12:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R12:1",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SDA"
+    },
+    {
+      "pin": "R13:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R13:1",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SCL"
+    },
+    {
+      "pin": "R18:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R18:1",
+      "kind": "net_port_bi",
+      "net": "SE_PWR_EN_N"
+    },
+    {
+      "pin": "R19:2",
+      "kind": "net_port_bi",
+      "net": "TAMP_COMMON"
+    },
+    {
+      "pin": "R19:1",
+      "kind": "net_port_bi",
+      "net": "TAMP_OUT1"
+    },
+    {
+      "pin": "R24:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R24:1",
+      "kind": "net_port_bi",
+      "net": "TAMP_COMMON"
+    },
+    {
+      "pin": "C17:1",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "C17:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C18:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C18:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C22:1",
+      "kind": "power",
+      "net": "SE_3V3"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

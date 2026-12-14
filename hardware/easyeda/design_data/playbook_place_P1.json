@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "place_P1",
+    "doc": "a2046e3e9535cad7"
+  },
+  "defaults": {
+    "timeoutSec": 60,
+    "retry": 1,
+    "continueOnError": false
+  },
+  "steps": [
+    {
+      "id": "move_J1",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "8f611e4067735b98",
+        "patch": {
+          "x": 220,
+          "y": 620
+        }
+      }
+    },
+    {
+      "id": "move_F1",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "6e62de84d047e8a8",
+        "patch": {
+          "x": 490,
+          "y": 700
+        }
+      }
+    },
+    {
+      "id": "move_D1",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "9e2005072a6379af",
+        "patch": {
+          "x": 490,
+          "y": 590
+        }
+      }
+    },
+    {
+      "id": "move_R1",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "bb97f1f4c755ca1f",
+        "patch": {
+          "x": 360,
+          "y": 700
+        }
+      }
+    },
+    {
+      "id": "move_R2",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "71e8fd3294c51efd",
+        "patch": {
+          "x": 360,
+          "y": 610
+        }
+      }
+    },
+    {
+      "id": "save_P1",
+      "action": "schematic.save",
+      "payload": {},
+      "assert": {
+        "$.saved": "true"
+      }
+    }
+  ]
+}

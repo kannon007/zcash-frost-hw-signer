@@ -1,0 +1,40 @@
+{
+  "connections": [
+    {
+      "pin": "C26:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C27:1",
+      "kind": "net_port_bi",
+      "net": "OSC32_IN"
+    },
+    {
+      "pin": "C27:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C28:1",
+      "kind": "net_port_bi",
+      "net": "OSC32_OUT"
+    },
+    {
+      "pin": "C28:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

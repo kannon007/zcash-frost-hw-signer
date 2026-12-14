@@ -1,0 +1,196 @@
+﻿{
+  "id": "req_41",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-13T08:30:27.1410109Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+        "lcsc": "C2286",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "KENTO",
+        "manufacturerId": "KT-0603R",
+        "name": "KT-0603R",
+        "symbolName": "",
+        "uuid": "044668f4d8a64015bfbf32f95a0f5c4c"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "lcsc": "C27834",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F5101T5E",
+        "name": "0805W8F5101T5E",
+        "symbolName": "",
+        "uuid": "aca5085151854f90b77a65ef46d8a1c1",
+        "value": "5.1kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "lcsc": "C149504",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F1003T5E",
+        "name": "0805W8F1003T5E",
+        "symbolName": "",
+        "uuid": "70d0676a7e554bf2bb2f7d2e56e17c75",
+        "value": "100kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "lcsc": "C17414",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F1002T5E",
+        "name": "0805W8F1002T5E_C17414",
+        "symbolName": "",
+        "uuid": "e9c34dedae26495c91dced1a655b8614",
+        "value": "10kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃;",
+        "lcsc": "C17673",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F4701T5E",
+        "name": "0805W8F4701T5E",
+        "symbolName": "",
+        "uuid": "d2dbaa25512b4ca5bdc0c22834f8fdbe",
+        "value": "4.7kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "lcsc": "C17710",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F4700T5E",
+        "name": "0805W8F4700T5E",
+        "symbolName": "",
+        "uuid": "e8fce500bca64e1c8d4608bbe4b71cce",
+        "value": "470Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:0Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±800ppm/℃;",
+        "lcsc": "C17477",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F0000T5E",
+        "name": "0805W8F0000T5E",
+        "symbolName": "",
+        "uuid": "19bf0d33c1344d40bd74122e6a0ca2e4",
+        "value": "0Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:33Ω;精度:±1%;功率:125mW;工作电压:150V;温度系数:±200ppm/℃;",
+        "lcsc": "C17634",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F330JT5E",
+        "name": "0805W8F330JT5E",
+        "symbolName": "",
+        "uuid": "72b9a53b8e064184ad3626512d381c3c",
+        "value": "33Ω"
+      },
+      {
+        "description": "容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+        "lcsc": "C15850",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A106KAYNNNE",
+        "name": "CL21A106KAYNNNE_C15850",
+        "symbolName": "",
+        "uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+        "value": "10uF"
+      },
+      {
+        "description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+        "lcsc": "C14663",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "name": "CC0603KRX7R9BB104",
+        "symbolName": "",
+        "uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:4.7uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+        "lcsc": "C19666",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A475KO8NNNC",
+        "name": "CL10A475KO8NNNC",
+        "symbolName": "",
+        "uuid": "9d6a8d9b94504b8e8615128aa8b87628",
+        "value": "4.7uF"
+      },
+      {
+        "description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+        "lcsc": "C15849",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A105KB8NNNC",
+        "name": "CL10A105KB8NNNC",
+        "symbolName": "",
+        "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+        "value": "1uF"
+      },
+      {
+        "description": "容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "lcsc": "C1547",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "FH(风华)",
+        "manufacturerId": "0402CG120J500NT",
+        "name": "0402CG120J500NT",
+        "symbolName": "",
+        "uuid": "e905fbae89674448b731f2bb70b25e7a",
+        "value": "12pF"
+      },
+      {
+        "description": "容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "lcsc": "C91701",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "FH(风华)",
+        "manufacturerId": "0603CG220J500NT",
+        "name": "0603CG220J500NT",
+        "symbolName": "",
+        "uuid": "f1e68e97d2584dcdb8d93e4b2ea1e3fe",
+        "value": "22pF"
+      }
+    ],
+    "count": 14,
+    "requested": [
+      "C2286",
+      "C27834",
+      "C149504",
+      "C17414",
+      "C17673",
+      "C17710",
+      "C17477",
+      "C17634",
+      "C15850",
+      "C14663",
+      "C19666",
+      "C15849",
+      "C1547",
+      "C91701"
+    ]
+  },
+  "context": {
+    "projectUuid": "e6f1a900829a891aac572fdc79c13d71aca7e065eeaad4401bf07ebbb165bec9",
+    "projectName": "zcash-frost-hw-signer"
+  },
+  "seq": 23,
+  "seqAbandoned": 7,
+  "abandonedIds": [
+    "req_2",
+    "req_5",
+    "req_9",
+    "req_12",
+    "req_14",
+    "req_27",
+    "req_32"
+  ]
+}

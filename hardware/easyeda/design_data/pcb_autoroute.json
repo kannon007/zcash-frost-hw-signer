@@ -1,0 +1,52 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 91,
+    "vias": 87
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 91,
+    "vias": 87
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 0,
+    "vias": 0
+  },
+  "createdByNet": {},
+  "elapsedMs": 360836,
+  "engine": {
+    "progress": 0.03144694010416667,
+    "routabitity": 0
+  },
+  "error": null,
+  "errorLogs": [],
+  "hostProgress": 3,
+  "jobId": "autoroute-1",
+  "lastLog": {
+    "at": 1797165580147,
+    "level": "info",
+    "message": "[2026-12-13 20:39:40] [info]: PCB Score: 924.085550"
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "partial": null,
+  "props": {
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "3V3"
+    ],
+    "layers": [
+      1,
+      2
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "state": "canceled",
+  "terminal": true,
+  "tracked": true
+}

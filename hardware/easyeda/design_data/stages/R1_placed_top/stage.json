@@ -1,0 +1,270 @@
+{
+  "availability": {
+    "components.json": "available",
+    "drc.json": "available",
+    "nets.json": "available",
+    "pours.json": "available",
+    "snapshot.png": "available",
+    "tracks.json": "available",
+    "vias.json": "available"
+  },
+  "blank": false,
+  "capture": {
+    "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "031ddce73bf3cd5e",
+    "documentType": "pcb",
+    "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c",
+    "startedAt": "2026-12-13T12:31:00.2529066Z",
+    "completedAt": "2026-12-13T12:31:03.5152129Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.snapshot",
+        "requestId": "req_2231",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:00.2534598Z",
+        "completedAt": "2026-12-13T12:31:00.439704Z",
+        "responseCreatedAt": "2026-12-13T12:31:00.4360761Z",
+        "resultSha256": "0c6f31373dc28a748a23b766158c8e0e014620909ff8d70543e661d688d07240",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2334,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_2232",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:00.452556Z",
+        "completedAt": "2026-12-13T12:31:01.7578686Z",
+        "responseCreatedAt": "2026-12-13T12:31:01.616388Z",
+        "resultSha256": "4cf30cd3b61f42ad5dc6ae7f8e5194ec3ccee480fd04bf45f0ba9765036a4b12",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2335,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_2233",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:01.7957577Z",
+        "completedAt": "2026-12-13T12:31:01.906115Z",
+        "responseCreatedAt": "2026-12-13T12:31:01.902405Z",
+        "resultSha256": "9e0f51ac4b0e3ed920e12322abf683483aaee1591a0ea7d7d337ca5fc45e6b15",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2336,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_2234",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:01.9074191Z",
+        "completedAt": "2026-12-13T12:31:01.9636703Z",
+        "responseCreatedAt": "2026-12-13T12:31:01.9620143Z",
+        "resultSha256": "bacef315c605723805b7255aa722d86d848cd8d89ea640348f3196f9d2e1e016",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2337,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_2235",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:01.9663131Z",
+        "completedAt": "2026-12-13T12:31:02.0081368Z",
+        "responseCreatedAt": "2026-12-13T12:31:02.0060297Z",
+        "resultSha256": "450c1cb71382370ba8aaffcab65e3f244b157175ee7fdae5ee286b048694be4d",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2338,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.nets.list",
+        "requestId": "req_2236",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:02.0096528Z",
+        "completedAt": "2026-12-13T12:31:02.0457655Z",
+        "responseCreatedAt": "2026-12-13T12:31:02.0439415Z",
+        "resultSha256": "478ea1bd1bbda8ef45a394c391e41feed0198073dbb58d2b54b338b5d0c9256b",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2339,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.check",
+        "requestId": "req_2237",
+        "windowId": "48c7570b-fd13-4d14-a9a2-a5f60bb346f2",
+        "startedAt": "2026-12-13T12:31:02.0471952Z",
+        "completedAt": "2026-12-13T12:31:03.5152129Z",
+        "responseCreatedAt": "2026-12-13T12:31:03.4621178Z",
+        "resultSha256": "7528c28e6f8132e3bc23e464cb62c77c40e0cf7d68736c52fb6ff295898ec4ce",
+        "context": {
+          "projectUuid": "8ade4154f255403ca156fa041575152c",
+          "projectName": "zcash-frost-hw-signer",
+          "documentUuid": "031ddce73bf3cd5e",
+          "documentType": "pcb",
+          "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2340,
+          "SeqAbandoned": 5,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_521",
+            "req_523",
+            "req_527",
+            "req_885",
+            "req_890"
+          ]
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "captureKind": "board-fitted-viewport-png",
+  "dataFiles": [
+    "components.json",
+    "tracks.json",
+    "vias.json",
+    "pours.json",
+    "nets.json",
+    "drc.json"
+  ],
+  "dir": "hardware/easyeda/design_data/stages/R1_placed_top",
+  "drcPassKnown": true,
+  "drcPassed": false,
+  "fileHashes": {
+    "components.json": "40f39d0d0a2443b1d16e4cb74577883d84cdf16255eb7a42a6fc4b68b7800f1b",
+    "drc.json": "89cd0bdd578677796f83bb44a091b8cf41c53fcd731be331a1a1e953903dbfef",
+    "nets.json": "4cdad403a5d323fe8e6a9f95eb8dc2c62c3846bf67e493fa8a2ba0a18ce11de1",
+    "pours.json": "a83d614fa38eae9421abdddb355a6e01d76b7f98a16578d245b8283e476200dc",
+    "snapshot.png": "e1a65e8cd62d01256839e30bcaeb0dd2d983adbf610c9ec4a4c3ecf5451f8198",
+    "tracks.json": "7c05841900b7a06f005a3fbb49e6836064079bcada0266f9baaa7d83b32376cb",
+    "vias.json": "894293e2bfcec6e3f477fb543db8828c3a4f1376fa255193f1bb7c99d5e23ffb"
+  },
+  "fitApi": "eda.pcb_Document.zoomToBoardOutline",
+  "fitMode": "board",
+  "frameColors": 81,
+  "frameContent": 0.9388691937096627,
+  "imageValid": true,
+  "objectLevelExport": false,
+  "partial": [],
+  "sameImageAsPrevious": false,
+  "sha256": "e1a65e8cd62d01256839e30bcaeb0dd2d983adbf610c9ec4a4c3ecf5451f8198",
+  "sha256Source": "cli-artifact",
+  "snapshot": "hardware/easyeda/design_data/stages/R1_placed_top/snapshot.png",
+  "stage": "R1_placed_top",
+  "stale": false
+}

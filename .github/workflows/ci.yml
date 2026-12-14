@@ -1,0 +1,413 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Pin exact Rust 1.92.0 matching Dockerfile.reproducible (components & target match rust-toolchain.toml)
+  RUSTUP_TOOLCHAIN: "1.92.0"
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+
+jobs:
+  rust-workspace:
+    name: Rust Workspace (Host Tests, Clippy, no_std & CLI Ceremony)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust 1.92.0 + thumbv8m.main-none-eabihf
+        uses: dtolnay/rust-toolchain@1.92.0
+        with:
+          components: clippy, rustfmt
+          targets: thumbv8m.main-none-eabihf
+
+      - name: Cache Cargo workspace
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run host workspace tests (42 tests)
+        run: cargo test --workspace --locked
+
+      - name: Run host workspace clippy (-D warnings)
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Check no_std core crates for Cortex-M33 (thumbv8m.main-none-eabihf)
+        run: >
+          cargo check --locked
+          --target thumbv8m.main-none-eabihf
+          -p frost-signer-core
+          -p se-sim
+          -p qr-ur-transport
+          --no-default-features
+
+      - name: Clippy no_std core crates for Cortex-M33 (-D warnings)
+        run: >
+          cargo clippy --locked
+          --target thumbv8m.main-none-eabihf
+          -p frost-signer-core
+          -p se-sim
+          -p qr-ur-transport
+          --no-default-features
+          -- -D warnings
+
+      - name: Run end-to-end 2-of-3 Orchard FROST QR ceremony (33% frame drop)
+        run: cargo run --release --locked -p host-coordinator-cli -- ceremony --drop-every 3
+
+  cortex-m33-qemu:
+    name: Bare-Metal Cortex-M33 QEMU (MPS2-AN505 6/6 Suite)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: crates/firmware-qemu
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install qemu-system-arm
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends qemu-system-arm
+          qemu-system-arm --version
+
+      - name: Install Rust 1.92.0 + thumbv8m.main-none-eabihf + llvm-tools
+        uses: dtolnay/rust-toolchain@1.92.0
+        with:
+          components: clippy, llvm-tools
+          targets: thumbv8m.main-none-eabihf
+
+      - name: Cache Cargo (firmware-qemu)
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: crates/firmware-qemu
+
+      - name: Clippy firmware-qemu (-D warnings)
+        run: cargo clippy --locked --target thumbv8m.main-none-eabihf -- -D warnings
+
+      - name: Build firmware-qemu release ELF
+        run: cargo build --locked --release --target thumbv8m.main-none-eabihf
+
+      - name: Verify firmware-qemu Flash budget (.text + .rodata < 512 KiB)
+        run: |
+          SYSROOT="$(rustc --print sysroot)"
+          HOST="$(rustc -vV | awk '/^host:/ {print $2}')"
+          LLVM_SIZE="${SYSROOT}/lib/rustlib/${HOST}/bin/llvm-size"
+          ELF="target/thumbv8m.main-none-eabihf/release/firmware-qemu"
+          "${LLVM_SIZE}" -A "${ELF}"
+          python3 - "${LLVM_SIZE}" "${ELF}" <<'PY'
+          import subprocess
+          import sys
+
+          out = subprocess.check_output([sys.argv[1], "-A", sys.argv[2]], text=True)
+          sections = {}
+          for line in out.splitlines():
+              parts = line.split()
+              if len(parts) >= 2 and parts[0].startswith("."):
+                  try:
+                      sections[parts[0]] = int(parts[1])
+                  except ValueError:
+                      pass
+          flash = sections.get(".text", 0) + sections.get(".rodata", 0)
+          limit = 524288
+          print(f"firmware-qemu .text + .rodata = {flash} B ({flash / 1024:.2f} KiB) / {limit} B (512 KiB)")
+          assert flash > 0, "Failed to parse .text/.rodata sizes from llvm-size output"
+          assert flash < limit, f"Flash budget exceeded: {flash} >= {limit}"
+          PY
+
+      - name: Execute Cortex-M33 QEMU verification suite (MPS2-AN505)
+        run: |
+          QEMU_LOG="${RUNNER_TEMP:-/tmp}/qemu.log"
+          set +e
+          timeout 120 qemu-system-arm \
+            -M mps2-an505 \
+            -cpu cortex-m33 \
+            -nographic \
+            -semihosting-config enable=on,target=native \
+            -kernel target/thumbv8m.main-none-eabihf/release/firmware-qemu | tee "${QEMU_LOG}"
+          QEMU_EXIT=${PIPESTATUS[0]}
+          set -e
+          echo "QEMU_EXIT=${QEMU_EXIT}"
+          test "${QEMU_EXIT}" -eq 0
+          grep -Fq "[PASS] 6/6 QEMU CORTEX-M33 TESTS PASSED" "${QEMU_LOG}"
+
+  stm32u5-firmware:
+    name: STM32U585VIT6 Firmware (Route A, Route B & Passive Tamper)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: crates/firmware-stm32u5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust 1.92.0 + thumbv8m.main-none-eabihf + llvm-tools
+        uses: dtolnay/rust-toolchain@1.92.0
+        with:
+          components: clippy, llvm-tools
+          targets: thumbv8m.main-none-eabihf
+
+      - name: Cache Cargo (firmware-stm32u5)
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: crates/firmware-stm32u5
+
+      - name: Clippy Route A (default se-tropic01, -D warnings)
+        run: cargo clippy --locked --target thumbv8m.main-none-eabihf -- -D warnings
+
+      - name: Build Route A (se-tropic01) & verify Flash budget (< 512 KiB)
+        run: |
+          cargo build --locked --release --target thumbv8m.main-none-eabihf
+          SYSROOT="$(rustc --print sysroot)"
+          HOST="$(rustc -vV | awk '/^host:/ {print $2}')"
+          LLVM_SIZE="${SYSROOT}/lib/rustlib/${HOST}/bin/llvm-size"
+          ELF="target/thumbv8m.main-none-eabihf/release/firmware-stm32u5"
+          "${LLVM_SIZE}" -A "${ELF}"
+          python3 - "${LLVM_SIZE}" "${ELF}" "Route A (se-tropic01)" <<'PY'
+          import subprocess
+          import sys
+
+          out = subprocess.check_output([sys.argv[1], "-A", sys.argv[2]], text=True)
+          sections = {}
+          for line in out.splitlines():
+              parts = line.split()
+              if len(parts) >= 2 and parts[0].startswith("."):
+                  try:
+                      sections[parts[0]] = int(parts[1])
+                  except ValueError:
+                      pass
+          flash = sections.get(".text", 0) + sections.get(".rodata", 0)
+          limit = 524288
+          print(f"{sys.argv[3]} .text + .rodata = {flash} B ({flash / 1024:.2f} KiB) / {limit} B (512 KiB)")
+          assert flash > 0, "Failed to parse .text/.rodata sizes"
+          assert flash < limit, f"{sys.argv[3]} flash budget exceeded: {flash} >= {limit}"
+          PY
+
+      - name: Clippy Route B (se-optiga, -D warnings)
+        run: >
+          cargo clippy --locked
+          --target thumbv8m.main-none-eabihf
+          --no-default-features --features se-optiga
+          -- -D warnings
+
+      - name: Build Route B (se-optiga) & verify Flash budget (< 512 KiB)
+        run: |
+          cargo build --locked --release --target thumbv8m.main-none-eabihf --no-default-features --features se-optiga
+          SYSROOT="$(rustc --print sysroot)"
+          HOST="$(rustc -vV | awk '/^host:/ {print $2}')"
+          LLVM_SIZE="${SYSROOT}/lib/rustlib/${HOST}/bin/llvm-size"
+          ELF="target/thumbv8m.main-none-eabihf/release/firmware-stm32u5"
+          "${LLVM_SIZE}" -A "${ELF}"
+          python3 - "${LLVM_SIZE}" "${ELF}" "Route B (se-optiga)" <<'PY'
+          import subprocess
+          import sys
+
+          out = subprocess.check_output([sys.argv[1], "-A", sys.argv[2]], text=True)
+          sections = {}
+          for line in out.splitlines():
+              parts = line.split()
+              if len(parts) >= 2 and parts[0].startswith("."):
+                  try:
+                      sections[parts[0]] = int(parts[1])
+                  except ValueError:
+                      pass
+          flash = sections.get(".text", 0) + sections.get(".rodata", 0)
+          limit = 524288
+          print(f"{sys.argv[3]} .text + .rodata = {flash} B ({flash / 1024:.2f} KiB) / {limit} B (512 KiB)")
+          assert flash > 0, "Failed to parse .text/.rodata sizes"
+          assert flash < limit, f"{sys.argv[3]} flash budget exceeded: {flash} >= {limit}"
+          PY
+
+      - name: Build Passive Tamper feature (--features passive-tamper) & verify Flash budget (< 512 KiB)
+        run: |
+          cargo clippy --locked --target thumbv8m.main-none-eabihf --features passive-tamper -- -D warnings
+          cargo build --locked --release --target thumbv8m.main-none-eabihf --features passive-tamper
+          SYSROOT="$(rustc --print sysroot)"
+          HOST="$(rustc -vV | awk '/^host:/ {print $2}')"
+          LLVM_SIZE="${SYSROOT}/lib/rustlib/${HOST}/bin/llvm-size"
+          ELF="target/thumbv8m.main-none-eabihf/release/firmware-stm32u5"
+          "${LLVM_SIZE}" -A "${ELF}"
+          python3 - "${LLVM_SIZE}" "${ELF}" "Route A + passive-tamper" <<'PY'
+          import subprocess
+          import sys
+
+          out = subprocess.check_output([sys.argv[1], "-A", sys.argv[2]], text=True)
+          sections = {}
+          for line in out.splitlines():
+              parts = line.split()
+              if len(parts) >= 2 and parts[0].startswith("."):
+                  try:
+                      sections[parts[0]] = int(parts[1])
+                  except ValueError:
+                      pass
+          flash = sections.get(".text", 0) + sections.get(".rodata", 0)
+          limit = 524288
+          print(f"{sys.argv[3]} .text + .rodata = {flash} B ({flash / 1024:.2f} KiB) / {limit} B (512 KiB)")
+          assert flash > 0, "Failed to parse .text/.rodata sizes"
+          assert flash < limit, f"{sys.argv[3]} flash budget exceeded: {flash} >= {limit}"
+          PY
+
+  hardware-and-hygiene:
+    name: Hardware Verification, Fab Archive Integrity & Secret/Path Hygiene
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run automated hardware verification suite (145/145 checks)
+        run: |
+          set -o pipefail
+          HW_LOG="${RUNNER_TEMP:-/tmp}/hw_verify.log"
+          python3 -B hardware/scripts/verify_hardware.py | tee "${HW_LOG}"
+          grep -Fq "ALL 145 HARDWARE VERIFICATION CHECKS PASSED 100%!" "${HW_LOG}"
+
+      - name: Verify EasyEDA Pro official fab package integrity (hardware/easyeda/fab/)
+        run: |
+          python3 -B - <<'PY'
+          import zipfile
+          from pathlib import Path
+
+          fab = Path("hardware/easyeda/fab")
+          required = [
+              "gerber_zcash_frost_signer.zip",
+              "zcash-frost-hw-signer.epro2",
+              "CPL_easyeda_official.csv",
+              "BOM_easyeda_official.csv",
+              "schematic_complete.pdf",
+              "pcb_3d_zcash_frost_signer_board_vias.step",
+              "pcb_3d_zcash_frost_signer_obj.zip",
+          ]
+          for name in required:
+              p = fab / name
+              assert p.is_file() and p.stat().st_size > 0, f"Missing or empty fab artifact: {p}"
+
+          # 1. Gerber ZIP: CRC integrity + 4 copper layers, masks, silkscreens, outline, drills
+          with zipfile.ZipFile(fab / "gerber_zcash_frost_signer.zip") as zf:
+              assert zf.testzip() is None, "Corrupt CRC in gerber_zcash_frost_signer.zip"
+              names = zf.namelist()
+              exts = {Path(n).suffix.upper() for n in names}
+              for req_ext in (".GTL", ".G1", ".G2", ".GBL", ".GTS", ".GBS", ".GTO", ".GBO", ".GKO", ".DRL"):
+                  assert req_ext in exts, f"Missing Gerber/drill layer {req_ext} in archive"
+              for info in zf.infolist():
+                  if not info.is_dir():
+                      assert info.file_size > 0, f"Empty file inside Gerber archive: {info.filename}"
+
+          # 2. Native EasyEDA Pro .epro2 archive
+          with zipfile.ZipFile(fab / "zcash-frost-hw-signer.epro2") as zf:
+              assert zf.testzip() is None, "Corrupt CRC in zcash-frost-hw-signer.epro2"
+              names = set(zf.namelist())
+              assert "project2.json" in names, "Missing project2.json inside .epro2"
+              assert any(n.endswith(".epru") for n in names), "Missing .epru inside .epro2"
+
+          # 3. Official CPL & BOM CSV/TSV files (UTF-16LE or UTF-8)
+          def read_csv_lines(path: Path) -> list[str]:
+              raw = path.read_bytes()
+              text = raw.decode("utf-16") if b"\x00" in raw[:4096] else raw.decode("utf-8")
+              return [ln for ln in text.splitlines() if ln.strip()]
+
+          cpl_lines = read_csv_lines(fab / "CPL_easyeda_official.csv")
+          bom_lines = read_csv_lines(fab / "BOM_easyeda_official.csv")
+          assert len(cpl_lines) >= 100, f"Expected header + 99 CPL rows, got {len(cpl_lines)} lines"
+          assert len(bom_lines) >= 35, f"Expected header + 34 BOM rows, got {len(bom_lines)} lines"
+
+          # 4. Combined 4-page schematic PDF
+          pdf_bytes = (fab / "schematic_complete.pdf").read_bytes()
+          assert pdf_bytes.startswith(b"%PDF-"), "schematic_complete.pdf missing %PDF- header"
+          assert b"%%EOF" in pdf_bytes[-1024:], "schematic_complete.pdf missing %%EOF trailer"
+
+          # 5. 3D STEP bare board + vias
+          step_bytes = (fab / "pcb_3d_zcash_frost_signer_board_vias.step").read_bytes()
+          assert step_bytes.startswith(b"ISO-10303-21;"), "STEP missing ISO-10303-21 header"
+          assert b"END-ISO-10303-21;" in step_bytes[-1024:], "STEP missing END-ISO-10303-21 trailer"
+
+          # 6. 3D full-assembly OBJ+MTL archive
+          with zipfile.ZipFile(fab / "pcb_3d_zcash_frost_signer_obj.zip") as zf:
+              assert zf.testzip() is None, "Corrupt CRC in pcb_3d_zcash_frost_signer_obj.zip"
+              exts = {Path(n).suffix.lower() for n in zf.namelist()}
+              assert ".obj" in exts and ".mtl" in exts, f"Expected .obj and .mtl in 3D zip, got {exts}"
+
+          print(f"[PASS] All {len(required)} official EasyEDA fab artifacts verified (CRC, headers, layers, row counts).")
+          PY
+
+      - name: Zero-secrets and zero-personal-path hygiene audit
+        run: |
+          python3 -B - <<'PY'
+          import re
+          from pathlib import Path
+
+          root = Path(".")
+          skip_dirs = {".git", "target", "__pycache__", "repro-artifacts"}
+          bin_exts = {
+              ".png", ".jpg", ".jpeg", ".gif", ".ico", ".stl", ".pdf", ".zip", ".epro2",
+              ".bin", ".elf", ".o", ".rlib", ".rmeta", ".exe", ".dll", ".so", ".dylib",
+              ".step", ".obj",
+          }
+
+          # Build markers dynamically so this workflow itself stays free of false-positive literals
+          pem_marker = "-----" + "BEGIN "
+          secret_patterns = [
+              ("private_key_block", re.compile(re.escape(pem_marker) + r"(?:RSA |EC |DSA |OPENSSH |PGP )?PRIVATE KEY-----")),
+              ("aws_access_key", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
+              ("github_token", re.compile(r"\bgh[pousr]_[A-Za-z0-9]{36}\b")),
+              ("bearer_token", re.compile(r"\bBearer\s+[A-Za-z0-9._-]{24,}\b")),
+              ("hardcoded_secret", re.compile(r"""(?i)\b(?:password|passwd|api_key|apikey|secret_key|access_token)\s*[:=]\s*["'][^"']{6,}["']""")),
+          ]
+          path_patterns = [
+              ("win_user_dir", re.compile(r"(?i)[a-z]:(?:\\+|/)(?:users|documents and settings)(?:\\+|/)")),
+              ("win_work_dir", re.compile(r"(?i)[a-z]:(?:\\+|/)[a-z0-9._-]*work[a-z0-9._-]*(?:\\+|/)")),
+              ("unix_home_dir", re.compile(r"""(?:^|[\s"'(\[])/(?:Users|home)/[A-Za-z0-9._-]+/""")),
+          ]
+
+          violations = []
+          scanned = 0
+          for p in sorted(root.rglob("*")):
+              if any(part in skip_dirs for part in p.parts) or not p.is_file():
+                  continue
+              if p.suffix.lower() in bin_exts:
+                  continue
+              rel = p.relative_to(root).as_posix()
+              raw = p.read_bytes()
+              if b"\x00" in raw[:4096]:
+                  try:
+                      text = raw.decode("utf-16")
+                  except UnicodeDecodeError:
+                      continue
+              else:
+                  text = raw.decode("utf-8", errors="ignore")
+              scanned += 1
+              for lineno, line in enumerate(text.splitlines(), 1):
+                  for rule, pat in secret_patterns:
+                      if pat.search(line):
+                          violations.append(f"{rel}:{lineno} [{rule}]")
+                  for rule, pat in path_patterns:
+                      if pat.search(line):
+                          violations.append(f"{rel}:{lineno} [{rule}]")
+
+          if violations:
+              print(f"[FAIL] Hygiene audit found {len(violations)} violation(s) across {scanned} files:")
+              for v in violations:
+                  print(f"  - {v}")
+              raise SystemExit(1)
+
+          print(f"[PASS] Zero secrets and zero personal paths across {scanned} scanned files.")
+          PY

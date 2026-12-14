@@ -1,0 +1,48 @@
+[package]
+name = "frost-signer-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "no_std Zcash Shielded FROST 2-of-3 RedPallas (ZIP-312) & PCZT (ZIP-374 / ZIP-244) hardware signer core"
+
+[features]
+default = []
+std = [
+    "blake2b_simd/std",
+    "minicbor/std",
+    "zeroize/std",
+]
+
+[dependencies]
+pczt.workspace = true
+orchard.workspace = true
+reddsa.workspace = true
+frost-rerandomized.workspace = true
+frost-core.workspace = true
+pasta_curves.workspace = true
+ff.workspace = true
+group.workspace = true
+zcash_protocol.workspace = true
+zcash_address.workspace = true
+zcash_note_encryption.workspace = true
+blake2b_simd.workspace = true
+
+chacha20poly1305.workspace = true
+x25519-dalek.workspace = true
+ed25519-dalek.workspace = true
+sha2.workspace = true
+hkdf.workspace = true
+minicbor.workspace = true
+zeroize.workspace = true
+subtle.workspace = true
+rand_core.workspace = true
+rand_chacha.workspace = true
+lazy_static.workspace = true
+
+[dev-dependencies]
+# Host-only full PCZT construction & ZIP-244 reference verification
+pczt = { version = "0.10.0", features = ["std", "orchard", "signer", "io-finalizer", "zcp-builder", "spend-finalizer"] }
+zcash_primitives = { version = "0.31.1", features = ["std"] }
+zcash_protocol = { version = "0.11.0", features = ["std"] }
+rand = "0.8"

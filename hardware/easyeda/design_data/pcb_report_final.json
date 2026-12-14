@@ -1,0 +1,350 @@
+﻿{
+  "id": "req_5740",
+  "type": "response",
+  "version": "v1",
+  "windowId": "e6ce2f17-fba7-477f-bc36-7ff0e972f4a9",
+  "createdAt": "2026-12-14T04:17:04.1305505Z",
+  "ok": true,
+  "result": {
+    "differentialPairs": [],
+    "equalLengthNetGroups": [],
+    "netClasses": [
+      {
+        "name": "PWR_Class",
+        "nets": [
+          "GND",
+          "5V_PROT",
+          "3V3",
+          "2V8_CAM",
+          "1V5_CAM",
+          "3V3A",
+          "VBAT_RET",
+          "SE_3V3",
+          "VCAP",
+          "VBUS_FUSED",
+          "VBUS_RAW"
+        ],
+        "totalLength": 24182.581363999994
+      }
+    ],
+    "netCount": 73,
+    "nets": [
+      {
+        "length": 3450.816765,
+        "net": "GND"
+      },
+      {
+        "length": 1894.687373,
+        "net": "3V3"
+      },
+      {
+        "length": 730.603567,
+        "net": "TAMP_COMMON"
+      },
+      {
+        "length": 935.600077,
+        "net": "DBG_UART_TX"
+      },
+      {
+        "length": 895.500307,
+        "net": "SWCLK"
+      },
+      {
+        "length": 753.109902,
+        "net": "VBUS_RAW"
+      },
+      {
+        "length": 661.603567,
+        "net": "VBUS_FUSED"
+      },
+      {
+        "length": 1230.900077,
+        "net": "OSC32_IN"
+      },
+      {
+        "length": 1595.544903,
+        "net": "SE_3V3"
+      },
+      {
+        "length": 324.2,
+        "net": "USB_CC2"
+      },
+      {
+        "length": 303.9,
+        "net": "USB_CC1"
+      },
+      {
+        "length": 151.1,
+        "net": "LED_R_A"
+      },
+      {
+        "length": 149.8,
+        "net": "LED_G_A"
+      },
+      {
+        "length": 406.3,
+        "net": "LCD_SCK_HDR"
+      },
+      {
+        "length": 797.5,
+        "net": "DBG_UART_RX"
+      },
+      {
+        "length": 1183.8,
+        "net": "LCD_DC"
+      },
+      {
+        "length": 1211.8,
+        "net": "SWO"
+      },
+      {
+        "length": 1184.8,
+        "net": "SWDIO"
+      },
+      {
+        "length": 1241.2,
+        "net": "CAM_D4"
+      },
+      {
+        "length": 1097.3,
+        "net": "OSC_IN"
+      },
+      {
+        "length": 1896.7,
+        "net": "LCD_CS_N"
+      },
+      {
+        "length": 1815.7,
+        "net": "BTN_UP"
+      },
+      {
+        "length": 1791.5,
+        "net": "BTN_OK"
+      },
+      {
+        "length": 2604.2,
+        "net": "BTN_DOWN"
+      },
+      {
+        "length": 2589.8,
+        "net": "TAMP_OUT1"
+      },
+      {
+        "length": 541.2,
+        "net": "VBUS_GATE"
+      },
+      {
+        "length": 875.1,
+        "net": "VCAP"
+      },
+      {
+        "length": 1157.5,
+        "net": "VBAT_RET"
+      },
+      {
+        "length": 2426.7,
+        "net": "5V_PROT"
+      },
+      {
+        "length": 2054.5,
+        "net": "LCD_SCK"
+      },
+      {
+        "length": 2776.4,
+        "net": "NRST"
+      },
+      {
+        "length": 1363.8,
+        "net": "LCD_MOSI"
+      },
+      {
+        "length": 1992.8,
+        "net": "CAM_HSYNC"
+      },
+      {
+        "length": 1216.6,
+        "net": "LCD_BL_PWM"
+      },
+      {
+        "length": 1869.8,
+        "net": "BTN_RIGHT"
+      },
+      {
+        "length": 2095.2,
+        "net": "SE_I2C_SCL"
+      },
+      {
+        "length": 337.3,
+        "net": "CAM_XCLK_FPC"
+      },
+      {
+        "length": 527.6,
+        "net": "CAM_PIXCLK_FPC"
+      },
+      {
+        "length": 1398.2,
+        "net": "CAM_D6"
+      },
+      {
+        "length": 1292.7,
+        "net": "CAM_VSYNC"
+      },
+      {
+        "length": 3136.9,
+        "net": "LED_TAMPER_R"
+      },
+      {
+        "length": 991.9,
+        "net": "CAM_D7"
+      },
+      {
+        "length": 1563.2,
+        "net": "SE_PWR_EN_N"
+      },
+      {
+        "length": 1543.6,
+        "net": "SE_SPI_CS_N"
+      },
+      {
+        "length": 1290.5,
+        "net": "OSC_OUT"
+      },
+      {
+        "length": 1787.6,
+        "net": "LCD_RST_N"
+      },
+      {
+        "length": 1763.6,
+        "net": "CAM_D1"
+      },
+      {
+        "length": 1589.44,
+        "net": "SE_OPTIGA_RST_N"
+      },
+      {
+        "length": 1595.8,
+        "net": "CAM_D3"
+      },
+      {
+        "length": 1380,
+        "net": "CAM_PIXCLK"
+      },
+      {
+        "length": 2495.303852,
+        "net": "BTN_LEFT"
+      },
+      {
+        "length": 1308.1,
+        "net": "SE_SPI_SCK"
+      },
+      {
+        "length": 3429.8,
+        "net": "CAM_PWDN"
+      },
+      {
+        "length": 1378.9,
+        "net": "SE_GPO_INT"
+      },
+      {
+        "length": 4534,
+        "net": "1V5_CAM"
+      },
+      {
+        "length": 1372.2,
+        "net": "CAM_XCLK"
+      },
+      {
+        "length": 1705.9,
+        "net": "CAM_D2"
+      },
+      {
+        "length": 2175.1,
+        "net": "TAMP_IN1"
+      },
+      {
+        "length": 2318.2,
+        "net": "LED_STATUS_G"
+      },
+      {
+        "length": 2476.3,
+        "net": "CAM_SCCB_SDA"
+      },
+      {
+        "length": 1411.5,
+        "net": "SE_SPI_MOSI"
+      },
+      {
+        "length": 2016.6,
+        "net": "BOOT0"
+      },
+      {
+        "length": 2809.6,
+        "net": "CAM_RST_N"
+      },
+      {
+        "length": 1553.4,
+        "net": "SE_I2C_SDA"
+      },
+      {
+        "length": 1692.63,
+        "net": "3V3A"
+      },
+      {
+        "length": 1588.6,
+        "net": "CAM_D5"
+      },
+      {
+        "length": 2750.5,
+        "net": "CAM_SCCB_SCL"
+      },
+      {
+        "length": 1469.4,
+        "net": "SE_SPI_MISO"
+      },
+      {
+        "length": 5140.888854,
+        "net": "2V8_CAM"
+      },
+      {
+        "length": 2410,
+        "net": "CAM_D0"
+      },
+      {
+        "length": 3032,
+        "net": "OSC32_OUT"
+      },
+      {
+        "length": 0,
+        "net": "VBAT_CAP_OPT"
+      },
+      {
+        "length": 0,
+        "net": "VBAT_EXT_DNP"
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "031ddce73bf3cd5e",
+    "documentType": "pcb",
+    "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "031ddce73bf3cd5e",
+    "documentType": "pcb",
+    "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 5088,
+  "seqAbandoned": 3,
+  "abandonedIds": [
+    "req_5181",
+    "req_5193",
+    "req_5197"
+  ]
+}

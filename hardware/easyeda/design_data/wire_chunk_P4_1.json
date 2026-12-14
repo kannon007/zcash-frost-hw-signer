@@ -1,0 +1,30 @@
+{
+  "connections": [
+    {
+      "pin": "C33:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C34:1",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "C34:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

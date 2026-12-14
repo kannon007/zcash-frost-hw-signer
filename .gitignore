@@ -1,0 +1,43 @@
+# Rust / Cargo build outputs (root workspace + excluded bare-metal firmware crates)
+target/
+crates/*/target/
+tools/*/target/
+**/*.rs.bk
+
+# Reproducible build outputs (Docker BuildKit export)
+repro-artifacts/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Hardware / EDA transient files & backups
+# (Retain verified KiCad sources, EasyEDA fab exports, reports, and readback dumps)
+hardware/easyeda/design_data/_tmp_*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+*.lck
+*.bak
+
+# Logs & local environment / secrets
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor & OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

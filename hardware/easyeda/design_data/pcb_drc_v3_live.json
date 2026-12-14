@@ -1,0 +1,36 @@
+{
+  "id": "req_5375",
+  "type": "response",
+  "version": "v1",
+  "windowId": "e6ce2f17-fba7-477f-bc36-7ff0e972f4a9",
+  "createdAt": "2026-12-14T04:13:19.218135Z",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "violations": []
+  },
+  "context": {
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "031ddce73bf3cd5e",
+    "documentType": "pcb",
+    "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "031ddce73bf3cd5e",
+    "documentType": "pcb",
+    "tabId": "031ddce73bf3cd5e@8ade4154f255403ca156fa041575152c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 4914,
+  "seqAbandoned": 3,
+  "abandonedIds": [
+    "req_5181",
+    "req_5193",
+    "req_5197"
+  ]
+}

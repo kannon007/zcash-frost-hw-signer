@@ -1,0 +1,5633 @@
+{
+  "id": "req_798",
+  "type": "response",
+  "version": "v1",
+  "windowId": "2c1eac9b-cd2c-4a4a-b116-956e1b31b72e",
+  "createdAt": "2026-12-14T03:49:48.1102867Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1170,
+          "maxY": 825,
+          "minX": 0,
+          "minY": 0
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "1a3fdc6fca26c539"
+        },
+        "componentType": "sheet",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "",
+          "uuid": "1a3fdc6fca26c539"
+        },
+        "mirror": false,
+        "name": "",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "@Assembly Variant": "Basic",
+          "@Board Name": "Board1",
+          "@Create Date": "2026-12-13",
+          "@Create Time": "18:32:28",
+          "@Page Count": "4",
+          "@Page Name": "P1",
+          "@Page No": "1",
+          "@Project Name": "zcash-frost-hw-signer",
+          "@Schematic Name": "Schematic1",
+          "@Update Date": "2026-12-14",
+          "@Update Time": "11:49:08",
+          "Blade Width": "10",
+          "Border": "1",
+          "Color": "",
+          "Company": "嘉立创EDA",
+          "Description": "",
+          "Drawed": "",
+          "Height": "825",
+          "Page Size": "A4",
+          "Part Number": "",
+          "Region Start": "1",
+          "Reviewed": "",
+          "Size": "A4",
+          "Title Block": "1",
+          "Title Block Position": "3",
+          "Version": "V1.0",
+          "Width": "1170",
+          "X Region Count": "6",
+          "Y Region Count": "4"
+        },
+        "pins": [],
+        "pinsAvailable": true,
+        "primitiveId": "5af63c4430a92393",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "bd393b74334ffbd2"
+        },
+        "x": 0,
+        "y": 0
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 370.5,
+          "maxY": 704.5,
+          "minX": 349.5,
+          "minY": 695.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0805W8F5101T5E",
+          "uuid": "07ddd145b15752bb"
+        },
+        "componentType": "part",
+        "designator": "R1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "07ddd145b15752bb"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "70cadc57261e7eb0"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F5101T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0805W8F5101T5E/28584.html",
+          "Description": "电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "厚膜电阻 5.1kΩ ±1%",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "Default",
+          "Power(Watts)": "125mW",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "5.1kΩ",
+          "Voltage-Supply(Max)": "150V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "bb97f1f4c755ca1f-e3",
+            "rotation": 0,
+            "x": 380,
+            "y": 700
+          },
+          {
+            "net": "USB_CC1",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "bb97f1f4c755ca1f-e7",
+            "rotation": 180,
+            "x": 340,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "bb97f1f4c755ca1f",
+        "rotation": 0,
+        "subPartName": "0805W8F5101T5E.1",
+        "supplier": "LCSC",
+        "supplierId": "C27834",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0805W8F5101T5E",
+          "uuid": "7c332fa0ce07dbde"
+        },
+        "uniqueId": "gge1",
+        "x": 360,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 370.5,
+          "maxY": 614.5,
+          "minX": 349.5,
+          "minY": 605.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0805W8F5101T5E",
+          "uuid": "07ddd145b15752bb"
+        },
+        "componentType": "part",
+        "designator": "R2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "07ddd145b15752bb"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "70cadc57261e7eb0"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F5101T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0805W8F5101T5E/28584.html",
+          "Description": "电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "厚膜电阻 5.1kΩ ±1%",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "Default",
+          "Power(Watts)": "125mW",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "5.1kΩ",
+          "Voltage-Supply(Max)": "150V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "71e8fd3294c51efd-e3",
+            "rotation": 0,
+            "x": 380,
+            "y": 610
+          },
+          {
+            "net": "USB_CC2",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "71e8fd3294c51efd-e7",
+            "rotation": 180,
+            "x": 340,
+            "y": 610
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "71e8fd3294c51efd",
+        "rotation": 0,
+        "subPartName": "0805W8F5101T5E.1",
+        "supplier": "LCSC",
+        "supplierId": "C27834",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0805W8F5101T5E",
+          "uuid": "7c332fa0ce07dbde"
+        },
+        "uniqueId": "gge11",
+        "x": 360,
+        "y": 610
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 245.5,
+          "maxY": 685.5,
+          "minX": 194.5,
+          "minY": 554.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TYPE-C-31-M-12",
+          "uuid": "dfb7bc7bc1d73e5a"
+        },
+        "componentType": "part",
+        "designator": "J1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "dfb7bc7bc1d73e5a"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "uuid": "cd1e1abc1304cb12"
+        },
+        "manufacturer": "韩国韩荣",
+        "manufacturerId": "TYPE-C-31-M-12",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Connect-Disconnect Life": "1万次",
+          "Connector Type": "Type-C",
+          "Current Rating-Power": "5A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+          "Gender": "母",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Length": "7.35mm",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Operating Temperature": "-30℃~+80℃",
+          "PCB Layer": "Default",
+          "Protocol Standard": "-",
+          "Supplier Footprint": "SMD",
+          "Voltage Rating": "20V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "A1B12",
+            "primitiveId": "8f611e4067735b98-e4",
+            "rotation": 180,
+            "x": 185,
+            "y": 675
+          },
+          {
+            "net": "VBUS_RAW",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VBUS",
+            "pinNumber": "A4B9",
+            "primitiveId": "8f611e4067735b98-e8",
+            "rotation": 180,
+            "x": 185,
+            "y": 665
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "SBU2",
+            "pinNumber": "B8",
+            "primitiveId": "8f611e4067735b98-e12",
+            "rotation": 180,
+            "x": 185,
+            "y": 655
+          },
+          {
+            "net": "USB_CC1",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "CC1",
+            "pinNumber": "A5",
+            "primitiveId": "8f611e4067735b98-e16",
+            "rotation": 180,
+            "x": 185,
+            "y": 645
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "DN2",
+            "pinNumber": "B7",
+            "primitiveId": "8f611e4067735b98-e20",
+            "rotation": 180,
+            "x": 185,
+            "y": 635
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "DP1",
+            "pinNumber": "A6",
+            "primitiveId": "8f611e4067735b98-e24",
+            "rotation": 180,
+            "x": 185,
+            "y": 625
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "DN1",
+            "pinNumber": "A7",
+            "primitiveId": "8f611e4067735b98-e28",
+            "rotation": 180,
+            "x": 185,
+            "y": 615
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "DP2",
+            "pinNumber": "B6",
+            "primitiveId": "8f611e4067735b98-e32",
+            "rotation": 180,
+            "x": 185,
+            "y": 605
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "SBU1",
+            "pinNumber": "A8",
+            "primitiveId": "8f611e4067735b98-e36",
+            "rotation": 180,
+            "x": 185,
+            "y": 595
+          },
+          {
+            "net": "USB_CC2",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "CC2",
+            "pinNumber": "B5",
+            "primitiveId": "8f611e4067735b98-e40",
+            "rotation": 180,
+            "x": 185,
+            "y": 585
+          },
+          {
+            "net": "VBUS_RAW",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VBUS",
+            "pinNumber": "B4A9",
+            "primitiveId": "8f611e4067735b98-e44",
+            "rotation": 180,
+            "x": 185,
+            "y": 575
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "B1A12",
+            "primitiveId": "8f611e4067735b98-e48",
+            "rotation": 180,
+            "x": 185,
+            "y": 565
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "EH",
+            "pinNumber": "4",
+            "primitiveId": "8f611e4067735b98-e52",
+            "rotation": 0,
+            "x": 255,
+            "y": 595
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "EH",
+            "pinNumber": "3",
+            "primitiveId": "8f611e4067735b98-e56",
+            "rotation": 0,
+            "x": 255,
+            "y": 585
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "EH",
+            "pinNumber": "2",
+            "primitiveId": "8f611e4067735b98-e60",
+            "rotation": 0,
+            "x": 255,
+            "y": 575
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "EH",
+            "pinNumber": "1",
+            "primitiveId": "8f611e4067735b98-e64",
+            "rotation": 0,
+            "x": 255,
+            "y": 565
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8f611e4067735b98",
+        "rotation": 0,
+        "subPartName": "TYPE-C-31-M-12.1",
+        "supplier": "LCSC",
+        "supplierId": "C165948",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TYPE-C-31-M-12",
+          "uuid": "e46a1bde733d0723"
+        },
+        "uniqueId": "gge2",
+        "x": 220,
+        "y": 620
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 503.5,
+          "maxY": 703.5,
+          "minX": 476.5,
+          "minY": 696.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1206L050/15YR",
+          "uuid": "a72eb75b58bc3284"
+        },
+        "componentType": "part",
+        "designator": "F1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "a72eb75b58bc3284"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "F1206",
+          "uuid": "d2275b65b79a1bee"
+        },
+        "manufacturer": "Littelfuse(美国力特)",
+        "manufacturerId": "1206L050/15YR",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Current - Max": "100A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1206L050%252F15YR/162502.html",
+          "Description": "耐压(Vmax):15V;最大电流(Imax):100A;保持电流(Ihold):500mA;跳闸电流(Itrip):1A;",
+          "Height": "0.75mm",
+          "Hold Current": "500mA",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "15V 500mA 1206自恢复",
+          "Length": "3.4mm",
+          "Operating Temperature": "-40℃~+85℃",
+          "PCB Layer": "Default",
+          "Pitch": "-",
+          "Power Dissipation": "600mW",
+          "Resistance - Initial (Ri) (Min)": "150mΩ",
+          "Resistance - Post Trip (R1) (Max)": "750mΩ",
+          "Supplier Footprint": "1206",
+          "Time to Trip(Max)": "100ms",
+          "Trip Current": "1A",
+          "Voltage - Max": "15V",
+          "Width": "1.8mm"
+        },
+        "pins": [
+          {
+            "net": "VBUS_FUSED",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "6e62de84d047e8a8-e4",
+            "rotation": 0,
+            "x": 510,
+            "y": 700
+          },
+          {
+            "net": "VBUS_RAW",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "6e62de84d047e8a8-e8",
+            "rotation": 180,
+            "x": 470,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "6e62de84d047e8a8",
+        "rotation": 0,
+        "subPartName": "1206L050/15YR.1",
+        "supplier": "LCSC",
+        "supplierId": "C151162",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1206L050/15YR",
+          "uuid": "f0314578738300c6"
+        },
+        "uniqueId": "gge3",
+        "x": 490,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 495.5,
+          "maxY": 599.5,
+          "minX": 480.5,
+          "minY": 580.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SMBJ5.0A_C266662",
+          "uuid": "6db02c429a247480"
+        },
+        "componentType": "part",
+        "designator": "D1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "6db02c429a247480"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SMB_L4.6-W3.6-LS5.3-RD",
+          "uuid": "1bd00c229fad2920"
+        },
+        "manufacturer": "CREATEK(达晶微)",
+        "manufacturerId": "SMBJ5.0A",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Clamping Voltage": "9.2V",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMBJ5.0A/256741.html",
+          "Description": "极性:单向;反向工作电压(Vrwm):5V;钳位电压:9.2V;峰值脉冲电流(Ipp):65.22A;峰值脉冲功率(Ppp):600W@10/1000us;击穿电压(VBR):6.4V;",
+          "JLCPCB Part Class": "Extended Part",
+          "Junction Capacitance": "-",
+          "LCSC Part Name": "单向TVS 5V截止 峰值浪涌电流：65.22A",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "PCB Layer": "Default",
+          "Peak Pulse Current (Ipp)": "65.22A",
+          "Peak Pulse Power Dissipation (Ppp)": "600W@10/1000us",
+          "Polarity": "单向",
+          "Reverse Leakage Current (Ir)": "800uA",
+          "Reverse Stand-Off Voltage (Vrwm)": "5V",
+          "Supplier Footprint": "DO-214AA(SMB)",
+          "Type": "TVS",
+          "Voltage - Breakdown": "6.4V",
+          "level of protection": "-"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "9e2005072a6379af-e3",
+            "rotation": 0,
+            "x": 510,
+            "y": 590
+          },
+          {
+            "net": "VBUS_FUSED",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "9e2005072a6379af-e7",
+            "rotation": 180,
+            "x": 470,
+            "y": 590
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9e2005072a6379af",
+        "rotation": 0,
+        "subPartName": "SMBJ5.0A_C266662.1",
+        "supplier": "LCSC",
+        "supplierId": "C266662",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SMBJ5.0A_C266662",
+          "uuid": "1ab42bec35baf71c"
+        },
+        "uniqueId": "gge4",
+        "x": 490,
+        "y": 590
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 653.5,
+          "maxY": 690.5,
+          "minX": 619.5,
+          "minY": 669.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "AO3401A_C15127",
+          "uuid": "a8722f08c0aa9a29"
+        },
+        "componentType": "part",
+        "designator": "Q1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "a8722f08c0aa9a29"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+          "uuid": "d7a1930c32de51a8"
+        },
+        "manufacturer": "AOS",
+        "manufacturerId": "AO3401A",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Current - Continuous Drain(Id)": "4A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/AO3401A/15801.html",
+          "Description": "数量:1个P沟道;漏源电压(Vdss):30V;连续漏极电流(Id):4A;导通电阻(RDS(on)):47mΩ@10V；85mΩ@2.5V；60mΩ@4.5V;耗散功率(Pd):-;阈值电压(Vgs(th)):900mV;",
+          "Drain to Source Voltage": "30V",
+          "Gate Charge(Qg)": "14nC@10V",
+          "Gate Threshold Voltage (Vgs(th))": "900mV",
+          "Input Capacitance(Ciss)": "645pF",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "1个P沟道 耐压:30V 电流:4A",
+          "Number": "1个P沟道",
+          "Operating Temperature": "-",
+          "Output Capacitance(Coss)": "80pF",
+          "PCB Layer": "Default",
+          "Pd - Power Dissipation": "-",
+          "RDS(on)": "47mΩ@10V；85mΩ@2.5V；60mΩ@4.5V",
+          "Reverse Transfer Capacitance (Crss@Vds)": "55pF",
+          "Supplier Footprint": "SOT-23",
+          "Type": "-"
+        },
+        "pins": [
+          {
+            "net": "VBUS_FUSED",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "D",
+            "pinNumber": "3",
+            "primitiveId": "f72ef7efbc2e3952-e16",
+            "rotation": 90,
+            "x": 640,
+            "y": 700
+          },
+          {
+            "net": "VBUS_GATE",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "G",
+            "pinNumber": "1",
+            "primitiveId": "f72ef7efbc2e3952-e20",
+            "rotation": 180,
+            "x": 610,
+            "y": 680
+          },
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "S",
+            "pinNumber": "2",
+            "primitiveId": "f72ef7efbc2e3952-e24",
+            "rotation": 270,
+            "x": 640,
+            "y": 660
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "f72ef7efbc2e3952",
+        "rotation": 0,
+        "subPartName": "AO3401A.1",
+        "supplier": "LCSC",
+        "supplierId": "C15127",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "AO3401A",
+          "uuid": "9bbd71895b2495de"
+        },
+        "uniqueId": "gge5",
+        "x": 630,
+        "y": 680
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 770.5,
+          "maxY": 609.5,
+          "minX": 754.5,
+          "minY": 590.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "BZT52C6V8_C2120",
+          "uuid": "0717f1e4cf249230"
+        },
+        "componentType": "part",
+        "designator": "D2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "0717f1e4cf249230"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOD-123_L2.8-W1.8-LS3.7-RD",
+          "uuid": "0fcc572049f9fdb8"
+        },
+        "manufacturer": "CJ(江苏长电/长晶)",
+        "manufacturerId": "BZT52C6V8",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/BZT52C6V8/2477.html",
+          "Description": "二极管配置:1个独立式;稳压值(标称值):6.8V;稳压值(范围值):6.4V~7.2V;耗散功率(Pd):500mW;",
+          "Diode Configuration": "1个独立式",
+          "Impedance(Zzk)": "80Ω",
+          "Impedance(Zzt)": "15Ω",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "独立式 耐压:6.8V 电流:2uA",
+          "Operating Junction Temperature Range": "-55℃~+150℃",
+          "PCB Layer": "Default",
+          "Pd - Power Dissipation": "500mW",
+          "Reverse Leakage Current (Ir)": "2uA",
+          "Supplier Footprint": "SOD-123",
+          "Tolerance": "-",
+          "Zener Voltage(Nom)": "6.8V",
+          "Zener Voltage(Range)": "6.4V~7.2V"
+        },
+        "pins": [
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "K",
+            "pinNumber": "1",
+            "primitiveId": "43c2f9fe9b15d1d3-e5",
+            "rotation": 180,
+            "x": 745,
+            "y": 600
+          },
+          {
+            "net": "VBUS_GATE",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "A",
+            "pinNumber": "2",
+            "primitiveId": "43c2f9fe9b15d1d3-e9",
+            "rotation": 0,
+            "x": 785,
+            "y": 600
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "43c2f9fe9b15d1d3",
+        "rotation": 0,
+        "subPartName": "BZT52C6V8.1",
+        "supplier": "LCSC",
+        "supplierId": "C2120",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "BZT52C6V8",
+          "uuid": "6350f35c95ed4d14"
+        },
+        "uniqueId": "gge6",
+        "x": 770,
+        "y": 600
+      },
+      {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 935.5,
+          "maxY": 708.5,
+          "minX": 922.5,
+          "minY": 691.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SS34_C8678",
+          "uuid": "5ea9c6139114d966"
+        },
+        "componentType": "part",
+        "designator": "D_BAT_DNP",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "5ea9c6139114d966"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SMA_L4.3-W2.6-LS5.2-RD",
+          "uuid": "38346922bdca60f9"
+        },
+        "manufacturer": "MDD(辰达半导体)",
+        "manufacturerId": "SS34",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Current - Rectified": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SS34/9178.html",
+          "Description": "二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;整流电流:3A;",
+          "Diode Configuration": "独立式",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "电压:40V 电流:3A",
+          "Non-Repetitive Peak Forward Surge Current": "80A",
+          "Operating Junction Temperature Range": "-55℃~+125℃",
+          "PCB Layer": "Default",
+          "Power Dissipation": "-",
+          "Reverse Leakage Current (Ir)": "500uA@40V",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "Voltage - DC Reverse(Vr)": "40V",
+          "Voltage - Forward(Vf@If)": "550mV@3A"
+        },
+        "pins": [
+          {
+            "net": "VBAT_EXT_DNP",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "A",
+            "pinNumber": "2",
+            "primitiveId": "be53cbfdebd2145f-e3",
+            "rotation": 0,
+            "x": 950,
+            "y": 700
+          },
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "K",
+            "pinNumber": "1",
+            "primitiveId": "be53cbfdebd2145f-e7",
+            "rotation": 180,
+            "x": 910,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "be53cbfdebd2145f",
+        "rotation": 0,
+        "subPartName": "SS34_C8678.1",
+        "supplier": "LCSC",
+        "supplierId": "C8678",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SS34_C8678",
+          "uuid": "a64fa74030c04da7"
+        },
+        "uniqueId": "gge7",
+        "x": 930,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 260.5,
+          "maxY": 410.5,
+          "minX": 179.5,
+          "minY": 369.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "AP2112K-3.3TRG1",
+          "uuid": "0484cd235d7a3ed1"
+        },
+        "componentType": "part",
+        "designator": "U2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "0484cd235d7a3ed1"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+          "uuid": "01743d39fb6cd4c2"
+        },
+        "manufacturer": "DIODES(美台)",
+        "manufacturerId": "AP2112K-3.3TRG1",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/AP2112K-3.3TRG1/52131.html",
+          "Description": "输出极性:正极;工作电压:6V;输出电压:3.3V;输出电流:600mA;电源纹波抑制比(PSRR):65dB@(1kHz);输出类型:固定;",
+          "Features": "使能控制；短路保护；输出放电；过流保护；热关断",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "3.3V 600mA 6V",
+          "Noise": "50uVrms",
+          "Number of Outputs": "1",
+          "Operating Temperature": "-40℃~+85℃@(Ta)",
+          "Output Configuration": "正极",
+          "Output Current": "600mA",
+          "Output Type": "固定",
+          "Output Voltage": "3.3V",
+          "PCB Layer": "Default",
+          "Power Supply Rejection Ratio (PSRR)": "65dB@(1kHz)",
+          "Supplier Footprint": "SOT-25-5",
+          "Voltage - Supply": "6V",
+          "Voltage Dropout": "250mV@(600mA)",
+          "standby current": "55uA"
+        },
+        "pins": [
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VIN",
+            "pinNumber": "1",
+            "primitiveId": "8aab7cb3d22dabe3-e5",
+            "rotation": 180,
+            "x": 170,
+            "y": 400
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "2",
+            "primitiveId": "8aab7cb3d22dabe3-e9",
+            "rotation": 180,
+            "x": 170,
+            "y": 390
+          },
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "EN",
+            "pinNumber": "3",
+            "primitiveId": "8aab7cb3d22dabe3-e13",
+            "rotation": 180,
+            "x": 170,
+            "y": 380
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "NC",
+            "pinNumber": "4",
+            "primitiveId": "8aab7cb3d22dabe3-e17",
+            "rotation": 0,
+            "x": 270,
+            "y": 380
+          },
+          {
+            "net": "3V3",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VOUT",
+            "pinNumber": "5",
+            "primitiveId": "8aab7cb3d22dabe3-e21",
+            "rotation": 0,
+            "x": 270,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8aab7cb3d22dabe3",
+        "rotation": 0,
+        "subPartName": "AP2112K-3.3TRG1.1",
+        "supplier": "LCSC",
+        "supplierId": "C51118",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "AP2112K-3.3TRG1",
+          "uuid": "631376dd9b85a469"
+        },
+        "uniqueId": "gge8",
+        "x": 220,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 640.5,
+          "maxY": 412.5,
+          "minX": 559.5,
+          "minY": 367.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ME6211C28M5G-N",
+          "uuid": "c84de8ce278cba80"
+        },
+        "componentType": "part",
+        "designator": "U3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "c84de8ce278cba80"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+          "uuid": "3be456170a0f5354"
+        },
+        "manufacturer": "MICRONE(南京微盟)",
+        "manufacturerId": "ME6211C28M5G-N",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/ME6211C28M5G-N/54115.html",
+          "Description": "输出极性:正极;工作电压:6V;输出电压:2.8V;输出电流:450mA;电源纹波抑制比(PSRR):70dB@(1kHz);输出类型:固定;",
+          "Features": "使能控制",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "2.8V 450mA 6V",
+          "Noise": "50uVrms",
+          "Number of Outputs": "1",
+          "Operating Temperature": "-40℃~+85℃@(Ta)",
+          "Output Configuration": "正极",
+          "Output Current": "450mA",
+          "Output Type": "固定",
+          "Output Voltage": "2.8V",
+          "PCB Layer": "Default",
+          "Power Supply Rejection Ratio (PSRR)": "70dB@(1kHz)",
+          "Supplier Footprint": "SOT-23-5",
+          "Voltage - Supply": "6V",
+          "Voltage Dropout": "220mV@(200mA)",
+          "standby current": "55uA"
+        },
+        "pins": [
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VIN",
+            "pinNumber": "1",
+            "primitiveId": "40c5f47022847b6b-e6",
+            "rotation": 180,
+            "x": 550,
+            "y": 400
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "2",
+            "primitiveId": "40c5f47022847b6b-e10",
+            "rotation": 180,
+            "x": 550,
+            "y": 390
+          },
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "CE",
+            "pinNumber": "3",
+            "primitiveId": "40c5f47022847b6b-e14",
+            "rotation": 180,
+            "x": 550,
+            "y": 380
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "NC",
+            "pinNumber": "4",
+            "primitiveId": "40c5f47022847b6b-e18",
+            "rotation": 0,
+            "x": 650,
+            "y": 380
+          },
+          {
+            "net": "2V8_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VOUT",
+            "pinNumber": "5",
+            "primitiveId": "40c5f47022847b6b-e22",
+            "rotation": 0,
+            "x": 650,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "40c5f47022847b6b",
+        "rotation": 0,
+        "subPartName": "ME6211C28M5G.1",
+        "supplier": "LCSC",
+        "supplierId": "C53099",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ME6211C28M5G",
+          "uuid": "f752af8a91262a5d"
+        },
+        "uniqueId": "gge9",
+        "x": 600,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 990.5,
+          "maxY": 412.5,
+          "minX": 909.5,
+          "minY": 367.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ME6211C15M5G-N",
+          "uuid": "d0b483bb4e5d9eaf"
+        },
+        "componentType": "part",
+        "designator": "U4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "d0b483bb4e5d9eaf"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+          "uuid": "3be456170a0f5354"
+        },
+        "manufacturer": "MICRONE(南京微盟)",
+        "manufacturerId": "ME6211C15M5G-N",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/ME6211C15M5G-N/54116.html",
+          "Description": "输出极性:正极;工作电压:6V;输出电压:1.5V;输出电压:1.5V;输出电流:300mA;电源纹波抑制比(PSRR):70dB@(1kHz);输出类型:固定;",
+          "Features": "使能控制",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1.5V 300mA 6V",
+          "Noise": "-",
+          "Number of Outputs": "1",
+          "Operating Temperature": "-40℃~+85℃",
+          "Output Configuration": "正极",
+          "Output Current": "300mA",
+          "Output Type": "固定",
+          "Output Voltage": "1.5V",
+          "PCB Layer": "Default",
+          "Power Supply Rejection Ratio (PSRR)": "70dB@(1kHz)",
+          "Supplier Footprint": "SOT-23-5",
+          "Voltage - Supply": "6V",
+          "Voltage Dropout": "-",
+          "standby current": "-"
+        },
+        "pins": [
+          {
+            "net": "3V3",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VIN",
+            "pinNumber": "1",
+            "primitiveId": "0022351113858a4c-e6",
+            "rotation": 180,
+            "x": 900,
+            "y": 400
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "2",
+            "primitiveId": "0022351113858a4c-e10",
+            "rotation": 180,
+            "x": 900,
+            "y": 390
+          },
+          {
+            "net": "3V3",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "CE",
+            "pinNumber": "3",
+            "primitiveId": "0022351113858a4c-e14",
+            "rotation": 180,
+            "x": 900,
+            "y": 380
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "NC",
+            "pinNumber": "4",
+            "primitiveId": "0022351113858a4c-e18",
+            "rotation": 0,
+            "x": 1000,
+            "y": 380
+          },
+          {
+            "net": "1V5_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VOUT",
+            "pinNumber": "5",
+            "primitiveId": "0022351113858a4c-e22",
+            "rotation": 0,
+            "x": 1000,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "0022351113858a4c",
+        "rotation": 0,
+        "subPartName": "ME6211C15M5G.1",
+        "supplier": "LCSC",
+        "supplierId": "C53100",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ME6211C15M5G",
+          "uuid": "f75723c262cf3627"
+        },
+        "uniqueId": "gge10",
+        "x": 950,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 640.5,
+          "maxY": 544.5,
+          "minX": 619.5,
+          "minY": 535.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0805W8F1003T5E",
+          "uuid": "c56a60e70e2b184e"
+        },
+        "componentType": "part",
+        "designator": "R3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "c56a60e70e2b184e"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "70cadc57261e7eb0"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F1003T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0805W8F1003T5E/160838.html",
+          "Description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100kΩ ±1% 125mW 厚膜电阻",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "Default",
+          "Power(Watts)": "125mW",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "100kΩ",
+          "Voltage-Supply(Max)": "150V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "0fabdd1592cf4581-e4",
+            "rotation": 0,
+            "x": 650,
+            "y": 540
+          },
+          {
+            "net": "VBUS_GATE",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "0fabdd1592cf4581-e8",
+            "rotation": 180,
+            "x": 610,
+            "y": 540
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "0fabdd1592cf4581",
+        "rotation": 0,
+        "subPartName": "0805W8F1003T5E_C149504.1",
+        "supplier": "LCSC",
+        "supplierId": "C149504",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0805W8F1003T5E_C149504",
+          "uuid": "f8fae7ba30da66bc"
+        },
+        "uniqueId": "gge12",
+        "x": 630,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 940.5,
+          "maxY": 588.5,
+          "minX": 919.5,
+          "minY": 571.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE_C15850",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "componentType": "part",
+        "designator": "C1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "9853f17c841f8434"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A106KAYNNNE",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+          "Description": "容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "10uF ±10% 25V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "10uF",
+          "Voltage Rating": "25V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ed6992a28df2edaf-e4",
+            "rotation": 0,
+            "x": 950,
+            "y": 580
+          },
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ed6992a28df2edaf-e10",
+            "rotation": 180,
+            "x": 910,
+            "y": 580
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ed6992a28df2edaf",
+        "rotation": 0,
+        "subPartName": "CL21A106KAYNNNE.1",
+        "supplier": "LCSC",
+        "supplierId": "C15850",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE",
+          "uuid": "f7a158b92f9c171d"
+        },
+        "uniqueId": "gge13",
+        "x": 930,
+        "y": 580
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 100.5,
+          "maxY": 398.5,
+          "minX": 79.5,
+          "minY": 381.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE_C15850",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "componentType": "part",
+        "designator": "C2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "9853f17c841f8434"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A106KAYNNNE",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+          "Description": "容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "10uF ±10% 25V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "10uF",
+          "Voltage Rating": "25V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "d36a3cd6135a2fe0-e4",
+            "rotation": 0,
+            "x": 110,
+            "y": 390
+          },
+          {
+            "net": "3V3",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "d36a3cd6135a2fe0-e10",
+            "rotation": 180,
+            "x": 70,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "d36a3cd6135a2fe0",
+        "rotation": 0,
+        "subPartName": "CL21A106KAYNNNE.1",
+        "supplier": "LCSC",
+        "supplierId": "C15850",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE",
+          "uuid": "f7a158b92f9c171d"
+        },
+        "uniqueId": "gge14",
+        "x": 90,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 360.5,
+          "maxY": 438.5,
+          "minX": 339.5,
+          "minY": 421.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE_C15850",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "componentType": "part",
+        "designator": "C3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "9853f17c841f8434"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A106KAYNNNE",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+          "Description": "容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "10uF ±10% 25V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "10uF",
+          "Voltage Rating": "25V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "4e7d908032cc35cb-e4",
+            "rotation": 0,
+            "x": 370,
+            "y": 430
+          },
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "4e7d908032cc35cb-e10",
+            "rotation": 180,
+            "x": 330,
+            "y": 430
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4e7d908032cc35cb",
+        "rotation": 0,
+        "subPartName": "CL21A106KAYNNNE.1",
+        "supplier": "LCSC",
+        "supplierId": "C15850",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE",
+          "uuid": "f7a158b92f9c171d"
+        },
+        "uniqueId": "gge15",
+        "x": 350,
+        "y": 430
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 490.5,
+          "maxY": 398.5,
+          "minX": 469.5,
+          "minY": 381.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE_C15850",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "componentType": "part",
+        "designator": "C4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "9853f17c841f8434"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A106KAYNNNE",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+          "Description": "容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "10uF ±10% 25V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "10uF",
+          "Voltage Rating": "25V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "1475c811ff1224f9-e4",
+            "rotation": 0,
+            "x": 500,
+            "y": 390
+          },
+          {
+            "net": "2V8_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "1475c811ff1224f9-e10",
+            "rotation": 180,
+            "x": 460,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "1475c811ff1224f9",
+        "rotation": 0,
+        "subPartName": "CL21A106KAYNNNE.1",
+        "supplier": "LCSC",
+        "supplierId": "C15850",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE",
+          "uuid": "f7a158b92f9c171d"
+        },
+        "uniqueId": "gge16",
+        "x": 480,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 730.5,
+          "maxY": 398.5,
+          "minX": 709.5,
+          "minY": 381.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE_C15850",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "componentType": "part",
+        "designator": "C5",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "f7e43b1e3fb89399"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "9853f17c841f8434"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A106KAYNNNE",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+          "Description": "容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "10uF ±10% 25V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "10uF",
+          "Voltage Rating": "25V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ba61d8f90f25be54-e4",
+            "rotation": 0,
+            "x": 740,
+            "y": 390
+          },
+          {
+            "net": "1V5_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ba61d8f90f25be54-e10",
+            "rotation": 180,
+            "x": 700,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ba61d8f90f25be54",
+        "rotation": 0,
+        "subPartName": "CL21A106KAYNNNE.1",
+        "supplier": "LCSC",
+        "supplierId": "C15850",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL21A106KAYNNNE",
+          "uuid": "f7a158b92f9c171d"
+        },
+        "uniqueId": "gge17",
+        "x": 720,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 850.5,
+          "maxY": 398.5,
+          "minX": 829.5,
+          "minY": 381.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "3af44acfe58f7e71"
+        },
+        "componentType": "part",
+        "designator": "C6",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "3af44acfe58f7e71"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "d2c6ef353146c5a8"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "3V3",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "7aaa17a019d00f78-e1",
+            "rotation": 180,
+            "x": 820,
+            "y": 390
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "7aaa17a019d00f78-e7",
+            "rotation": 0,
+            "x": 860,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "7aaa17a019d00f78",
+        "rotation": 0,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "62b46d0803e970d4"
+        },
+        "uniqueId": "gge18",
+        "x": 840,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1070.5,
+          "maxY": 398.5,
+          "minX": 1049.5,
+          "minY": 381.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "3af44acfe58f7e71"
+        },
+        "componentType": "part",
+        "designator": "C7",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "3af44acfe58f7e71"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "d2c6ef353146c5a8"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "2V8_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "acbdec59220a1f61-e1",
+            "rotation": 180,
+            "x": 1040,
+            "y": 390
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "acbdec59220a1f61-e7",
+            "rotation": 0,
+            "x": 1080,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "acbdec59220a1f61",
+        "rotation": 0,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "62b46d0803e970d4"
+        },
+        "uniqueId": "gge19",
+        "x": 1060,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 360.5,
+          "maxY": 328.5,
+          "minX": 339.5,
+          "minY": 311.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A105KB8NNNC",
+          "uuid": "c056354429c787e2"
+        },
+        "componentType": "part",
+        "designator": "C23",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "c056354429c787e2"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "d2c6ef353146c5a8"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A105KB8NNNC",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html",
+          "Description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "1uF ±10% 50V",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "1uF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "61badb6c3c1c1f85-e4",
+            "rotation": 0,
+            "x": 370,
+            "y": 320
+          },
+          {
+            "net": "1V5_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "61badb6c3c1c1f85-e10",
+            "rotation": 180,
+            "x": 330,
+            "y": 320
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "61badb6c3c1c1f85",
+        "rotation": 0,
+        "subPartName": "CL10A105KB8NNNC.1",
+        "supplier": "LCSC",
+        "supplierId": "C15849",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A105KB8NNNC",
+          "uuid": "e6cb9c6271138d34"
+        },
+        "uniqueId": "gge20",
+        "x": 350,
+        "y": 320
+      },
+      {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 90.5,
+          "maxY": 160.5,
+          "minX": 69.5,
+          "minY": 139.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "componentType": "part",
+        "designator": "TP_5V",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TESTPOINT-SMD_L1.6-W0.8",
+          "uuid": "128ca62a1cb6f8a6"
+        },
+        "manufacturer": "TE Connectivity(泰科电子)",
+        "manufacturerId": "1625854-3",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Board Space (Diameter φ/ Length x Width)": "1.6mmx0.8mm",
+          "Connector Type": "铁环型(贴片)",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1625854-3/6243042.html",
+          "Description": "别名：RCU-0C0805测试焊盘，高度1.45 mm [.057 in]，长度2 mm [.078 in]，宽度1.25 mm [.049 in]，CGS RC",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "别名：RCU-0C 探头焊盘",
+          "PCB Layer": "Default",
+          "Plastic Color": "无塑胶",
+          "Supplier Footprint": "0603"
+        },
+        "pins": [
+          {
+            "net": "5V_PROT",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "e372038113955935-e3",
+            "rotation": 270,
+            "x": 80,
+            "y": 120
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "e372038113955935",
+        "rotation": 0,
+        "subPartName": "1625854-3.1",
+        "supplier": "LCSC",
+        "supplierId": "C5379041",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "a951a12646555ec0"
+        },
+        "uniqueId": "gge21",
+        "x": 80,
+        "y": 140
+      },
+      {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 170.5,
+          "maxY": 160.5,
+          "minX": 149.5,
+          "minY": 139.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "componentType": "part",
+        "designator": "TP_3V3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TESTPOINT-SMD_L1.6-W0.8",
+          "uuid": "128ca62a1cb6f8a6"
+        },
+        "manufacturer": "TE Connectivity(泰科电子)",
+        "manufacturerId": "1625854-3",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Board Space (Diameter φ/ Length x Width)": "1.6mmx0.8mm",
+          "Connector Type": "铁环型(贴片)",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1625854-3/6243042.html",
+          "Description": "别名：RCU-0C0805测试焊盘，高度1.45 mm [.057 in]，长度2 mm [.078 in]，宽度1.25 mm [.049 in]，CGS RC",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "别名：RCU-0C 探头焊盘",
+          "PCB Layer": "Default",
+          "Plastic Color": "无塑胶",
+          "Supplier Footprint": "0603"
+        },
+        "pins": [
+          {
+            "net": "3V3",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "934a9a5233883187-e3",
+            "rotation": 270,
+            "x": 160,
+            "y": 120
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "934a9a5233883187",
+        "rotation": 0,
+        "subPartName": "1625854-3.1",
+        "supplier": "LCSC",
+        "supplierId": "C5379041",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "a951a12646555ec0"
+        },
+        "uniqueId": "gge22",
+        "x": 160,
+        "y": 140
+      },
+      {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 250.5,
+          "maxY": 160.5,
+          "minX": 229.5,
+          "minY": 139.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "componentType": "part",
+        "designator": "TP_2V8",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TESTPOINT-SMD_L1.6-W0.8",
+          "uuid": "128ca62a1cb6f8a6"
+        },
+        "manufacturer": "TE Connectivity(泰科电子)",
+        "manufacturerId": "1625854-3",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Board Space (Diameter φ/ Length x Width)": "1.6mmx0.8mm",
+          "Connector Type": "铁环型(贴片)",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1625854-3/6243042.html",
+          "Description": "别名：RCU-0C0805测试焊盘，高度1.45 mm [.057 in]，长度2 mm [.078 in]，宽度1.25 mm [.049 in]，CGS RC",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "别名：RCU-0C 探头焊盘",
+          "PCB Layer": "Default",
+          "Plastic Color": "无塑胶",
+          "Supplier Footprint": "0603"
+        },
+        "pins": [
+          {
+            "net": "2V8_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "6625766b8fb67f45-e3",
+            "rotation": 270,
+            "x": 240,
+            "y": 120
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "6625766b8fb67f45",
+        "rotation": 0,
+        "subPartName": "1625854-3.1",
+        "supplier": "LCSC",
+        "supplierId": "C5379041",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "a951a12646555ec0"
+        },
+        "uniqueId": "gge23",
+        "x": 240,
+        "y": 140
+      },
+      {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 330.5,
+          "maxY": 160.5,
+          "minX": 309.5,
+          "minY": 139.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "componentType": "part",
+        "designator": "TP_1V5",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TESTPOINT-SMD_L1.6-W0.8",
+          "uuid": "128ca62a1cb6f8a6"
+        },
+        "manufacturer": "TE Connectivity(泰科电子)",
+        "manufacturerId": "1625854-3",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Board Space (Diameter φ/ Length x Width)": "1.6mmx0.8mm",
+          "Connector Type": "铁环型(贴片)",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1625854-3/6243042.html",
+          "Description": "别名：RCU-0C0805测试焊盘，高度1.45 mm [.057 in]，长度2 mm [.078 in]，宽度1.25 mm [.049 in]，CGS RC",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "别名：RCU-0C 探头焊盘",
+          "PCB Layer": "Default",
+          "Plastic Color": "无塑胶",
+          "Supplier Footprint": "0603"
+        },
+        "pins": [
+          {
+            "net": "1V5_CAM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "b65a9e872bdfb761-e3",
+            "rotation": 270,
+            "x": 320,
+            "y": 120
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "b65a9e872bdfb761",
+        "rotation": 0,
+        "subPartName": "1625854-3.1",
+        "supplier": "LCSC",
+        "supplierId": "C5379041",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "a951a12646555ec0"
+        },
+        "uniqueId": "gge24",
+        "x": 320,
+        "y": 140
+      },
+      {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 410.5,
+          "maxY": 160.5,
+          "minX": 389.5,
+          "minY": 139.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "componentType": "part",
+        "designator": "TP_GND",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "3561b17bc6452ed6"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TESTPOINT-SMD_L1.6-W0.8",
+          "uuid": "128ca62a1cb6f8a6"
+        },
+        "manufacturer": "TE Connectivity(泰科电子)",
+        "manufacturerId": "1625854-3",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Board Space (Diameter φ/ Length x Width)": "1.6mmx0.8mm",
+          "Connector Type": "铁环型(贴片)",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1625854-3/6243042.html",
+          "Description": "别名：RCU-0C0805测试焊盘，高度1.45 mm [.057 in]，长度2 mm [.078 in]，宽度1.25 mm [.049 in]，CGS RC",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "别名：RCU-0C 探头焊盘",
+          "PCB Layer": "Default",
+          "Plastic Color": "无塑胶",
+          "Supplier Footprint": "0603"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "c7dd0373307e51f0-e3",
+            "rotation": 270,
+            "x": 400,
+            "y": 120
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c7dd0373307e51f0",
+        "rotation": 0,
+        "subPartName": "1625854-3.1",
+        "supplier": "LCSC",
+        "supplierId": "C5379041",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1625854-3",
+          "uuid": "a951a12646555ec0"
+        },
+        "uniqueId": "gge25",
+        "x": 400,
+        "y": 140
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 419.5,
+          "maxY": 710.5,
+          "minX": 409.5,
+          "minY": 689.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "14523ab14c3ddc06-e15",
+            "rotation": 180,
+            "x": 400,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "14523ab14c3ddc06",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 400,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 155.5,
+          "maxY": 575.5,
+          "minX": 145.5,
+          "minY": 554.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "d6b2e4fd136d9ffc-e15",
+            "rotation": 0,
+            "x": 165,
+            "y": 565
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "d6b2e4fd136d9ffc",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 165,
+        "y": 565
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 324.5,
+          "maxY": 605.5,
+          "minX": 314.5,
+          "minY": 584.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "ada4d35adca73de2-e15",
+            "rotation": 180,
+            "x": 305,
+            "y": 595
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ada4d35adca73de2",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 305,
+        "y": 595
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 364.5,
+          "maxY": 595.5,
+          "minX": 354.5,
+          "minY": 574.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "fa9934c32bec4eaa-e15",
+            "rotation": 180,
+            "x": 345,
+            "y": 585
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "fa9934c32bec4eaa",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 345,
+        "y": 585
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 404.5,
+          "maxY": 585.5,
+          "minX": 394.5,
+          "minY": 564.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "ea2dc6bb95e156fd-e15",
+            "rotation": 180,
+            "x": 385,
+            "y": 575
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ea2dc6bb95e156fd",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 385,
+        "y": 575
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 294.5,
+          "maxY": 575.5,
+          "minX": 284.5,
+          "minY": 554.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "9d49da7e409a6970-e15",
+            "rotation": 180,
+            "x": 275,
+            "y": 565
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9d49da7e409a6970",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 275,
+        "y": 565
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 549.5,
+          "maxY": 600.5,
+          "minX": 539.5,
+          "minY": 579.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "07fc8b65eb704f23-e15",
+            "rotation": 180,
+            "x": 530,
+            "y": 590
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "07fc8b65eb704f23",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 530,
+        "y": 590
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 140.5,
+          "maxY": 400.5,
+          "minX": 130.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "96111da5e101ef15-e15",
+            "rotation": 0,
+            "x": 150,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "96111da5e101ef15",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 150,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 520.5,
+          "maxY": 400.5,
+          "minX": 510.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "c6fcb424e74ae83e-e15",
+            "rotation": 0,
+            "x": 530,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c6fcb424e74ae83e",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 530,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 589.5,
+          "maxY": 620.5,
+          "minX": 579.5,
+          "minY": 599.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "a84d1a5a645c6c26-e15",
+            "rotation": 180,
+            "x": 570,
+            "y": 610
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "a84d1a5a645c6c26",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 570,
+        "y": 610
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 689.5,
+          "maxY": 550.5,
+          "minX": 679.5,
+          "minY": 529.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "7d7f05c1220d9966-e15",
+            "rotation": 180,
+            "x": 670,
+            "y": 540
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "7d7f05c1220d9966",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 670,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 989.5,
+          "maxY": 590.5,
+          "minX": 979.5,
+          "minY": 569.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "76ae5666fa19cc30-e15",
+            "rotation": 180,
+            "x": 970,
+            "y": 580
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "76ae5666fa19cc30",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 970,
+        "y": 580
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 149.5,
+          "maxY": 400.5,
+          "minX": 139.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "4618c25caa39a310-e15",
+            "rotation": 180,
+            "x": 130,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4618c25caa39a310",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 130,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 409.5,
+          "maxY": 440.5,
+          "minX": 399.5,
+          "minY": 419.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "bd8998deba8583cc-e15",
+            "rotation": 180,
+            "x": 390,
+            "y": 430
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "bd8998deba8583cc",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 390,
+        "y": 430
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 539.5,
+          "maxY": 400.5,
+          "minX": 529.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "a99b00ec01a07100-e15",
+            "rotation": 180,
+            "x": 520,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "a99b00ec01a07100",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 520,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 779.5,
+          "maxY": 400.5,
+          "minX": 769.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "00fb90fdd00a0616-e15",
+            "rotation": 180,
+            "x": 760,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "00fb90fdd00a0616",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 760,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1119.5,
+          "maxY": 400.5,
+          "minX": 1109.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "50059caf28b17620-e15",
+            "rotation": 180,
+            "x": 1100,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "50059caf28b17620",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 1100,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 409.5,
+          "maxY": 330.5,
+          "minX": 399.5,
+          "minY": 309.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "b7853f10dc1037af-e15",
+            "rotation": 180,
+            "x": 390,
+            "y": 320
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "b7853f10dc1037af",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 390,
+        "y": 320
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 410.5,
+          "maxY": 90.5,
+          "minX": 389.5,
+          "minY": 80.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "d247d3eb41331af2-e15",
+            "rotation": 90,
+            "x": 400,
+            "y": 100
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "d247d3eb41331af2",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 400,
+        "y": 100
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 125.5,
+          "maxY": 685.5,
+          "minX": 115.5,
+          "minY": 664.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "d78852fc0d1f86ea-e15",
+            "rotation": 0,
+            "x": 135,
+            "y": 675
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "d78852fc0d1f86ea",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 135,
+        "y": 675
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 870.5,
+          "maxY": 400.5,
+          "minX": 860.5,
+          "minY": 379.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GND",
+          "uuid": "15676bb1cd067305"
+        },
+        "mirror": false,
+        "name": "GND",
+        "net": "GND",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "",
+          "Global Net Name": "GND",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "e964025f6eb5d8fa-e15",
+            "rotation": 0,
+            "x": 880,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "e964025f6eb5d8fa",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Ground-GND",
+          "uuid": "43d9d1d8464735ba"
+        },
+        "x": 880,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 155.5,
+          "maxY": 650.5,
+          "minX": 124.5,
+          "minY": 639.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "USB_CC1",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "USB_CC1",
+        "net": "USB_CC1",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "4e081c50f4a68184-e11",
+            "rotation": 0,
+            "x": 165,
+            "y": 645
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4e081c50f4a68184",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 165,
+        "y": 645
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 155.5,
+          "maxY": 590.5,
+          "minX": 124.5,
+          "minY": 579.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "USB_CC2",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "USB_CC2",
+        "net": "USB_CC2",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "ec0e28206f1f33ac-e11",
+            "rotation": 0,
+            "x": 165,
+            "y": 585
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ec0e28206f1f33ac",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 165,
+        "y": 585
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 580.5,
+          "maxY": 685.5,
+          "minX": 549.5,
+          "minY": 674.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_GATE",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "VBUS_GATE",
+        "net": "VBUS_GATE",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "a1eafde4e414aa41-e11",
+            "rotation": 0,
+            "x": 590,
+            "y": 680
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "a1eafde4e414aa41",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 590,
+        "y": 680
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 845.5,
+          "maxY": 605.5,
+          "minX": 814.5,
+          "minY": 594.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_GATE",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "VBUS_GATE",
+        "net": "VBUS_GATE",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "8b03c2fa38ca9df7-e11",
+            "rotation": 180,
+            "x": 805,
+            "y": 600
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8b03c2fa38ca9df7",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 805,
+        "y": 600
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1010.5,
+          "maxY": 705.5,
+          "minX": 979.5,
+          "minY": 694.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBAT_EXT_DNP",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "VBAT_EXT_DNP",
+        "net": "VBAT_EXT_DNP",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "4071fbc6914deb9e-e11",
+            "rotation": 180,
+            "x": 970,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4071fbc6914deb9e",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 970,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 580.5,
+          "maxY": 545.5,
+          "minX": 549.5,
+          "minY": 534.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_GATE",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "VBUS_GATE",
+        "net": "VBUS_GATE",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "c101f4de848dcfbe-e11",
+            "rotation": 0,
+            "x": 590,
+            "y": 540
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c101f4de848dcfbe",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 590,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 310.5,
+          "maxY": 705.5,
+          "minX": 279.5,
+          "minY": 694.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "USB_CC1",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "USB_CC1",
+        "net": "USB_CC1",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "f8894c059b0b4773-e11",
+            "rotation": 0,
+            "x": 320,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "f8894c059b0b4773",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 320,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 315.5,
+          "maxY": 615.5,
+          "minX": 284.5,
+          "minY": 604.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "componentType": "netport",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "USB_CC2",
+          "uuid": "9b7814c6e1193eab"
+        },
+        "mirror": false,
+        "name": "USB_CC2",
+        "net": "USB_CC2",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Netport-BI",
+          "Relevance": ""
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BI",
+            "pinNumber": "1",
+            "primitiveId": "9049c8d3587b85eb-e11",
+            "rotation": 0,
+            "x": 325,
+            "y": 610
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9049c8d3587b85eb",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI",
+          "uuid": "ff53682228e191bb"
+        },
+        "x": 325,
+        "y": 610
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 20.5,
+          "maxY": 580.5,
+          "minX": 14.5,
+          "minY": 569.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_RAW",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "VBUS_RAW",
+        "net": "VBUS_RAW",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "VBUS_RAW",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "f3ce6b527b274b8e-e11",
+            "rotation": 0,
+            "x": 25,
+            "y": 575
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "f3ce6b527b274b8e",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 25,
+        "y": 575
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 575.5,
+          "maxY": 705.5,
+          "minX": 569.5,
+          "minY": 694.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_FUSED",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "VBUS_FUSED",
+        "net": "VBUS_FUSED",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "VBUS_FUSED",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "a0926e29542f710b-e11",
+            "rotation": 180,
+            "x": 565,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "a0926e29542f710b",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 565,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 420.5,
+          "maxY": 705.5,
+          "minX": 414.5,
+          "minY": 694.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_RAW",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "VBUS_RAW",
+        "net": "VBUS_RAW",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "VBUS_RAW",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "82c5e58acdd003bb-e11",
+            "rotation": 0,
+            "x": 425,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "82c5e58acdd003bb",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 425,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 415.5,
+          "maxY": 595.5,
+          "minX": 409.5,
+          "minY": 584.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_FUSED",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "VBUS_FUSED",
+        "net": "VBUS_FUSED",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "VBUS_FUSED",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "c0703fe525c365d8-e11",
+            "rotation": 0,
+            "x": 420,
+            "y": 590
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c0703fe525c365d8",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 420,
+        "y": 590
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 645.5,
+          "maxY": 730.5,
+          "minX": 634.5,
+          "minY": 724.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_FUSED",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "VBUS_FUSED",
+        "net": "VBUS_FUSED",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "VBUS_FUSED",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "4fe70052dc52495e-e11",
+            "rotation": 270,
+            "x": 640,
+            "y": 720
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4fe70052dc52495e",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 640,
+        "y": 720
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 645.5,
+          "maxY": 635.5,
+          "minX": 634.5,
+          "minY": 629.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "1dd2939bb8000f17-e11",
+            "rotation": 90,
+            "x": 640,
+            "y": 640
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "1dd2939bb8000f17",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 640,
+        "y": 640
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 705.5,
+          "maxY": 605.5,
+          "minX": 699.5,
+          "minY": 594.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "9982ba424fb3e98b-e11",
+            "rotation": 0,
+            "x": 710,
+            "y": 600
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9982ba424fb3e98b",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 710,
+        "y": 600
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 875.5,
+          "maxY": 705.5,
+          "minX": 869.5,
+          "minY": 694.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "d1857ebc259d8f41-e11",
+            "rotation": 0,
+            "x": 880,
+            "y": 700
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "d1857ebc259d8f41",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 880,
+        "y": 700
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 130.5,
+          "maxY": 405.5,
+          "minX": 124.5,
+          "minY": 394.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "78084408b69c9e01-e11",
+            "rotation": 0,
+            "x": 135,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "78084408b69c9e01",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 135,
+        "y": 400
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 25.5,
+          "maxY": 385.5,
+          "minX": 19.5,
+          "minY": 374.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "9a71140203e0f89b-e11",
+            "rotation": 0,
+            "x": 30,
+            "y": 380
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9a71140203e0f89b",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 30,
+        "y": 380
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 300.5,
+          "maxY": 405.5,
+          "minX": 294.5,
+          "minY": 394.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "3V3",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "3V3",
+        "net": "3V3",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "3V3",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "351d3e26058c2175-e11",
+            "rotation": 180,
+            "x": 290,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "351d3e26058c2175",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 290,
+        "y": 400
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 510.5,
+          "maxY": 405.5,
+          "minX": 504.5,
+          "minY": 394.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "0ba168a26b725715-e11",
+            "rotation": 0,
+            "x": 515,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "0ba168a26b725715",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 515,
+        "y": 400
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 375.5,
+          "maxY": 385.5,
+          "minX": 369.5,
+          "minY": 374.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "18101f155b124cfa-e11",
+            "rotation": 0,
+            "x": 380,
+            "y": 380
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "18101f155b124cfa",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 380,
+        "y": 380
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 695.5,
+          "maxY": 405.5,
+          "minX": 689.5,
+          "minY": 394.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "2V8_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "2V8_CAM",
+        "net": "2V8_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "2V8_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "124bd3e69ce81b10-e11",
+            "rotation": 180,
+            "x": 685,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "124bd3e69ce81b10",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 685,
+        "y": 400
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 875.5,
+          "maxY": 405.5,
+          "minX": 869.5,
+          "minY": 394.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "3V3",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "3V3",
+        "net": "3V3",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "3V3",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "863aa2a6ce963470-e11",
+            "rotation": 0,
+            "x": 880,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "863aa2a6ce963470",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 880,
+        "y": 400
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 805.5,
+          "maxY": 385.5,
+          "minX": 799.5,
+          "minY": 374.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "3V3",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "3V3",
+        "net": "3V3",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "3V3",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "25cc9e868f77deec-e11",
+            "rotation": 0,
+            "x": 810,
+            "y": 380
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "25cc9e868f77deec",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 810,
+        "y": 380
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1045.5,
+          "maxY": 405.5,
+          "minX": 1039.5,
+          "minY": 394.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1V5_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "1V5_CAM",
+        "net": "1V5_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "1V5_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "a1c34a849bdb8d3f-e11",
+            "rotation": 180,
+            "x": 1035,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "a1c34a849bdb8d3f",
+        "rotation": 270,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 1035,
+        "y": 400
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 870.5,
+          "maxY": 585.5,
+          "minX": 864.5,
+          "minY": 574.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "60294709b8fcda6b-e11",
+            "rotation": 0,
+            "x": 875,
+            "y": 580
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "60294709b8fcda6b",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 875,
+        "y": 580
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 45.5,
+          "maxY": 395.5,
+          "minX": 39.5,
+          "minY": 384.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "3V3",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "3V3",
+        "net": "3V3",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "3V3",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "ff7010b1956b8f72-e11",
+            "rotation": 0,
+            "x": 50,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ff7010b1956b8f72",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 50,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 290.5,
+          "maxY": 435.5,
+          "minX": 284.5,
+          "minY": 424.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "c5dec86f5ced389a-e11",
+            "rotation": 0,
+            "x": 295,
+            "y": 430
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c5dec86f5ced389a",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 295,
+        "y": 430
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 420.5,
+          "maxY": 395.5,
+          "minX": 414.5,
+          "minY": 384.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "2V8_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "2V8_CAM",
+        "net": "2V8_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "2V8_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "cffaded60b6130a9-e11",
+            "rotation": 0,
+            "x": 425,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "cffaded60b6130a9",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 425,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 660.5,
+          "maxY": 395.5,
+          "minX": 654.5,
+          "minY": 384.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1V5_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "1V5_CAM",
+        "net": "1V5_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "1V5_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "22283f7d8784b043-e11",
+            "rotation": 0,
+            "x": 665,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "22283f7d8784b043",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 665,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 795.5,
+          "maxY": 395.5,
+          "minX": 789.5,
+          "minY": 384.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "3V3",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "3V3",
+        "net": "3V3",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "3V3",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "008a719e6dd68f6b-e11",
+            "rotation": 0,
+            "x": 800,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "008a719e6dd68f6b",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 800,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1000.5,
+          "maxY": 395.5,
+          "minX": 994.5,
+          "minY": 384.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "2V8_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "2V8_CAM",
+        "net": "2V8_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "2V8_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "a66f72a8a8e8a5ad-e11",
+            "rotation": 0,
+            "x": 1005,
+            "y": 390
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "a66f72a8a8e8a5ad",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 1005,
+        "y": 390
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 290.5,
+          "maxY": 325.5,
+          "minX": 284.5,
+          "minY": 314.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1V5_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "1V5_CAM",
+        "net": "1V5_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "1V5_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "3ee01c834f5e195e-e11",
+            "rotation": 0,
+            "x": 295,
+            "y": 320
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "3ee01c834f5e195e",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 295,
+        "y": 320
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 85.5,
+          "maxY": 95.5,
+          "minX": 74.5,
+          "minY": 89.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "5V_PROT",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "5V_PROT",
+        "net": "5V_PROT",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "5V_PROT",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "457d3f81b50faadf-e11",
+            "rotation": 90,
+            "x": 80,
+            "y": 100
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "457d3f81b50faadf",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 80,
+        "y": 100
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 165.5,
+          "maxY": 95.5,
+          "minX": 154.5,
+          "minY": 89.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "3V3",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "3V3",
+        "net": "3V3",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "3V3",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "b43113dd6d70db66-e11",
+            "rotation": 90,
+            "x": 160,
+            "y": 100
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "b43113dd6d70db66",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 160,
+        "y": 100
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 245.5,
+          "maxY": 95.5,
+          "minX": 234.5,
+          "minY": 89.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "2V8_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "2V8_CAM",
+        "net": "2V8_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "2V8_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "b257bb0e6f4062ed-e11",
+            "rotation": 90,
+            "x": 240,
+            "y": 100
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "b257bb0e6f4062ed",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 240,
+        "y": 100
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 325.5,
+          "maxY": 95.5,
+          "minX": 314.5,
+          "minY": 89.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1V5_CAM",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "1V5_CAM",
+        "net": "1V5_CAM",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "1V5_CAM",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "9604c270ebf68a30-e11",
+            "rotation": 90,
+            "x": 320,
+            "y": 100
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9604c270ebf68a30",
+        "rotation": 180,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 320,
+        "y": 100
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 60.5,
+          "maxY": 670.5,
+          "minX": 54.5,
+          "minY": 659.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "791166433738068c"
+        },
+        "componentType": "netflag",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "VBUS_RAW",
+          "uuid": "791166433738068c"
+        },
+        "mirror": false,
+        "name": "VBUS_RAW",
+        "net": "VBUS_RAW",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Description": "Power-5V",
+          "Global Net Name": "VBUS_RAW",
+          "Relevance": "[]"
+        },
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "Pin1",
+            "pinNumber": "1",
+            "primitiveId": "e3036948151b70d9-e11",
+            "rotation": 0,
+            "x": 65,
+            "y": 665
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "e3036948151b70d9",
+        "rotation": 90,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V",
+          "uuid": "8c785c20f363cbfa"
+        },
+        "x": 65,
+        "y": 665
+      }
+    ],
+    "count": 85,
+    "pinNetsAvailable": true,
+    "wires": []
+  },
+  "context": {
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "a2046e3e9535cad7",
+    "documentType": "schematic",
+    "tabId": "a2046e3e9535cad7@8ade4154f255403ca156fa041575152c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "8ade4154f255403ca156fa041575152c",
+    "projectName": "zcash-frost-hw-signer",
+    "documentUuid": "a2046e3e9535cad7",
+    "documentType": "schematic",
+    "tabId": "a2046e3e9535cad7@8ade4154f255403ca156fa041575152c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 564,
+  "seqAbandoned": 0
+}

@@ -1,0 +1,1208 @@
+{
+  "id": "req_991",
+  "ok": true,
+  "result": {
+    "passed": false,
+    "summary": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireContacts": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 0,
+      "outOfSheet": 0,
+      "markerOverlaps": 32,
+      "missingPartitions": 2,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 43
+    },
+    "findings": [
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "C31",
+        "primitiveId": "0ab55a36977700a1",
+        "message": "C31(part) 与 BTN_LEFT(netport) 视觉重叠 21.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "0ab55a36977700a1",
+          "7248d68e9cd51a8a"
+        ],
+        "bbox": {
+          "minX": 609.5,
+          "minY": 261.5,
+          "maxX": 630.5,
+          "maxY": 278.5
+        },
+        "other": {
+          "primitiveId": "7248d68e9cd51a8a",
+          "componentType": "netport",
+          "net": "BTN_LEFT",
+          "bbox": {
+            "minX": 593.5,
+            "minY": 264.5,
+            "maxX": 649.5,
+            "maxY": 275.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "0ec1c7cb64425a70",
+        "markerNet": "BTN_DOWN",
+        "message": "BTN_DOWN(netport) 与 SW3(part) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "0ec1c7cb64425a70",
+          "1bd61d55e8d4ce7b"
+        ],
+        "bbox": {
+          "minX": 700.5,
+          "minY": 384.5,
+          "maxX": 756.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "1bd61d55e8d4ce7b",
+          "componentType": "part",
+          "designator": "SW3",
+          "bbox": {
+            "minX": 719.5,
+            "minY": 359.5,
+            "maxX": 740.5,
+            "maxY": 390.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "0ec1c7cb64425a70",
+        "markerNet": "BTN_DOWN",
+        "message": "BTN_DOWN(netport) 与 BTN_LEFT(netport) 视觉重叠 11.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "0ec1c7cb64425a70",
+          "5fd2a1f5bd18a62c"
+        ],
+        "bbox": {
+          "minX": 669.5,
+          "minY": 384.5,
+          "maxX": 700.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "5fd2a1f5bd18a62c",
+          "componentType": "netport",
+          "net": "BTN_LEFT",
+          "bbox": {
+            "minX": 649.5,
+            "minY": 384.5,
+            "maxX": 680.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 11,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "0ec1c7cb64425a70",
+        "markerNet": "BTN_DOWN",
+        "message": "BTN_DOWN(netport) 与 BTN_RIGHT(netport) 视觉重叠 56.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "0ec1c7cb64425a70",
+          "b28f530b6810acba"
+        ],
+        "bbox": {
+          "minX": 700.5,
+          "minY": 384.5,
+          "maxX": 756.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "b28f530b6810acba",
+          "componentType": "netport",
+          "net": "BTN_RIGHT",
+          "bbox": {
+            "minX": 697.5,
+            "minY": 384.5,
+            "maxX": 759.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 56,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "1a17531a8b253d66",
+        "markerNet": "BTN_DOWN",
+        "message": "BTN_DOWN(netport) 与 SW1(part) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "1a17531a8b253d66",
+          "2b0e7a151ed758ef"
+        ],
+        "bbox": {
+          "minX": 468.5,
+          "minY": 384.5,
+          "maxX": 524.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "2b0e7a151ed758ef",
+          "componentType": "part",
+          "designator": "SW1",
+          "bbox": {
+            "minX": 499.5,
+            "minY": 359.5,
+            "maxX": 520.5,
+            "maxY": 390.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "SW3",
+        "primitiveId": "1bd61d55e8d4ce7b",
+        "message": "SW3(part) 与 BTN_RIGHT(netport) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "1bd61d55e8d4ce7b",
+          "b28f530b6810acba"
+        ],
+        "bbox": {
+          "minX": 719.5,
+          "minY": 359.5,
+          "maxX": 740.5,
+          "maxY": 390.5
+        },
+        "other": {
+          "primitiveId": "b28f530b6810acba",
+          "componentType": "netport",
+          "net": "BTN_RIGHT",
+          "bbox": {
+            "minX": 697.5,
+            "minY": 384.5,
+            "maxX": 759.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "208ba831774694ba",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 BTN_RIGHT(netport) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "208ba831774694ba",
+          "a70f10fd3e153f60"
+        ],
+        "bbox": {
+          "minX": 779.5,
+          "minY": 259.5,
+          "maxX": 789.5,
+          "maxY": 280.5
+        },
+        "other": {
+          "primitiveId": "a70f10fd3e153f60",
+          "componentType": "netport",
+          "net": "BTN_RIGHT",
+          "bbox": {
+            "minX": 759.5,
+            "minY": 264.5,
+            "maxX": 790.5,
+            "maxY": 275.5
+          }
+        },
+        "overlapX": 10,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "21ab17845759ec78",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 GND(netflag) 视觉重叠 9.00×21.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "21ab17845759ec78",
+          "546871369c7feeaa"
+        ],
+        "bbox": {
+          "minX": 670.5,
+          "minY": 349.5,
+          "maxX": 680.5,
+          "maxY": 370.5
+        },
+        "other": {
+          "primitiveId": "546871369c7feeaa",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 669.5,
+            "minY": 349.5,
+            "maxX": 679.5,
+            "maxY": 370.5
+          }
+        },
+        "overlapX": 9,
+        "overlapY": 21
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "SW4",
+        "primitiveId": "23717398cbe463f0",
+        "message": "SW4(part) 与 BTN_LEFT(netport) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "23717398cbe463f0",
+          "7fc718e73ace05e5"
+        ],
+        "bbox": {
+          "minX": 829.5,
+          "minY": 359.5,
+          "maxX": 850.5,
+          "maxY": 390.5
+        },
+        "other": {
+          "primitiveId": "7fc718e73ace05e5",
+          "componentType": "netport",
+          "net": "BTN_LEFT",
+          "bbox": {
+            "minX": 810.5,
+            "minY": 384.5,
+            "maxX": 866.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "SW4",
+        "primitiveId": "23717398cbe463f0",
+        "message": "SW4(part) 与 BTN_OK(netport) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "23717398cbe463f0",
+          "8611d68624a5e4cb"
+        ],
+        "bbox": {
+          "minX": 829.5,
+          "minY": 359.5,
+          "maxX": 850.5,
+          "maxY": 390.5
+        },
+        "other": {
+          "primitiveId": "8611d68624a5e4cb",
+          "componentType": "netport",
+          "net": "BTN_OK",
+          "bbox": {
+            "minX": 810.5,
+            "minY": 384.5,
+            "maxX": 854.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "2af4f7c2b93bbff4",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 CAM_D5(netport) 视觉重叠 9.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "2af4f7c2b93bbff4",
+          "bc45f51711f9beff"
+        ],
+        "bbox": {
+          "minX": 175.5,
+          "minY": 504.5,
+          "maxX": 185.5,
+          "maxY": 525.5
+        },
+        "other": {
+          "primitiveId": "bc45f51711f9beff",
+          "componentType": "netport",
+          "net": "CAM_D5",
+          "bbox": {
+            "minX": 140.5,
+            "minY": 499.5,
+            "maxX": 184.5,
+            "maxY": 510.5
+          }
+        },
+        "overlapX": 9,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "34835838a6ae6b07",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 GND(netflag) 视觉重叠 9.00×21.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "34835838a6ae6b07",
+          "7ef07ecf6879f766"
+        ],
+        "bbox": {
+          "minX": 559.5,
+          "minY": 349.5,
+          "maxX": 569.5,
+          "maxY": 370.5
+        },
+        "other": {
+          "primitiveId": "7ef07ecf6879f766",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 560.5,
+            "minY": 349.5,
+            "maxX": 570.5,
+            "maxY": 370.5
+          }
+        },
+        "overlapX": 9,
+        "overlapY": 21
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "3a94742668e3e032",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 GND(netflag) 视觉重叠 9.00×21.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "3a94742668e3e032",
+          "c9942db57d6095c4"
+        ],
+        "bbox": {
+          "minX": 779.5,
+          "minY": 349.5,
+          "maxX": 789.5,
+          "maxY": 370.5
+        },
+        "other": {
+          "primitiveId": "c9942db57d6095c4",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 780.5,
+            "minY": 349.5,
+            "maxX": 790.5,
+            "maxY": 370.5
+          }
+        },
+        "overlapX": 9,
+        "overlapY": 21
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "3ba7ce087672093b",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 BTN_LEFT(netport) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "3ba7ce087672093b",
+          "7248d68e9cd51a8a"
+        ],
+        "bbox": {
+          "minX": 669.5,
+          "minY": 259.5,
+          "maxX": 679.5,
+          "maxY": 280.5
+        },
+        "other": {
+          "primitiveId": "7248d68e9cd51a8a",
+          "componentType": "netport",
+          "net": "BTN_LEFT",
+          "bbox": {
+            "minX": 649.5,
+            "minY": 264.5,
+            "maxX": 680.5,
+            "maxY": 275.5
+          }
+        },
+        "overlapX": 10,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "45a38c1e1b62903d",
+        "markerNet": "LCD_SCK_HDR",
+        "message": "LCD_SCK_HDR(netport) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "45a38c1e1b62903d",
+          "e9220f71c4d9bcbe"
+        ],
+        "bbox": {
+          "minX": 480.5,
+          "minY": 649.5,
+          "maxX": 554.5,
+          "maxY": 660.5
+        },
+        "other": {
+          "primitiveId": "e9220f71c4d9bcbe",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 499.5,
+            "minY": 639.5,
+            "maxX": 509.5,
+            "maxY": 660.5
+          }
+        },
+        "overlapX": 10,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "5b6d2d505c58e9d7",
+        "markerNet": "LCD_SCK_HDR",
+        "message": "LCD_SCK_HDR(netport) 与 LED2(part) 视觉重叠 5.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "5b6d2d505c58e9d7",
+          "6cde18d5b9a599d9"
+        ],
+        "bbox": {
+          "minX": 875.5,
+          "minY": 574.5,
+          "maxX": 949.5,
+          "maxY": 585.5
+        },
+        "other": {
+          "primitiveId": "6cde18d5b9a599d9",
+          "componentType": "part",
+          "designator": "LED2",
+          "bbox": {
+            "minX": 944.5,
+            "minY": 561.5,
+            "maxX": 965.5,
+            "maxY": 587.5
+          }
+        },
+        "overlapX": 5,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "5b6d2d505c58e9d7",
+        "markerNet": "LCD_SCK_HDR",
+        "message": "LCD_SCK_HDR(netport) 与 GND(netflag) 视觉重叠 18.00×7.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "5b6d2d505c58e9d7",
+          "8e2bc1b7872a6f74"
+        ],
+        "bbox": {
+          "minX": 875.5,
+          "minY": 574.5,
+          "maxX": 949.5,
+          "maxY": 585.5
+        },
+        "other": {
+          "primitiveId": "8e2bc1b7872a6f74",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 920,
+            "minY": 570,
+            "maxX": 938,
+            "maxY": 582
+          }
+        },
+        "overlapX": 18,
+        "overlapY": 7.5
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "5da512c39b3bd914",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 CAM_SCCB_SDA(netport) 视觉重叠 9.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "5da512c39b3bd914",
+          "896d7e90ee3310c0"
+        ],
+        "bbox": {
+          "minX": 175.5,
+          "minY": 634.5,
+          "maxX": 185.5,
+          "maxY": 655.5
+        },
+        "other": {
+          "primitiveId": "896d7e90ee3310c0",
+          "componentType": "netport",
+          "net": "CAM_SCCB_SDA",
+          "bbox": {
+            "minX": 104.5,
+            "minY": 629.5,
+            "maxX": 184.5,
+            "maxY": 640.5
+          }
+        },
+        "overlapX": 9,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "5fd2a1f5bd18a62c",
+        "markerNet": "BTN_LEFT",
+        "message": "BTN_LEFT(netport) 与 SW2(part) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "5fd2a1f5bd18a62c",
+          "85ad29ff3e421aad"
+        ],
+        "bbox": {
+          "minX": 593.5,
+          "minY": 384.5,
+          "maxX": 649.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "85ad29ff3e421aad",
+          "componentType": "part",
+          "designator": "SW2",
+          "bbox": {
+            "minX": 609.5,
+            "minY": 359.5,
+            "maxX": 630.5,
+            "maxY": 390.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "5fd2a1f5bd18a62c",
+        "markerNet": "BTN_LEFT",
+        "message": "BTN_LEFT(netport) 与 BTN_UP(netport) 视觉重叠 41.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "5fd2a1f5bd18a62c",
+          "b9eab5ec439c4011"
+        ],
+        "bbox": {
+          "minX": 593.5,
+          "minY": 384.5,
+          "maxX": 649.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "b9eab5ec439c4011",
+          "componentType": "netport",
+          "net": "BTN_UP",
+          "bbox": {
+            "minX": 590.5,
+            "minY": 384.5,
+            "maxX": 634.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 41,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "SW5",
+        "primitiveId": "60a1be17eaed65fc",
+        "message": "SW5(part) 与 BTN_RIGHT(netport) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "60a1be17eaed65fc",
+          "60a5de9694511874"
+        ],
+        "bbox": {
+          "minX": 939.5,
+          "minY": 359.5,
+          "maxX": 960.5,
+          "maxY": 390.5
+        },
+        "other": {
+          "primitiveId": "60a5de9694511874",
+          "componentType": "netport",
+          "net": "BTN_RIGHT",
+          "bbox": {
+            "minX": 920.5,
+            "minY": 384.5,
+            "maxX": 982.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "6118624be0ed9a88",
+        "markerNet": "BTN_DOWN",
+        "message": "BTN_DOWN(netport) 与 C30(part) 视觉重叠 21.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "6118624be0ed9a88",
+          "a5d4019fdd318b2c"
+        ],
+        "bbox": {
+          "minX": 483.5,
+          "minY": 264.5,
+          "maxX": 539.5,
+          "maxY": 275.5
+        },
+        "other": {
+          "primitiveId": "a5d4019fdd318b2c",
+          "componentType": "part",
+          "designator": "C30",
+          "bbox": {
+            "minX": 499.5,
+            "minY": 261.5,
+            "maxX": 520.5,
+            "maxY": 278.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "6118624be0ed9a88",
+        "markerNet": "BTN_DOWN",
+        "message": "BTN_DOWN(netport) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "6118624be0ed9a88",
+          "e875b49bf67c2471"
+        ],
+        "bbox": {
+          "minX": 539.5,
+          "minY": 264.5,
+          "maxX": 570.5,
+          "maxY": 275.5
+        },
+        "other": {
+          "primitiveId": "e875b49bf67c2471",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 559.5,
+            "minY": 259.5,
+            "maxX": 569.5,
+            "maxY": 280.5
+          }
+        },
+        "overlapX": 10,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "6ee653d0dd982a18",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 GND(netflag) 视觉重叠 9.00×21.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "6ee653d0dd982a18",
+          "e9f8cdf9889c3743"
+        ],
+        "bbox": {
+          "minX": 889.5,
+          "minY": 349.5,
+          "maxX": 899.5,
+          "maxY": 370.5
+        },
+        "other": {
+          "primitiveId": "e9f8cdf9889c3743",
+          "componentType": "netflag",
+          "net": "GND",
+          "bbox": {
+            "minX": 890.5,
+            "minY": 349.5,
+            "maxX": 900.5,
+            "maxY": 370.5
+          }
+        },
+        "overlapX": 9,
+        "overlapY": 21
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "7fc718e73ace05e5",
+        "markerNet": "BTN_LEFT",
+        "message": "BTN_LEFT(netport) 与 BTN_OK(netport) 视觉重叠 44.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "7fc718e73ace05e5",
+          "8611d68624a5e4cb"
+        ],
+        "bbox": {
+          "minX": 810.5,
+          "minY": 384.5,
+          "maxX": 866.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "8611d68624a5e4cb",
+          "componentType": "netport",
+          "net": "BTN_OK",
+          "bbox": {
+            "minX": 810.5,
+            "minY": 384.5,
+            "maxX": 854.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 44,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "7fc718e73ace05e5",
+        "markerNet": "BTN_LEFT",
+        "message": "BTN_LEFT(netport) 与 BTN_RIGHT(netport) 视觉重叠 11.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "7fc718e73ace05e5",
+          "b28f530b6810acba"
+        ],
+        "bbox": {
+          "minX": 779.5,
+          "minY": 384.5,
+          "maxX": 810.5,
+          "maxY": 395.5
+        },
+        "other": {
+          "primitiveId": "b28f530b6810acba",
+          "componentType": "netport",
+          "net": "BTN_RIGHT",
+          "bbox": {
+            "minX": 759.5,
+            "minY": 384.5,
+            "maxX": 790.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 11,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "SW2",
+        "primitiveId": "85ad29ff3e421aad",
+        "message": "SW2(part) 与 BTN_UP(netport) 视觉重叠 21.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "85ad29ff3e421aad",
+          "b9eab5ec439c4011"
+        ],
+        "bbox": {
+          "minX": 609.5,
+          "minY": 359.5,
+          "maxX": 630.5,
+          "maxY": 390.5
+        },
+        "other": {
+          "primitiveId": "b9eab5ec439c4011",
+          "componentType": "netport",
+          "net": "BTN_UP",
+          "bbox": {
+            "minX": 590.5,
+            "minY": 384.5,
+            "maxX": 634.5,
+            "maxY": 395.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "a70f10fd3e153f60",
+        "markerNet": "BTN_RIGHT",
+        "message": "BTN_RIGHT(netport) 与 C32(part) 视觉重叠 21.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "a70f10fd3e153f60",
+          "ab2869fe0072cf74"
+        ],
+        "bbox": {
+          "minX": 697.5,
+          "minY": 264.5,
+          "maxX": 759.5,
+          "maxY": 275.5
+        },
+        "other": {
+          "primitiveId": "ab2869fe0072cf74",
+          "componentType": "part",
+          "designator": "C32",
+          "bbox": {
+            "minX": 719.5,
+            "minY": 261.5,
+            "maxX": 740.5,
+            "maxY": 278.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "designator": "C33",
+        "primitiveId": "b331a441da0abd65",
+        "message": "C33(part) 与 BTN_OK(netport) 视觉重叠 21.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "part",
+        "primitiveIds": [
+          "b331a441da0abd65",
+          "ef9ed1aab9147e0d"
+        ],
+        "bbox": {
+          "minX": 829.5,
+          "minY": 261.5,
+          "maxX": 850.5,
+          "maxY": 278.5
+        },
+        "other": {
+          "primitiveId": "ef9ed1aab9147e0d",
+          "componentType": "netport",
+          "net": "BTN_OK",
+          "bbox": {
+            "minX": 825.5,
+            "minY": 264.5,
+            "maxX": 869.5,
+            "maxY": 275.5
+          }
+        },
+        "overlapX": 21,
+        "overlapY": 11
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "b6ad30a4708b43d5",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 LED_TAMPER_R(netport) 视觉重叠 10.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "b6ad30a4708b43d5",
+          "cbc96d4051dd7c03"
+        ],
+        "bbox": {
+          "minX": 849.5,
+          "minY": 489.5,
+          "maxX": 859.5,
+          "maxY": 510.5
+        },
+        "other": {
+          "primitiveId": "cbc96d4051dd7c03",
+          "componentType": "netport",
+          "net": "LED_TAMPER_R",
+          "bbox": {
+            "minX": 799.5,
+            "minY": 484.5,
+            "maxX": 879.5,
+            "maxY": 495.5
+          }
+        },
+        "overlapX": 10,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "d791e4baf5533379",
+        "markerNet": "LCD_MOSI",
+        "message": "LCD_MOSI(netport) 与 CAM_PWDN(netport) 视觉重叠 56.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netport",
+        "primitiveIds": [
+          "d791e4baf5533379",
+          "f92f27b87bdf6eea"
+        ],
+        "bbox": {
+          "minX": 303.5,
+          "minY": 639.5,
+          "maxX": 359.5,
+          "maxY": 650.5
+        },
+        "other": {
+          "primitiveId": "f92f27b87bdf6eea",
+          "componentType": "netport",
+          "net": "CAM_PWDN",
+          "bbox": {
+            "minX": 303.5,
+            "minY": 644.5,
+            "maxX": 359.5,
+            "maxY": 655.5
+          }
+        },
+        "overlapX": 56,
+        "overlapY": 6
+      },
+      {
+        "type": "marker-overlap",
+        "level": "warn",
+        "primitiveId": "e45fe78f049ae967",
+        "markerNet": "GND",
+        "message": "GND(netflag) 与 BTN_OK(netport) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset",
+        "componentType": "netflag",
+        "primitiveIds": [
+          "e45fe78f049ae967",
+          "ef9ed1aab9147e0d"
+        ],
+        "bbox": {
+          "minX": 889.5,
+          "minY": 259.5,
+          "maxX": 899.5,
+          "maxY": 280.5
+        },
+        "other": {
+          "primitiveId": "ef9ed1aab9147e0d",
+          "componentType": "netport",
+          "net": "BTN_OK",
+          "bbox": {
+            "minX": 869.5,
+            "minY": 264.5,
+            "maxX": 900.5,
+            "maxY": 275.5
+          }
+        },
+        "overlapX": 10,
+        "overlapY": 11
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "J2",
+        "primitiveId": "03b2a33b35b594d5",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "03b2a33b35b594d5",
+          "f92f27b87bdf6eea"
+        ],
+        "bbox": {
+          "minX": 300,
+          "minY": 655,
+          "maxX": 307.39306640625,
+          "maxY": 663
+        },
+        "overlapX": 3.89306640625,
+        "overlapY": 0.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW3",
+        "primitiveId": "089ceedb02d31120",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "089ceedb02d31120",
+          "b28f530b6810acba"
+        ],
+        "bbox": {
+          "minX": 720,
+          "minY": 390,
+          "maxX": 735.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW3",
+        "primitiveId": "089ceedb02d31120",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "089ceedb02d31120",
+          "0ec1c7cb64425a70"
+        ],
+        "bbox": {
+          "minX": 720,
+          "minY": 390,
+          "maxX": 735.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW2",
+        "primitiveId": "1ae67082dfcb6f73",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "1ae67082dfcb6f73",
+          "b9eab5ec439c4011"
+        ],
+        "bbox": {
+          "minX": 610,
+          "minY": 390,
+          "maxX": 625.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW2",
+        "primitiveId": "1ae67082dfcb6f73",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "1ae67082dfcb6f73",
+          "5fd2a1f5bd18a62c"
+        ],
+        "bbox": {
+          "minX": 610,
+          "minY": 390,
+          "maxX": 625.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW1",
+        "primitiveId": "485a7da2c2398f4e",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "485a7da2c2398f4e",
+          "1a17531a8b253d66"
+        ],
+        "bbox": {
+          "minX": 500,
+          "minY": 390,
+          "maxX": 515.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW4",
+        "primitiveId": "ba64010a9bd8e3af",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "ba64010a9bd8e3af",
+          "7fc718e73ace05e5"
+        ],
+        "bbox": {
+          "minX": 830,
+          "minY": 390,
+          "maxX": 845.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW4",
+        "primitiveId": "ba64010a9bd8e3af",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "ba64010a9bd8e3af",
+          "8611d68624a5e4cb"
+        ],
+        "bbox": {
+          "minX": 830,
+          "minY": 390,
+          "maxX": 845.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "SW5",
+        "primitiveId": "f36afe4368904a80",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "f36afe4368904a80",
+          "60a5de9694511874"
+        ],
+        "bbox": {
+          "minX": 940,
+          "minY": 390,
+          "maxX": 955.1689453125,
+          "maxY": 398
+        },
+        "overlapX": 15.1689453125,
+        "overlapY": 5.5
+      },
+      {
+        "type": "missing-partition",
+        "level": "warn",
+        "count": 28,
+        "message": "28 个器件的页没有功能分区框 — 铁律#15:`sch zones set` → `sch zone-draw`(整纸版式 `--mode partition`);交付前必须有"
+      },
+      {
+        "type": "missing-titleblock",
+        "level": "warn",
+        "count": 3,
+        "message": "图签未填:Name(图纸标题)、Drawed(设计者)、Description(图纸说明) — 交付图必须能认领(`sch titleblock --data '{\"Name\":\"…\",\"Drawed\":\"…\"}'`)"
+      }
+    ]
+  },
+  "type": "response",
+  "version": "v1"
+}

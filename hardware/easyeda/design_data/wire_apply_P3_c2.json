@@ -1,0 +1,607 @@
+{
+  "ok": true,
+  "succeeded": [
+    "C22:2",
+    "TP_SWDIO:1",
+    "TP_SWCLK:1",
+    "TP_SWO:1",
+    "TP_NRST:1",
+    "TP_UART_TX:1",
+    "TP_UART_RX:1",
+    "TP_BOOT0:1",
+    "TP_SWD_3V3:1",
+    "TP_SWD_GND:1"
+  ],
+  "connections": [
+    {
+      "pin": "C22:2",
+      "net": "GND",
+      "kind": "gnd",
+      "pinX": 800,
+      "pinY": 550,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 820,
+          "y": 550
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010501.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "6da6ca2ba93e2a47",
+      "flagPrimitiveId": "c4c776a452bd7b5e",
+      "state": "new"
+    },
+    {
+      "pin": "TP_SWDIO:1",
+      "net": "SWDIO",
+      "kind": "net_port_bi",
+      "pinX": 80,
+      "pinY": 130,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 100,
+          "y": 120
+        },
+        "score": 1002.8,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          },
+          {
+            "cost": 31,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 80,
+          "y": 120
+        }
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 11131.8,
+          "reason": "label overlaps a part bbox"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000000012.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 36,
+          "score": 1000000653.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "15cf01cb46305353",
+      "flagPrimitiveId": "e211fb503643a41a",
+      "warning": "落点带痕(score=1003):stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "TP_SWCLK:1",
+      "net": "SWCLK",
+      "kind": "net_port_bi",
+      "pinX": 170,
+      "pinY": 130,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 150,
+          "y": 100
+        },
+        "score": 1014.8,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 33,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 170,
+          "y": 100
+        }
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 2003.8,
+          "reason": "stub or label blocks another pin's exit"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 12131.8,
+          "reason": "label overlaps a part bbox"
+        },
+        {
+          "direction": "up",
+          "offset": 36,
+          "score": 1000000653.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "2d8808b6e8d780ce",
+      "flagPrimitiveId": "ef35b241979ec154",
+      "warning": "落点带痕(score=1015):stub runs through an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "TP_SWO:1",
+      "net": "SWO",
+      "kind": "net_port_bi",
+      "pinX": 260,
+      "pinY": 130,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 280,
+          "y": 120
+        },
+        "score": 2.8,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          },
+          {
+            "cost": 31,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 260,
+          "y": 120
+        }
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 14.8,
+          "reason": "netport elbowed off a vertical pin"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 11131.8,
+          "reason": "label overlaps a part bbox"
+        },
+        {
+          "direction": "up",
+          "offset": 36,
+          "score": 1000000653.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "9d25153ce0a85667",
+      "flagPrimitiveId": "ba881465596f1a8e",
+      "state": "new"
+    },
+    {
+      "pin": "TP_NRST:1",
+      "net": "NRST",
+      "kind": "net_port_bi",
+      "pinX": 350,
+      "pinY": 130,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 370,
+          "y": 120
+        },
+        "score": 2.8,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          },
+          {
+            "cost": 31,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 350,
+          "y": 120
+        }
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 14.8,
+          "reason": "netport elbowed off a vertical pin"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 131.8,
+          "reason": "netport folded vertical — label reads sideways"
+        },
+        {
+          "direction": "up",
+          "offset": 36,
+          "score": 1000000653.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "8fa24e1c67c333d7",
+      "flagPrimitiveId": "c6372a3e1d6de721",
+      "state": "new"
+    },
+    {
+      "pin": "TP_UART_TX:1",
+      "net": "DBG_UART_TX",
+      "kind": "net_port_bi",
+      "pinX": 80,
+      "pinY": 50,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 100,
+          "y": 40
+        },
+        "score": 1002.8,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          },
+          {
+            "cost": 31,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 80,
+          "y": 40
+        }
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000000012.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000131.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000012651.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "e9fcf6669e3d5032",
+      "flagPrimitiveId": "0abca16ce0ddc20e",
+      "warning": "落点带痕(score=1003):stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "TP_UART_RX:1",
+      "net": "DBG_UART_RX",
+      "kind": "net_port_bi",
+      "pinX": 170,
+      "pinY": 50,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 150,
+          "y": 20
+        },
+        "score": 1014.8,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 33,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 170,
+          "y": 20
+        }
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 2004.8,
+          "reason": "stub or label blocks another pin's exit"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001131.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000012651.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "10c2773287169b3e",
+      "flagPrimitiveId": "86c4e3af885ae629",
+      "warning": "落点带痕(score=1015):stub runs through an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "TP_BOOT0:1",
+      "net": "BOOT0",
+      "kind": "net_port_bi",
+      "pinX": 260,
+      "pinY": 50,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 280,
+          "y": 40
+        },
+        "score": 2.8,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          },
+          {
+            "cost": 31,
+            "desc": "netport elbowed off a vertical pin"
+          }
+        ],
+        "via": {
+          "x": 260,
+          "y": 40
+        }
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1014.8,
+          "reason": "label lies on an existing wire"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000131.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000011651.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "56d8c054788a2faa",
+      "flagPrimitiveId": "92f72a85b9fb7c30",
+      "state": "new"
+    },
+    {
+      "pin": "TP_SWD_3V3:1",
+      "net": "3V3",
+      "kind": "power",
+      "pinX": 640,
+      "pinY": 300,
+      "selected": {
+        "direction": "down",
+        "offset": 18,
+        "endPoint": {
+          "x": 640,
+          "y": 280
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 42,
+          "score": 1000000494.2,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "474091a85cff6512",
+      "flagPrimitiveId": "a73e08db1fa544fc",
+      "state": "new"
+    },
+    {
+      "pin": "TP_SWD_GND:1",
+      "net": "GND",
+      "kind": "gnd",
+      "pinX": 500,
+      "pinY": 300,
+      "selected": {
+        "direction": "down",
+        "offset": 18,
+        "endPoint": {
+          "x": 500,
+          "y": 280
+        },
+        "score": -28.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 36,
+          "score": 1000000503.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "97cbbcb4f336af1c",
+      "flagPrimitiveId": "f97789f39d09e370",
+      "state": "new"
+    }
+  ]
+}

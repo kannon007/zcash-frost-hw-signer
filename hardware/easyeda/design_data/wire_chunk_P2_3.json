@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "C14:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C14:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C15:1",
+      "kind": "power",
+      "net": "VBAT_RET"
+    },
+    {
+      "pin": "C15:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C16:1",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "C16:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C20:1",
+      "kind": "net_port_bi",
+      "net": "VCAP"
+    },
+    {
+      "pin": "C20:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C21:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C21:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C24:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C24:1",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "C25:1",
+      "kind": "net_port_bi",
+      "net": "OSC_IN"
+    },
+    {
+      "pin": "C25:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C26:1",
+      "kind": "net_port_bi",
+      "net": "OSC_OUT"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

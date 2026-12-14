@@ -1,0 +1,813 @@
+{
+  "ok": false,
+  "partial": true,
+  "succeeded": [
+    "R10:1",
+    "R11:2",
+    "R11:1",
+    "R14:2",
+    "R15:2",
+    "R16:2",
+    "R16:1",
+    "R17:2",
+    "R17:1",
+    "R20:2",
+    "R20:1",
+    "R21:2",
+    "R21:1"
+  ],
+  "failed": [
+    "R14:1",
+    "R15:1"
+  ],
+  "connections": [
+    {
+      "pin": "R10:1",
+      "net": "LCD_RST_N",
+      "kind": "net_port_bi",
+      "pinX": 780,
+      "pinY": 740,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 760,
+          "y": 740
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 2000000151.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "25e28983a0bd4afd",
+      "flagPrimitiveId": "9aa940dd3d4db018",
+      "state": "new"
+    },
+    {
+      "pin": "R11:2",
+      "net": "3V3",
+      "kind": "power",
+      "pinX": 820,
+      "pinY": 660,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 840,
+          "y": 660
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010501.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "ad62b148c17be373",
+      "flagPrimitiveId": "68c6e1543221cd99",
+      "state": "new"
+    },
+    {
+      "pin": "R11:1",
+      "net": "LCD_CS_N",
+      "kind": "net_port_bi",
+      "pinX": 780,
+      "pinY": 660,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 760,
+          "y": 660
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "ce4bd52fc0faebb7",
+      "flagPrimitiveId": "7133beff1d4d8500",
+      "state": "new"
+    },
+    {
+      "pin": "R14:2",
+      "net": "2V8_CAM",
+      "kind": "power",
+      "pinX": 470,
+      "pinY": 570,
+      "selected": {
+        "direction": "right",
+        "offset": 36,
+        "endPoint": {
+          "x": 505,
+          "y": 570
+        },
+        "score": -16.4,
+        "reasons": [
+          {
+            "cost": 3.6,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010501.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "e97048243f0dcb7f",
+      "flagPrimitiveId": "14bb530ca3f8baff",
+      "state": "new"
+    },
+    {
+      "pin": "R14:1",
+      "net": "CAM_SCCB_SDA",
+      "kind": "net_port_bi",
+      "pinX": 430,
+      "pinY": 570,
+      "selected": {
+        "direction": "left",
+        "offset": 162,
+        "endPoint": {
+          "x": 270,
+          "y": 570
+        },
+        "score": 2496.2,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "label lies on an existing wire"
+          },
+          {
+            "cost": 500,
+            "desc": "stub passes through a component bbox"
+          },
+          {
+            "cost": 16.2,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "error": "schematic.power.connect_pin failed: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (J2): wire segment 0 (430,570)→(270,570) enters component body",
+      "warning": "落点带痕(score=2496):label collides with an existing flag/port/label; label lies on an existing wire; stub passes through a component bbox —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "R15:2",
+      "net": "2V8_CAM",
+      "kind": "power",
+      "pinX": 470,
+      "pinY": 490,
+      "selected": {
+        "direction": "right",
+        "offset": 36,
+        "endPoint": {
+          "x": 505,
+          "y": 490
+        },
+        "score": -16.4,
+        "reasons": [
+          {
+            "cost": 3.6,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010501.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "90a2ad78cdbdb450",
+      "flagPrimitiveId": "5330f9563d67857c",
+      "state": "new"
+    },
+    {
+      "pin": "R15:1",
+      "net": "CAM_SCCB_SCL",
+      "kind": "net_port_bi",
+      "pinX": 430,
+      "pinY": 490,
+      "selected": {
+        "direction": "left",
+        "offset": 162,
+        "endPoint": {
+          "x": 270,
+          "y": 490
+        },
+        "score": 2496.2,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "label lies on an existing wire"
+          },
+          {
+            "cost": 500,
+            "desc": "stub passes through a component bbox"
+          },
+          {
+            "cost": 16.2,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000002151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "error": "schematic.power.connect_pin failed: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (J2): wire segment 0 (430,490)→(270,490) enters component body",
+      "warning": "落点带痕(score=2496):label collides with an existing flag/port/label; label lies on an existing wire; stub passes through a component bbox —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "R16:2",
+      "net": "LED_G_A",
+      "kind": "net_port_bi",
+      "pinX": 980,
+      "pinY": 660,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 1000,
+          "y": 660
+        },
+        "score": -28.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 24,
+          "score": 1000001502.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "a9ff280a76a7b024",
+      "flagPrimitiveId": "b3ea3b4611090073",
+      "state": "new"
+    },
+    {
+      "pin": "R16:1",
+      "net": "LED_STATUS_G",
+      "kind": "net_port_bi",
+      "pinX": 940,
+      "pinY": 660,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 920,
+          "y": 660
+        },
+        "score": 11981.8,
+        "reasons": [
+          {
+            "cost": 10000,
+            "desc": "label overlaps a part bbox"
+          },
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "label lies on an existing wire"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000011151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000011151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "ba3dff6e1399bbf7",
+      "flagPrimitiveId": "024b309a45550d22",
+      "warning": "落点带痕(score=11982):label overlaps a part bbox; label collides with an existing flag/port/label; label lies on an existing wire —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "R17:2",
+      "net": "LED_R_A",
+      "kind": "net_port_bi",
+      "pinX": 980,
+      "pinY": 490,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 1000,
+          "y": 490
+        },
+        "score": -28.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 24,
+          "score": 1000001502.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "66c84e8bbd0be7eb",
+      "flagPrimitiveId": "1b1a95c7fda71b27",
+      "state": "new"
+    },
+    {
+      "pin": "R17:1",
+      "net": "LED_TAMPER_R",
+      "kind": "net_port_bi",
+      "pinX": 940,
+      "pinY": 490,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 920,
+          "y": 490
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000010151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000011151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "1d458d2093dd1bea",
+      "flagPrimitiveId": "cbc96d4051dd7c03",
+      "state": "new"
+    },
+    {
+      "pin": "R20:2",
+      "net": "CAM_XCLK_FPC",
+      "kind": "net_port_bi",
+      "pinX": 470,
+      "pinY": 410,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 490,
+          "y": 410
+        },
+        "score": -28.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 24,
+          "score": 1000001502.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000002151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 48,
+          "score": 2000001154.8,
+          "reason": "stub touches an existing (foreign-net) wire (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "c6e74cd13ac86cec",
+      "flagPrimitiveId": "be35a87c015d3e84",
+      "state": "new"
+    },
+    {
+      "pin": "R20:1",
+      "net": "CAM_XCLK",
+      "kind": "net_port_bi",
+      "pinX": 430,
+      "pinY": 410,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 410,
+          "y": 410
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000002151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "8dc1628739a29e3a",
+      "flagPrimitiveId": "2201ae04b1e3e92d",
+      "state": "new"
+    },
+    {
+      "pin": "R21:2",
+      "net": "CAM_PIXCLK_FPC",
+      "kind": "net_port_bi",
+      "pinX": 470,
+      "pinY": 330,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 490,
+          "y": 330
+        },
+        "score": -28.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 24,
+          "score": 1000001502.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000001151.8,
+          "reason": "label enters title-block keep-out (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "46b4eb5504d454ba",
+      "flagPrimitiveId": "9937a2f2ff451841",
+      "state": "new"
+    },
+    {
+      "pin": "R21:1",
+      "net": "CAM_PIXCLK",
+      "kind": "net_port_bi",
+      "pinX": 430,
+      "pinY": 330,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 410,
+          "y": 330
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000002151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "f736742a473803d9",
+      "flagPrimitiveId": "0fec1ae527e18a97",
+      "state": "new"
+    }
+  ]
+}

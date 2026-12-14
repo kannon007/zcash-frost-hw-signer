@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "place_P4",
+    "doc": "d918b052723824a3"
+  },
+  "defaults": {
+    "timeoutSec": 60,
+    "retry": 1,
+    "continueOnError": false
+  },
+  "steps": [
+    {
+      "id": "move_J2",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "67f221fb07c4764d",
+        "patch": {
+          "x": 270,
+          "y": 540
+        }
+      }
+    },
+    {
+      "id": "move_J3",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "c1b8f7e54e07831e",
+        "patch": {
+          "x": 640,
+          "y": 640
+        }
+      }
+    },
+    {
+      "id": "move_SW1",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "2b0e7a151ed758ef",
+        "patch": {
+          "x": 510,
+          "y": 380
+        }
+      }
+    },
+    {
+      "id": "move_SW2",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "85ad29ff3e421aad",
+        "patch": {
+          "x": 620,
+          "y": 380
+        }
+      }
+    },
+    {
+      "id": "move_SW3",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "1bd61d55e8d4ce7b",
+        "patch": {
+          "x": 730,
+          "y": 380
+        }
+      }
+    },
+    {
+      "id": "move_SW4",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "23717398cbe463f0",
+        "patch": {
+          "x": 840,
+          "y": 380
+        }
+      }
+    },
+    {
+      "id": "move_SW5",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "60a1be17eaed65fc",
+        "patch": {
+          "x": 950,
+          "y": 380
+        }
+      }
+    },
+    {
+      "id": "move_LED1",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "d659a3473a0c508e",
+        "patch": {
+          "x": 960,
+          "y": 750
+        }
+      }
+    },
+    {
+      "id": "move_LED2",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "6cde18d5b9a599d9",
+        "patch": {
+          "x": 960,
+          "y": 570
+        }
+      }
+    },
+    {
+      "id": "move_R8",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "d2f75293634f3acf",
+        "patch": {
+          "x": 450,
+          "y": 730
+        }
+      }
+    },
+    {
+      "id": "move_R9",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "b82e95439edb8c89",
+        "patch": {
+          "x": 450,
+          "y": 650
+        }
+      }
+    },
+    {
+      "id": "move_R10",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "d20c098951a1f55b",
+        "patch": {
+          "x": 800,
+          "y": 740
+        }
+      }
+    },
+    {
+      "id": "move_R11",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "11f6972e3b74c16a",
+        "patch": {
+          "x": 800,
+          "y": 660
+        }
+      }
+    },
+    {
+      "id": "move_R14",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "277863479fe8f196",
+        "patch": {
+          "x": 450,
+          "y": 570
+        }
+      }
+    },
+    {
+      "id": "move_R15",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "adfd0c9a334fe639",
+        "patch": {
+          "x": 450,
+          "y": 490
+        }
+      }
+    },
+    {
+      "id": "move_R16",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "4dab0d43766a14cf",
+        "patch": {
+          "x": 960,
+          "y": 660
+        }
+      }
+    },
+    {
+      "id": "move_R17",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "8827f20bdcac1d86",
+        "patch": {
+          "x": 960,
+          "y": 490
+        }
+      }
+    },
+    {
+      "id": "move_R20",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "2bc5b2575bc5d184",
+        "patch": {
+          "x": 450,
+          "y": 410
+        }
+      }
+    },
+    {
+      "id": "move_R21",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "bf1121fefd726cd4",
+        "patch": {
+          "x": 450,
+          "y": 330
+        }
+      }
+    },
+    {
+      "id": "move_R22",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "db8f07844bb297ab",
+        "patch": {
+          "x": 800,
+          "y": 580
+        }
+      }
+    },
+    {
+      "id": "move_R23",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "c290b4d7ad72ec60",
+        "patch": {
+          "x": 800,
+          "y": 500
+        }
+      }
+    },
+    {
+      "id": "move_C19",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "8e1c7f5956ef65d1",
+        "patch": {
+          "x": 140,
+          "y": 160
+        }
+      }
+    },
+    {
+      "id": "move_C29",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "5bc2c93516a32e94",
+        "patch": {
+          "x": 280,
+          "y": 160
+        }
+      }
+    },
+    {
+      "id": "move_C30",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "a5d4019fdd318b2c",
+        "patch": {
+          "x": 510,
+          "y": 270
+        }
+      }
+    },
+    {
+      "id": "move_C31",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "0ab55a36977700a1",
+        "patch": {
+          "x": 620,
+          "y": 270
+        }
+      }
+    },
+    {
+      "id": "move_C32",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "ab2869fe0072cf74",
+        "patch": {
+          "x": 730,
+          "y": 270
+        }
+      }
+    },
+    {
+      "id": "move_C33",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "b331a441da0abd65",
+        "patch": {
+          "x": 840,
+          "y": 270
+        }
+      }
+    },
+    {
+      "id": "move_C34",
+      "action": "schematic.component.modify",
+      "payload": {
+        "primitiveId": "b74ea303fa9dc279",
+        "patch": {
+          "x": 950,
+          "y": 270
+        }
+      }
+    },
+    {
+      "id": "save_P4",
+      "action": "schematic.save",
+      "payload": {},
+      "assert": {
+        "$.saved": "true"
+      }
+    }
+  ]
+}

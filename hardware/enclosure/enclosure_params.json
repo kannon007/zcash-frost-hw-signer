@@ -1,0 +1,129 @@
+{
+  "pcb_w_nom": 56.0,
+  "pcb_h_nom": 108.0,
+  "pcb_t_nom": 1.6,
+  "pcb_tol_xy": 0.1,
+  "pcb_t_max": 1.72,
+  "inlay_gap": 0.15,
+  "seam_clearance": 0.04,
+  "axial_play_at_max": 0.06,
+  "wall_t": 2.25,
+  "back_wall_t": 2.0,
+  "cam_well_z": 1.0,
+  "front_wall_t": 2.0,
+  "z_shelf": 6.2,
+  "z_split": 8.0,
+  "lip_h": 1.2,
+  "lip_t": 1.1,
+  "total_z": 16.0,
+  "lcd_center_cad": [
+    0.0,
+    15.0
+  ],
+  "lcd_outer_wh": [
+    42.72,
+    60.26
+  ],
+  "lcd_view_wh": [
+    37.4,
+    49.6
+  ],
+  "lcd_header_h": 2.5,
+  "lcd_module_h": 3.0,
+  "cam_center_cad": [
+    0.0,
+    40.0
+  ],
+  "cam_aperture_d": 9.2,
+  "usb_center_xz": [
+    0.0,
+    9.5
+  ],
+  "usb_slot_wh": [
+    9.6,
+    3.8
+  ],
+  "usb_boot_wh": [
+    12.4,
+    6.4
+  ],
+  "usb_boot_depth": 1.8,
+  "tamp_center_cad": [
+    -19.0,
+    -22.0
+  ],
+  "tamp_boss_z_tip": 10.45,
+  "tamp_sw_free_h": 3.35,
+  "tamp_sw_act_h": 3.05,
+  "tamp_sw_stop_h": 2.3,
+  "mjf_tol_z": 0.15,
+  "btn_hole_d": 6.4,
+  "buttons_cad": [
+    {
+      "name": "UP",
+      "x": 0.0,
+      "y": -22.0
+    },
+    {
+      "name": "DOWN",
+      "x": 0.0,
+      "y": -39.0
+    },
+    {
+      "name": "LEFT",
+      "x": -10.0,
+      "y": -30.5
+    },
+    {
+      "name": "RIGHT",
+      "x": 10.0,
+      "y": -30.5
+    },
+    {
+      "name": "OK",
+      "x": 0.0,
+      "y": -30.5
+    }
+  ],
+  "leds_cad": [
+    {
+      "name": "LED1",
+      "x": 18.5,
+      "y": -22.0,
+      "d": 2.0
+    },
+    {
+      "name": "LED2",
+      "x": 18.5,
+      "y": -28.0,
+      "d": 2.0
+    }
+  ],
+  "mount_holes_cad": [
+    [
+      -23.5,
+      49.5
+    ],
+    [
+      23.5,
+      49.5
+    ],
+    [
+      -23.5,
+      -49.5
+    ],
+    [
+      23.5,
+      -49.5
+    ]
+  ],
+  "pcb_w_max": 56.2,
+  "pcb_h_max": 108.2,
+  "cavity_w": 56.5,
+  "cavity_h": 108.5,
+  "outer_w": 61.0,
+  "outer_h": 113.0,
+  "pcb_slot_z": 1.78,
+  "z_clamp": 7.98,
+  "z_top_inner": 14.0
+}

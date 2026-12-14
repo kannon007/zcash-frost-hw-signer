@@ -1,0 +1,16 @@
+[package]
+name = "qr-ur-transport"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kannon007/zcash-frost-hw-signer"
+description = "Air-gapped Blockchain Commons UR 2.0 fountain transport and pure-Rust no_std QR encoder/decoder for Zcash Shielded FROST hardware signer"
+
+[features]
+default = []
+std = ["ur/std", "minicbor/std"]
+
+[dependencies]
+ur = { version = "0.5", default-features = false }
+minicbor = { version = "2.0", default-features = false, features = ["alloc"] }
+qrcodegen-no-heap = "1.8"

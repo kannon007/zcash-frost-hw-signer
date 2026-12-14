@@ -1,0 +1,290 @@
+{
+  "connections": [
+    {
+      "pin": "U5:1",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "U5:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U5:4",
+      "kind": "net_port_bi",
+      "net": "SE_GPO_INT"
+    },
+    {
+      "pin": "U5:5",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_MOSI"
+    },
+    {
+      "pin": "U5:6",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_MISO"
+    },
+    {
+      "pin": "U5:7",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_SCK"
+    },
+    {
+      "pin": "U5:8",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_CS_N"
+    },
+    {
+      "pin": "U5:10",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U5:11",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "U5:12",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U5:23",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U5:24",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "U5:33",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Q2:3",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "Q2:1",
+      "kind": "net_port_bi",
+      "net": "SE_PWR_EN_N"
+    },
+    {
+      "pin": "Q2:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U6:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U6:3",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SDA"
+    },
+    {
+      "pin": "U6:8",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SCL"
+    },
+    {
+      "pin": "U6:9",
+      "kind": "net_port_bi",
+      "net": "SE_OPTIGA_RST_N"
+    },
+    {
+      "pin": "U6:10",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U6:11",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW6:1",
+      "kind": "net_port_bi",
+      "net": "TAMP_IN1"
+    },
+    {
+      "pin": "SW6:2",
+      "kind": "net_port_bi",
+      "net": "TAMP_IN1"
+    },
+    {
+      "pin": "SW6:3",
+      "kind": "net_port_bi",
+      "net": "TAMP_COMMON"
+    },
+    {
+      "pin": "SW6:4",
+      "kind": "net_port_bi",
+      "net": "TAMP_COMMON"
+    },
+    {
+      "pin": "R6:2",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "R6:1",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_CS_N"
+    },
+    {
+      "pin": "R7:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R7:1",
+      "kind": "net_port_bi",
+      "net": "SE_OPTIGA_RST_N"
+    },
+    {
+      "pin": "R12:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R12:1",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SDA"
+    },
+    {
+      "pin": "R13:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R13:1",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SCL"
+    },
+    {
+      "pin": "R18:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R18:1",
+      "kind": "net_port_bi",
+      "net": "SE_PWR_EN_N"
+    },
+    {
+      "pin": "R19:2",
+      "kind": "net_port_bi",
+      "net": "TAMP_COMMON"
+    },
+    {
+      "pin": "R19:1",
+      "kind": "net_port_bi",
+      "net": "TAMP_OUT1"
+    },
+    {
+      "pin": "R24:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R24:1",
+      "kind": "net_port_bi",
+      "net": "TAMP_COMMON"
+    },
+    {
+      "pin": "C17:1",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "C17:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C18:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C18:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C22:1",
+      "kind": "power",
+      "net": "SE_3V3"
+    },
+    {
+      "pin": "C22:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "TP_SWDIO:1",
+      "kind": "net_port_bi",
+      "net": "SWDIO"
+    },
+    {
+      "pin": "TP_SWCLK:1",
+      "kind": "net_port_bi",
+      "net": "SWCLK"
+    },
+    {
+      "pin": "TP_SWO:1",
+      "kind": "net_port_bi",
+      "net": "SWO"
+    },
+    {
+      "pin": "TP_NRST:1",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "TP_UART_TX:1",
+      "kind": "net_port_bi",
+      "net": "DBG_UART_TX"
+    },
+    {
+      "pin": "TP_UART_RX:1",
+      "kind": "net_port_bi",
+      "net": "DBG_UART_RX"
+    },
+    {
+      "pin": "TP_BOOT0:1",
+      "kind": "net_port_bi",
+      "net": "BOOT0"
+    },
+    {
+      "pin": "TP_SWD_3V3:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "TP_SWD_GND:1",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "pcb_layers_rot",
+    "doc": "031ddce73bf3cd5e"
+  },
+  "defaults": {
+    "timeoutSec": 60,
+    "retry": 1,
+    "continueOnError": false
+  },
+  "steps": [
+    {
+      "id": "lr_U1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "7da66d17e8c444b9",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_U5",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "0ead8ece53f3fbac",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_Q2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "7b0dc99e9010187f",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_U6",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b932b6e4a1e95812",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_F1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "f527bdf9ec6d8a4c",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_D1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "0ff3881dc2fc6dae",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_Q1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "5634974f88df86d2",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_D2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "a1ce0a8b5f6651b0",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_D_BAT_DNP",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "ecbdd8f628d13942",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_U2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "138123970006785a",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_U3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "55f5a0d086b0d001",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_U4",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bc2057174cc65ef6",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_D3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "0b793f8750058951",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_FB1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "29fa641faffb3a34",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_J2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bd06ba178b3239a1",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_Y1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "9b2fe98261aff84d",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_Y2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "35073f776a37483e",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "12d054ebcf64631e",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_R2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "d3d4bfc6e42e25a1",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_R3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "8a3587112e0d8fb2",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R4",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "889480586d2e72b1",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R5",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "4c67713ff53d4e42",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R6",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "860bc73f91cde451",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R7",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bcfb83966a9007d2",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_R8",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "2261621ccde19e7d",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R9",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "16e71f27bf1db3cf",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R10",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "422009d7e86d1149",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R11",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "525b771869cde97c",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R12",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "d00acc79c7ac5bc0",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R13",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "3dd0a81ea0d459c3",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R14",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "c32566aa7ed3625a",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R15",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "45d79ceab197b595",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R18",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "37ccd14fb261f2a0",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R19",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "75db5ef3005226c3",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R20",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b0408229b05bb461",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_R21",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "132d5af906909d3c",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_R22",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "c4a0e0e4d1a8b045",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R23",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "2b48278bf6a68679",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_R24",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "fd9c6aa6ac39fe67",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C1",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b090dae03001bb0c",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "2f900eb51c8fa06c",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bab5280c4c3bda89",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C4",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "3ef89c746047aa9f",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C5",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "8d2778ef4a2d4ec5",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C6",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "ccfbc012362035c2",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C7",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "fbfa071b120ce06a",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C8",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "397af81cbe213df6",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C9",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "5da45cda25cec38b",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C10",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "efa1179332e13830",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C11",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "326825921ee13c81",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C12",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "c594c7738f5c9d01",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C13",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "2f8091904c4ad72d",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C14",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "58187a968b326cc0",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C15",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "5e8c97b0051f9c09",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C16",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "978553a6c8f15f88",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C17",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "1e70e83e4354a489",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C18",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "ef735c847b22bf8b",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C19",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "e847e89b3aa7d8e7",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C20",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "d82508785fd282ce",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C21",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "fddbd837c0afa8cd",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C22",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "2e42e81ee784bccf",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C23",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "3d4589b44fa0470b",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C24",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "c38a1d0aafa5e77d",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C25",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "088db2887affc935",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C26",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "a96cdb8545176cc3",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C27",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "e44d682596d49416",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C28",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "d7e80d6fa7b8855b",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C29",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "e9ee0bfb03c47c3f",
+        "patch": {
+          "layer": "bottom",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "lr_C30",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "ba8fd169538407be",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C31",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "afe577db36ea3ae0",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C32",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "477b7557f3dffe05",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C33",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b16803a3389b50c7",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_C34",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b1c7e8e48f3bd70e",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_5V",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "9890fa0ee52036ac",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_3V3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b9a6c2ec1776067f",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_2V8",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "83cc23729d90c48c",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_1V5",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "f1804bfb4bbb9f62",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_GND",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "7f14577e7c1c4c1e",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_SWDIO",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "19d6b37352c68cf0",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_SWCLK",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bb918b9e2704de40",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_SWO",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "a5d025b918fe2b3a",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_NRST",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "0fa052499aa4f484",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_UART_TX",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "f12f5c861e453989",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_UART_RX",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "2febfe807e1ac4da",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_BOOT0",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "e8ec67c44f94ea03",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_SWD_3V3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "14f4281e5f74f9f4",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "lr_TP_SWD_GND",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "f80c4fcdfe67b021",
+        "patch": {
+          "layer": "bottom"
+        }
+      }
+    },
+    {
+      "id": "save_p1",
+      "action": "pcb.save",
+      "payload": {},
+      "assert": {
+        "$.saved": "true"
+      }
+    }
+  ]
+}

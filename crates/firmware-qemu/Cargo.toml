@@ -1,0 +1,29 @@
+[workspace]
+
+[package]
+name = "firmware-qemu"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kannon007/zcash-frost-hw-signer"
+description = "Bare-metal ARM Cortex-M33 (MPS2-AN505 / STM32U585 memory budget) QEMU verification firmware for Zcash FROST hardware signer"
+
+[dependencies]
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+cortex-m-semihosting = "0.6"
+critical-section = "1.2"
+embedded-alloc = "0.7"
+frost-signer-core = { path = "../frost-signer-core", default-features = false }
+qr-ur-transport = { path = "../qr-ur-transport", default-features = false }
+rand_chacha = { version = "0.3.1", default-features = false }
+rand_core = { version = "0.6.4", default-features = false }
+se-sim = { path = "../se-sim", default-features = false }
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+overflow-checks = false

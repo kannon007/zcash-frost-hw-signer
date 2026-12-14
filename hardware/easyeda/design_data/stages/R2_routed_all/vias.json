@@ -1,0 +1,2968 @@
+{
+  "count": 329,
+  "precise": false,
+  "precision": "display",
+  "vias": [
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "886b6dc56bd96095",
+      "x": 916,
+      "y": 3464
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "1d4ca0f252fd5aa9",
+      "x": 956,
+      "y": 3424
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_VSYNC",
+      "primitiveId": "ff55024cfac5aec4",
+      "x": 996,
+      "y": 3464
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_HSYNC",
+      "primitiveId": "92240d28a1da8593",
+      "x": 1032,
+      "y": 3424
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "bff8ceeebf0e5e99",
+      "x": 1072,
+      "y": 3464
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK_FPC",
+      "primitiveId": "1229c08a84821cb6",
+      "x": 1112,
+      "y": 3424
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PIXCLK_FPC",
+      "primitiveId": "eda475632b87ea6e",
+      "x": 1192,
+      "y": 3424
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D3",
+      "primitiveId": "0214cac5149473bc",
+      "x": 1232,
+      "y": 3464
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D2",
+      "primitiveId": "c32706f1803340d4",
+      "x": 1268,
+      "y": 3424
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_VSYNC",
+      "primitiveId": "3810a336d822d403",
+      "x": 724,
+      "y": 2432
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWO",
+      "primitiveId": "ec029ee5a0690818",
+      "x": 724,
+      "y": 2352
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_RX",
+      "primitiveId": "de6cfbceeb8ee957",
+      "x": 984,
+      "y": 1956
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK",
+      "primitiveId": "0b217fc0c7f1d9f1",
+      "x": 1024,
+      "y": 1916
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D2",
+      "primitiveId": "feb783a2bd057cd2",
+      "x": 1064,
+      "y": 1956
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D0",
+      "primitiveId": "f87ce060760231e8",
+      "x": 1104,
+      "y": 1916
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "dabf1619ada9268f",
+      "x": 1180,
+      "y": 1916
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_RST_N",
+      "primitiveId": "202a70831fd0d368",
+      "x": 1220,
+      "y": 1956
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_HSYNC",
+      "primitiveId": "6920366f4288bf07",
+      "x": 1260,
+      "y": 1916
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_MISO",
+      "primitiveId": "4cf2776657fb1d40",
+      "x": 1300,
+      "y": 1956
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_GPO_INT",
+      "primitiveId": "889470f1b9490fe7",
+      "x": 1520,
+      "y": 2156
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_OK",
+      "primitiveId": "498ca9ca6b9bf8b3",
+      "x": 1520,
+      "y": 2232
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_DOWN",
+      "primitiveId": "e859d21170812187",
+      "x": 1520,
+      "y": 2312
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_BL_PWM",
+      "primitiveId": "db4ed70e418410ca",
+      "x": 1520,
+      "y": 2392
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_DC",
+      "primitiveId": "7e74102a5f48cb4f",
+      "x": 1480,
+      "y": 2432
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "97daaf30e18aee76",
+      "x": 1480,
+      "y": 2508
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3A",
+      "primitiveId": "56fcc12290e26b9f",
+      "x": 1260,
+      "y": 2708
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_OPTIGA_RST_N",
+      "primitiveId": "481bac0fa8a565d8",
+      "x": 1180,
+      "y": 2708
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC_OUT",
+      "primitiveId": "1ff251046e30ee4f",
+      "x": 1104,
+      "y": 2708
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC32_OUT",
+      "primitiveId": "520f3ea1d7d944f4",
+      "x": 1024,
+      "y": 2708
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "TAMP_IN1",
+      "primitiveId": "1eb4cf0b75b6c0e7",
+      "x": 984,
+      "y": 2748
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D7",
+      "primitiveId": "b0fdb14b1e8955a2",
+      "x": 944,
+      "y": 2708
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_STATUS_G",
+      "primitiveId": "1509c83a860bc2ea",
+      "x": 868,
+      "y": 2708
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_SCK",
+      "primitiveId": "5e637277ec9cb0c4",
+      "x": 1320,
+      "y": 1988
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_SCK",
+      "primitiveId": "df1e3785e72af7b6",
+      "x": 432,
+      "y": 2232
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_MOSI",
+      "primitiveId": "b7b58380f3c3c7fe",
+      "x": 1448,
+      "y": 2452
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_RST_N",
+      "primitiveId": "f1737ee6595909d1",
+      "x": 800,
+      "y": 1516
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_RST_N",
+      "primitiveId": "ed8a446ab14156c5",
+      "x": 1500,
+      "y": 2412
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_RST_N",
+      "primitiveId": "35bf4cbc0444f307",
+      "x": 976,
+      "y": 3392
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_RST_N",
+      "primitiveId": "0e6de70458a224c4",
+      "x": 604,
+      "y": 3052
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_RST_N",
+      "primitiveId": "9137e631a4effd95",
+      "x": 864,
+      "y": 2788
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_RST_N",
+      "primitiveId": "38b060de1bb6a7fa",
+      "x": 1220,
+      "y": 2116
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_RST_N",
+      "primitiveId": "8ec2e842365edc75",
+      "x": 1220,
+      "y": 1984
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_LEFT",
+      "primitiveId": "a1f4bb46eed4f513",
+      "x": 592,
+      "y": 1188
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_LEFT",
+      "primitiveId": "c2ec5f98a30cd458",
+      "x": 1336,
+      "y": 1960
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_LEFT",
+      "primitiveId": "936026e3d586af3a",
+      "x": 1356,
+      "y": 2292
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "TAMP_OUT1",
+      "primitiveId": "be5f81e64bd851f5",
+      "x": 1100,
+      "y": 2424
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "TAMP_OUT1",
+      "primitiveId": "950638d896ed6c2a",
+      "x": 1140,
+      "y": 2452
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_TAMPER_R",
+      "primitiveId": "524b81c105b83fc5",
+      "x": 1240,
+      "y": 1696
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_TAMPER_R",
+      "primitiveId": "281a1ae2c4fda019",
+      "x": 1168,
+      "y": 1800
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_TAMPER_R",
+      "primitiveId": "8b78b7faca9faf05",
+      "x": 884,
+      "y": 2212
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBAT_RET",
+      "primitiveId": "94797f662f91e00d",
+      "x": 1320,
+      "y": 2680
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBAT_RET",
+      "primitiveId": "f11baf47325a22c0",
+      "x": 964,
+      "y": 2684
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3A",
+      "primitiveId": "36f1336958fc39ea",
+      "x": 1500,
+      "y": 2136
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3A",
+      "primitiveId": "0e6a7e58b4620c6f",
+      "x": 1292,
+      "y": 2700
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3A",
+      "primitiveId": "8d6472b845c354f1",
+      "x": 1280,
+      "y": 2728
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "USB_CC2",
+      "primitiveId": "e709f6e5b500d832",
+      "x": 1172,
+      "y": 144
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "USB_CC1",
+      "primitiveId": "d202db3aca88fc65",
+      "x": 1032,
+      "y": 144
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_MOSI",
+      "primitiveId": "56d868ced2f8c896",
+      "x": 1280,
+      "y": 1988
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_MOSI",
+      "primitiveId": "dad4d19efa2f9993",
+      "x": 908,
+      "y": 2196
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_MOSI",
+      "primitiveId": "0e2a2f93cf49ff3e",
+      "x": 856,
+      "y": 2208
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_MOSI",
+      "primitiveId": "1bb6f63d19d1b9f0",
+      "x": 400,
+      "y": 2232
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_GPO_INT",
+      "primitiveId": "fd390b946d3f5cbd",
+      "x": 1496,
+      "y": 2180
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_GPO_INT",
+      "primitiveId": "af714e84127a04bd",
+      "x": 1200,
+      "y": 2256
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_GPO_INT",
+      "primitiveId": "8795d9743d381650",
+      "x": 380,
+      "y": 2252
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_OPTIGA_RST_N",
+      "primitiveId": "dca7b0695351915e",
+      "x": 1764,
+      "y": 2076
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_OPTIGA_RST_N",
+      "primitiveId": "905e80b9332d2cb8",
+      "x": 1792,
+      "y": 2076
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_OPTIGA_RST_N",
+      "primitiveId": "78d10f1f3ba134c0",
+      "x": 1380,
+      "y": 2648
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_CS_N",
+      "primitiveId": "2aefd00a0191a26a",
+      "x": 472,
+      "y": 2044
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_SPI_CS_N",
+      "primitiveId": "a3e5610d1d2fe629",
+      "x": 464,
+      "y": 2200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SDA",
+      "primitiveId": "f7ae4835c3246903",
+      "x": 1812,
+      "y": 2052
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SDA",
+      "primitiveId": "6053eff70d6fc0f8",
+      "x": 1812,
+      "y": 2244
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SDA",
+      "primitiveId": "b485b0278f5a8821",
+      "x": 1456,
+      "y": 2600
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SDA",
+      "primitiveId": "34f782f802237755",
+      "x": 1152,
+      "y": 2700
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SCL",
+      "primitiveId": "90e2c924b0acce17",
+      "x": 1812,
+      "y": 1936
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SCL",
+      "primitiveId": "d179af1aecb98156",
+      "x": 1832,
+      "y": 2072
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SCL",
+      "primitiveId": "3fa00e98875830b4",
+      "x": 1840,
+      "y": 2044
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SCL",
+      "primitiveId": "78e17a8c9308d379",
+      "x": 1384,
+      "y": 2592
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SCL",
+      "primitiveId": "58266fa403d89cb2",
+      "x": 1332,
+      "y": 2580
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_I2C_SCL",
+      "primitiveId": "395eb66c1d81b611",
+      "x": 1164,
+      "y": 2580
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK_FPC",
+      "primitiveId": "5619fd537b45a40d",
+      "x": 1112,
+      "y": 3064
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PIXCLK_FPC",
+      "primitiveId": "e126c2804837d1b1",
+      "x": 1132,
+      "y": 3152
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_TX",
+      "primitiveId": "d8da16aa9b8bd155",
+      "x": 908,
+      "y": 1396
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_TX",
+      "primitiveId": "f52e5c9c007c1d1d",
+      "x": 1004,
+      "y": 1936
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_RX",
+      "primitiveId": "480d8ca71b2344ec",
+      "x": 1200,
+      "y": 1504
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_RX",
+      "primitiveId": "10cf330c36920e17",
+      "x": 1260,
+      "y": 1716
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_RX",
+      "primitiveId": "e31ba3057e2a1d1c",
+      "x": 1188,
+      "y": 1820
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_RX",
+      "primitiveId": "11578d671f17a4c0",
+      "x": 1108,
+      "y": 1888
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "DBG_UART_RX",
+      "primitiveId": "dd477b45c9c2389a",
+      "x": 976,
+      "y": 1928
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWCLK",
+      "primitiveId": "0a888cb6e6447e8d",
+      "x": 756,
+      "y": 1820
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWCLK",
+      "primitiveId": "87a18a89e3b0fbee",
+      "x": 756,
+      "y": 2096
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D7",
+      "primitiveId": "a77e20ac34f988bd",
+      "x": 944,
+      "y": 2736
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D6",
+      "primitiveId": "101342cf4b745de0",
+      "x": 964,
+      "y": 2812
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D6",
+      "primitiveId": "a6eee8c2e1681aa2",
+      "x": 924,
+      "y": 2784
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_BL_PWM",
+      "primitiveId": "9d03897a1b6a377c",
+      "x": 1392,
+      "y": 1548
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_BL_PWM",
+      "primitiveId": "c207215743448b13",
+      "x": 1480,
+      "y": 2036
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_BL_PWM",
+      "primitiveId": "5b206a38c22abe55",
+      "x": 1428,
+      "y": 2072
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_BL_PWM",
+      "primitiveId": "c64c2115b06dbbe3",
+      "x": 1356,
+      "y": 2392
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_BL_PWM",
+      "primitiveId": "52423d8537dc7777",
+      "x": 1496,
+      "y": 2376
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC32_IN",
+      "primitiveId": "ba05ab6075c29093",
+      "x": 1540,
+      "y": 2676
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC32_IN",
+      "primitiveId": "d3c74567a0f6d97b",
+      "x": 1044,
+      "y": 2728
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC32_OUT",
+      "primitiveId": "66fb201f40330d0e",
+      "x": 1800,
+      "y": 2604
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK",
+      "primitiveId": "38e2ff53d94271fa",
+      "x": 1012,
+      "y": 2756
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK",
+      "primitiveId": "9205ce79f35bf2fc",
+      "x": 1024,
+      "y": 2148
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK",
+      "primitiveId": "bbfd8d48e2dd21ba",
+      "x": 1024,
+      "y": 2076
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK",
+      "primitiveId": "d6996524d9be24a9",
+      "x": 1024,
+      "y": 1976
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_XCLK",
+      "primitiveId": "c8861d937654eb84",
+      "x": 1024,
+      "y": 1876
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWO",
+      "primitiveId": "6b5df3b776171065",
+      "x": 732,
+      "y": 1448
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWO",
+      "primitiveId": "474685730595b041",
+      "x": 724,
+      "y": 2200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWO",
+      "primitiveId": "78eec65fd4725087",
+      "x": 724,
+      "y": 2324
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWDIO",
+      "primitiveId": "549ce64529ee7498",
+      "x": 700,
+      "y": 1688
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWDIO",
+      "primitiveId": "a13ad6c2b150d6a2",
+      "x": 700,
+      "y": 1856
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWDIO",
+      "primitiveId": "62fa31fa58a9528e",
+      "x": 832,
+      "y": 1984
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SWDIO",
+      "primitiveId": "4360a4045626c602",
+      "x": 924,
+      "y": 1988
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D4",
+      "primitiveId": "0f961fa5474e1ef6",
+      "x": 976,
+      "y": 2912
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D4",
+      "primitiveId": "8082d3af7ddb781c",
+      "x": 904,
+      "y": 2676
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC_IN",
+      "primitiveId": "75a08025969c973f",
+      "x": 1884,
+      "y": 2432
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC_IN",
+      "primitiveId": "8cb47899fa40f339",
+      "x": 1792,
+      "y": 2432
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC_IN",
+      "primitiveId": "00611e60f648ae5a",
+      "x": 1496,
+      "y": 2608
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC_IN",
+      "primitiveId": "b4be6cb34276fa87",
+      "x": 1432,
+      "y": 2652
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "OSC_IN",
+      "primitiveId": "a6a9591f08aa1bac",
+      "x": 1076,
+      "y": 2700
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PIXCLK",
+      "primitiveId": "3ac6710cb2d8bd33",
+      "x": 1004,
+      "y": 2792
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PIXCLK",
+      "primitiveId": "27ee3c61e002c795",
+      "x": 1240,
+      "y": 2096
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_SCK",
+      "primitiveId": "d24c6e3edb002c4f",
+      "x": 1312,
+      "y": 1588
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_SCK",
+      "primitiveId": "2236208c1bc979e6",
+      "x": 1448,
+      "y": 1904
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_SCK",
+      "primitiveId": "2d5d1a45000e9421",
+      "x": 1380,
+      "y": 2072
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_SCK",
+      "primitiveId": "2fa314a21d36a40a",
+      "x": 1356,
+      "y": 2488
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_PWR_EN_N",
+      "primitiveId": "c145b8c675e4e398",
+      "x": 828,
+      "y": 2072
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_PWR_EN_N",
+      "primitiveId": "0c18e3c856292229",
+      "x": 864,
+      "y": 2116
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_PWR_EN_N",
+      "primitiveId": "e22308dc2bbd0e1d",
+      "x": 916,
+      "y": 2168
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_PWR_EN_N",
+      "primitiveId": "33c31523cd0910e0",
+      "x": 1064,
+      "y": 2176
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_PWR_EN_N",
+      "primitiveId": "8a46eba16c99b70d",
+      "x": 1260,
+      "y": 2140
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_PWR_EN_N",
+      "primitiveId": "b25964ccf2630b52",
+      "x": 1348,
+      "y": 2200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "84e81cca137f01c2",
+      "x": 1232,
+      "y": 1472
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "f5c852a4faf4c711",
+      "x": 1140,
+      "y": 1456
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "d30465e16e01d718",
+      "x": 968,
+      "y": 1476
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "aad2c70cf87a85c5",
+      "x": 1480,
+      "y": 1936
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "6bc33a46bf2df28d",
+      "x": 1496,
+      "y": 2060
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "189d1545b1ec3cc0",
+      "x": 1512,
+      "y": 2272
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_CS_N",
+      "primitiveId": "7456a76ddd4c2e23",
+      "x": 1460,
+      "y": 2528
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D5",
+      "primitiveId": "f3e1a860f6d91f00",
+      "x": 976,
+      "y": 3116
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D5",
+      "primitiveId": "33d21a0f9861a0c7",
+      "x": 756,
+      "y": 2264
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D0",
+      "primitiveId": "6946963652bfb730",
+      "x": 1092,
+      "y": 3140
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D0",
+      "primitiveId": "33d3a1a777c4c942",
+      "x": 964,
+      "y": 2768
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D0",
+      "primitiveId": "5420f9760cd352d5",
+      "x": 1104,
+      "y": 1944
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_RIGHT",
+      "primitiveId": "ef254d7db0d0c5cf",
+      "x": 1408,
+      "y": 1000
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_RIGHT",
+      "primitiveId": "aa3e56fb0c2501ac",
+      "x": 1584,
+      "y": 1000
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_RIGHT",
+      "primitiveId": "560f0b5c14703705",
+      "x": 1448,
+      "y": 1472
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_RIGHT",
+      "primitiveId": "a06a87765ec54e32",
+      "x": 1540,
+      "y": 1820
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_RIGHT",
+      "primitiveId": "a9ec06f75ff024d4",
+      "x": 1376,
+      "y": 2028
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_RIGHT",
+      "primitiveId": "254212726eb40b67",
+      "x": 1348,
+      "y": 2232
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D3",
+      "primitiveId": "f3c4ce4f80e5f20b",
+      "x": 1044,
+      "y": 2836
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_D3",
+      "primitiveId": "726ff26736e6d196",
+      "x": 996,
+      "y": 2116
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "e5e27903d2003f23",
+      "x": 984,
+      "y": 1308
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "1c52df7c39ad37a4",
+      "x": 1196,
+      "y": 1308
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "2526f9e793aa260e",
+      "x": 1216,
+      "y": 1432
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "2333e688b2b68d04",
+      "x": 1448,
+      "y": 1704
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "0af7b8b361872ad7",
+      "x": 1500,
+      "y": 1912
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "90f95f80c9fd2226",
+      "x": 1532,
+      "y": 2024
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "1270210f1ad7fc41",
+      "x": 1548,
+      "y": 2124
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "5b94ef313703d3bc",
+      "x": 1496,
+      "y": 2212
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_UP",
+      "primitiveId": "f7a8fe87500c6c99",
+      "x": 1480,
+      "y": 2352
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "b09cb6f675635696",
+      "x": 1232,
+      "y": 1772
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "fac17537a93758a5",
+      "x": 928,
+      "y": 1576
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "aaaf621ff184d077",
+      "x": 800,
+      "y": 1576
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "7f49f043c2ac16d9",
+      "x": 1108,
+      "y": 1396
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "f59a05e0e92e8f6e",
+      "x": 1244,
+      "y": 1876
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "0640d491de3aa6ac",
+      "x": 1060,
+      "y": 2148
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "caa368587f75c392",
+      "x": 1044,
+      "y": 2196
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "95b77e51472dbfc2",
+      "x": 948,
+      "y": 2200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "f6a58206a86b904a",
+      "x": 904,
+      "y": 2296
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BOOT0",
+      "primitiveId": "ce85fbe2e60d4317",
+      "x": 848,
+      "y": 2448
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_OK",
+      "primitiveId": "7df6d62fab26f01f",
+      "x": 1220,
+      "y": 1060
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "77457f4011e9e083",
+      "x": 948,
+      "y": 3396
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "5b774a82d2f79f46",
+      "x": 980,
+      "y": 3296
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "16db4cbac464549a",
+      "x": 1072,
+      "y": 3064
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "2c20b9935b00a656",
+      "x": 1440,
+      "y": 2728
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "b72f26b2c4ec9980",
+      "x": 1260,
+      "y": 2196
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "2d45858555196a6f",
+      "x": 1268,
+      "y": 2084
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "e226fd09cf87b979",
+      "x": 1180,
+      "y": 1976
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SCL",
+      "primitiveId": "c6092e145f2ff117",
+      "x": 1160,
+      "y": 1936
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "f749e4d2fb158459",
+      "x": 944,
+      "y": 3468
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "427d384055d1c7f0",
+      "x": 1420,
+      "y": 2952
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "1020051d61beb5d9",
+      "x": 1468,
+      "y": 2728
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "cf9e938701979a03",
+      "x": 1272,
+      "y": 2332
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "ea22b6b033040e6a",
+      "x": 1200,
+      "y": 2284
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_SCCB_SDA",
+      "primitiveId": "b3cc5efcfaaa161d",
+      "x": 1160,
+      "y": 2080
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PWDN",
+      "primitiveId": "1e050b91e5a9a830",
+      "x": 660,
+      "y": 2992
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PWDN",
+      "primitiveId": "cb77c945d2aa02a9",
+      "x": 604,
+      "y": 2936
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PWDN",
+      "primitiveId": "968f122c3bf07181",
+      "x": 864,
+      "y": 2472
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PWDN",
+      "primitiveId": "dbfeb1f59d8f5586",
+      "x": 1072,
+      "y": 2264
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PWDN",
+      "primitiveId": "0edabd48e99e12c2",
+      "x": 1140,
+      "y": 2196
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "CAM_PWDN",
+      "primitiveId": "27720d755b1009d4",
+      "x": 1200,
+      "y": 2136
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_DOWN",
+      "primitiveId": "99b5695e8a2988dd",
+      "x": 1016,
+      "y": 664
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "BTN_DOWN",
+      "primitiveId": "398c520382642e2f",
+      "x": 1188,
+      "y": 664
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_STATUS_G",
+      "primitiveId": "cfc270caec3d49c2",
+      "x": 1560,
+      "y": 2024
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_STATUS_G",
+      "primitiveId": "9b903b2a7481ab38",
+      "x": 1272,
+      "y": 2304
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_STATUS_G",
+      "primitiveId": "4d1dba63ecbda3da",
+      "x": 1068,
+      "y": 2580
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LED_STATUS_G",
+      "primitiveId": "ffab1ce9b5137ca0",
+      "x": 980,
+      "y": 2580
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "LCD_SCK_HDR",
+      "primitiveId": "cd2cedaa3747a010",
+      "x": 1272,
+      "y": 1544
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "TAMP_COMMON",
+      "primitiveId": "35028a7ae64e7918",
+      "x": 404,
+      "y": 1380
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "TAMP_COMMON",
+      "primitiveId": "d6b54f7b59bb2da5",
+      "x": 356,
+      "y": 1428
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "TAMP_COMMON",
+      "primitiveId": "3be2507ea9c08205",
+      "x": 200,
+      "y": 1496
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBUS_RAW",
+      "primitiveId": "d457f914a26df4b9",
+      "x": 1004,
+      "y": 308
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBUS_RAW",
+      "primitiveId": "56c4053ea228cbde",
+      "x": 1032,
+      "y": 316
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBUS_RAW",
+      "primitiveId": "d4442165a1382688",
+      "x": 1192,
+      "y": 308
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBUS_FUSED",
+      "primitiveId": "da286b372a0e587a",
+      "x": 1136,
+      "y": 412
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VBUS_FUSED",
+      "primitiveId": "85ad6fe8e92b6b02",
+      "x": 1332,
+      "y": 412
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_3V3",
+      "primitiveId": "752cedef0f588caa",
+      "x": 508,
+      "y": 2172
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "SE_3V3",
+      "primitiveId": "16166df74ea53734",
+      "x": 504,
+      "y": 2144
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VCAP",
+      "primitiveId": "6b3f0ddbe681b034",
+      "x": 964,
+      "y": 1976
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VCAP",
+      "primitiveId": "360aea0656b384e4",
+      "x": 1084,
+      "y": 1984
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VCAP",
+      "primitiveId": "c23d1fca1693de17",
+      "x": 1140,
+      "y": 1956
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "VCAP",
+      "primitiveId": "78da80c7e55bd8fc",
+      "x": 1348,
+      "y": 2132
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "5V_PROT",
+      "primitiveId": "d64bb0c88ec9347d",
+      "x": 1512,
+      "y": 432
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "5V_PROT",
+      "primitiveId": "781a31203795c521",
+      "x": 1480,
+      "y": 400
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "5V_PROT",
+      "primitiveId": "0859bcf1b55a4f8e",
+      "x": 1652,
+      "y": 456
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "5V_PROT",
+      "primitiveId": "8386d8822259ac3d",
+      "x": 1712,
+      "y": 396
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "1V5_CAM",
+      "primitiveId": "c7bc1fff4104efc5",
+      "x": 664,
+      "y": 1104
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "1V5_CAM",
+      "primitiveId": "8286d22f6cc3bfd4",
+      "x": 816,
+      "y": 1096
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "1V5_CAM",
+      "primitiveId": "f229a8165b91dcae",
+      "x": 1520,
+      "y": 3192
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "1V5_CAM",
+      "primitiveId": "64c373e6305c2a51",
+      "x": 1052,
+      "y": 3392
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "f28bc3d94cef0db6",
+      "x": 488,
+      "y": 972
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "65e541e87ca52584",
+      "x": 648,
+      "y": 2200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "760b9fafbf6d7cb5",
+      "x": 648,
+      "y": 2828
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "e81df90c8082df70",
+      "x": 680,
+      "y": 3016
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "1cb8f85036ba6f8d",
+      "x": 1120,
+      "y": 3504
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "ef433ff1271e3448",
+      "x": 1480,
+      "y": 3280
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "2V8_CAM",
+      "primitiveId": "a4b0c71bd2372c9d",
+      "x": 1596,
+      "y": 3088
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "56cb85ed6e93dcd9",
+      "x": 1064,
+      "y": 1060
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "50e84f77c19eb38a",
+      "x": 1200,
+      "y": 1032
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "d93dcbfc735c25b8",
+      "x": 1496,
+      "y": 2580
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "3f8f55ab04ec2cbe",
+      "x": 1328,
+      "y": 1864
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "5558adc79193ee8e",
+      "x": 672,
+      "y": 1860
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "598600104b48d2c1",
+      "x": 680,
+      "y": 2768
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "712f7b612561907c",
+      "x": 1312,
+      "y": 2804
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "3e5908e650804ead",
+      "x": 812,
+      "y": 2756
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "621d54f313cd0c78",
+      "x": 1948,
+      "y": 2112
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "6088f6298a7433f2",
+      "x": 1076,
+      "y": 2784
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "00ef213818cc986e",
+      "x": 1840,
+      "y": 2836
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "69edf0cce38b167a",
+      "x": 1568,
+      "y": 1940
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "7b09c22d94c8818c",
+      "x": 452,
+      "y": 1808
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "88225a1d4d182284",
+      "x": 1640,
+      "y": 1792
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "7b12f14babeea392",
+      "x": 1632,
+      "y": 2240
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "69188576a5a62836",
+      "x": 848,
+      "y": 1556
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "cd6aa7133e3510b6",
+      "x": 1076,
+      "y": 1516
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "ab6bb63f50139fa8",
+      "x": 1884,
+      "y": 1968
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "2aeb1dc213b062c0",
+      "x": 1884,
+      "y": 1852
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "a1d599e6b3bbc061",
+      "x": 1436,
+      "y": 892
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "6ea0ac19db7d56b2",
+      "x": 1260,
+      "y": 1372
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "0b8bbf3e147396f3",
+      "x": 776,
+      "y": 2584
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "ea2e4eaf896fe783",
+      "x": 868,
+      "y": 1964
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "343d41396f18b1c5",
+      "x": 904,
+      "y": 1968
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "3196d339d0aa5e90",
+      "x": 1320,
+      "y": 2136
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "f9f7b7e81628709b",
+      "x": 1048,
+      "y": 2780
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "6750594d1934069c",
+      "x": 1052,
+      "y": 756
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "7a1c2e5c496c99ab",
+      "x": 700,
+      "y": 1060
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "3V3",
+      "primitiveId": "799ae35205413119",
+      "x": 700,
+      "y": 1184
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "0b248580955685df",
+      "x": 1436,
+      "y": 612
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "69d852997dc0f29b",
+      "x": 1140,
+      "y": 1060
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "745c8dcb1dbe2799",
+      "x": 848,
+      "y": 884
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "60071a1c0f5cfc80",
+      "x": 512,
+      "y": 612
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "3eeb6507a9b7c1ad",
+      "x": 512,
+      "y": 1052
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "f98fb49eb29885e4",
+      "x": 1316,
+      "y": 1024
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "86066376af56dd17",
+      "x": 528,
+      "y": 924
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "c157a595041b55d7",
+      "x": 1552,
+      "y": 2636
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "9796be8070497489",
+      "x": 1308,
+      "y": 1844
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "124a03fcd9a7f0c8",
+      "x": 776,
+      "y": 1896
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "6334f7b595668810",
+      "x": 776,
+      "y": 2796
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "42e391332883a62b",
+      "x": 1392,
+      "y": 2756
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "49d542500e158f18",
+      "x": 892,
+      "y": 2788
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "101b0bb751e94f75",
+      "x": 1688,
+      "y": 2776
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "fd0336aba1ae3384",
+      "x": 1500,
+      "y": 1736
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "f2f3955333243d29",
+      "x": 236,
+      "y": 2180
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "81a8281104d8eec5",
+      "x": 1948,
+      "y": 2220
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "d302edfe5f86538a",
+      "x": 688,
+      "y": 3304
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "9a403381df8f7105",
+      "x": 828,
+      "y": 1924
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "70e9d73801cfd6ae",
+      "x": 1128,
+      "y": 2784
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "b4a6c99132ced067",
+      "x": 236,
+      "y": 2024
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "6b31f49aaf2e060a",
+      "x": 848,
+      "y": 1176
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "f2ade9dfb6f38d5d",
+      "x": 1648,
+      "y": 2068
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "2f028ad515af83e2",
+      "x": 1964,
+      "y": 2420
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "b647c62a37a22240",
+      "x": 1964,
+      "y": 2364
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "01d7e5407dc99b4b",
+      "x": 2004,
+      "y": 2656
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "51f0e92b31b454ad",
+      "x": 2004,
+      "y": 2540
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "e58d123f248de4c2",
+      "x": 1516,
+      "y": 3304
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "40b044218409b4f8",
+      "x": 1156,
+      "y": 1200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "dc51a55f80c42435",
+      "x": 1156,
+      "y": 648
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "5bdb29e3eda3f597",
+      "x": 764,
+      "y": 1280
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "f3c492ea93dec0dd",
+      "x": 1552,
+      "y": 1044
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "9fd07a464418b48d",
+      "x": 1392,
+      "y": 1200
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "fb3a9d17a7f947a1",
+      "x": 1248,
+      "y": 452
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "9080c47052c14639",
+      "x": 1228,
+      "y": 308
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "299109d3bff3f15d",
+      "x": 896,
+      "y": 3392
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "57e052e5e0064308",
+      "x": 1152,
+      "y": 3452
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "12b5d7918a743fc2",
+      "x": 1396,
+      "y": 3204
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "fb6742da90c8b07c",
+      "x": 808,
+      "y": 3288
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "d815965c62727baa",
+      "x": 1776,
+      "y": 1260
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "5c0a06423523b83c",
+      "x": 1780,
+      "y": 1024
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "00b7d8c83c7da631",
+      "x": 1072,
+      "y": 188
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "6c29df7917c90357",
+      "x": 1136,
+      "y": 188
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "0446a63686505033",
+      "x": 1620,
+      "y": 336
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "30c0a26b838b416c",
+      "x": 1364,
+      "y": 1772
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "5c88d0cbc03a4b8e",
+      "x": 684,
+      "y": 2932
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "eef67d9c4463cae5",
+      "x": 596,
+      "y": 1792
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "ed1f11d98ae2e3a1",
+      "x": 1404,
+      "y": 1516
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "bfab52e53f15317c",
+      "x": 244,
+      "y": 1456
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "d8fe84628fcc4546",
+      "x": 984,
+      "y": 1212
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "f2337096af1028a5",
+      "x": 1220,
+      "y": 1212
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "9b91083657efc18a",
+      "x": 984,
+      "y": 544
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "ffd88df0d27a9563",
+      "x": 1220,
+      "y": 544
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "9ecec632d876f6ad",
+      "x": 592,
+      "y": 880
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "2e5aee4e91ce7d84",
+      "x": 796,
+      "y": 852
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "2d4800d102fcbc38",
+      "x": 1376,
+      "y": 828
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "f58d246f26cbbdd6",
+      "x": 1616,
+      "y": 828
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "6743df8e112599a3",
+      "x": 984,
+      "y": 828
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "5fbe137d1ec793df",
+      "x": 1220,
+      "y": 828
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "4fe27e640b3509cd",
+      "x": 904,
+      "y": 604
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "ff7fbc3f9338b209",
+      "x": 1352,
+      "y": 1372
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "a169b844d765ac52",
+      "x": 704,
+      "y": 2548
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "bf2ed9b7096b018b",
+      "x": 916,
+      "y": 2084
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "d77413ebf06b28da",
+      "x": 1352,
+      "y": 2556
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "db877368d5be5bd7",
+      "x": 1240,
+      "y": 2804
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "1d9f20d02dc11fc7",
+      "x": 1216,
+      "y": 2784
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "40e3e20e94aa5ce6",
+      "x": 1112,
+      "y": 824
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "6824bbf66f126064",
+      "x": 668,
+      "y": 808
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "21ff86b75dc5d109",
+      "x": 732,
+      "y": 1124
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "48a198068c76f072",
+      "x": 393.7,
+      "y": 2121.5
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "5638109b044b87d0",
+      "x": 1840,
+      "y": 2464
+    },
+    {
+      "diameter": 17.8,
+      "holeDiameter": 9.8,
+      "locked": false,
+      "net": "GND",
+      "primitiveId": "14d1984f5603bf5d",
+      "x": 1712,
+      "y": 2364
+    }
+  ]
+}

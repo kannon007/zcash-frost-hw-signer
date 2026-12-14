@@ -1,0 +1,103 @@
+# Deterministic Reproducible Build Recipe — Zcash Shielded FROST 2-of-3 Hardware Signer
+#
+# Reproduces identical Cortex-M33 (`thumbv8m.main-none-eabihf`) release ELF & .bin images
+# for:
+#   - firmware-qemu          (MPS2-AN505 bare-metal verification binary)
+#   - firmware-stm32u5       Route A (STM32U585VIT6 + TROPIC01 SPI Noise_XX, default)
+#   - firmware-stm32u5       Route B (STM32U585VIT6 + OPTIGA Trust M Shielded I2C)
+# and exports all artifacts + SHA256SUMS.txt directly via Docker BuildKit.
+#
+# Usage:
+#   docker build --output type=local,dest=./repro-artifacts -f Dockerfile.reproducible .
+#   cat ./repro-artifacts/SHA256SUMS.txt
+
+FROM rust:1.92.0-slim-bookworm AS builder
+
+# Pin reproducible build metadata and exact toolchain (prevents drift from rust-toolchain.toml)
+ENV RUSTUP_TOOLCHAIN=1.92.0 \
+    SOURCE_DATE_EPOCH=0 \
+    TZ=UTC \
+    LC_ALL=C \
+    LANG=C \
+    CARGO_INCREMENTAL=0 \
+    CARGO_NET_RETRY=10 \
+    RUST_BACKTRACE=0
+
+# Install bare-metal inspection & checksum utilities
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+        ca-certificates \
+        coreutils \
+        binutils-arm-none-eabi && \
+    rm -rf /var/lib/apt/lists/*
+
+# Install Cortex-M33 hard-float target and LLVM tools
+RUN rustup target add thumbv8m.main-none-eabihf --toolchain 1.92.0 && \
+    rustup component add llvm-tools --toolchain 1.92.0
+
+WORKDIR /workspace
+
+# Copy ONLY manifests, lockfiles, linker scripts, configs, and source files explicitly
+# (Never ingests dirty host `target/` directories even without a `.dockerignore`)
+COPY Cargo.toml Cargo.lock rust-toolchain.toml ./
+COPY .cargo ./.cargo
+
+COPY crates/frost-signer-core/Cargo.toml ./crates/frost-signer-core/
+COPY crates/frost-signer-core/src ./crates/frost-signer-core/src
+
+COPY crates/se-sim/Cargo.toml ./crates/se-sim/
+COPY crates/se-sim/src ./crates/se-sim/src
+
+COPY crates/qr-ur-transport/Cargo.toml ./crates/qr-ur-transport/
+COPY crates/qr-ur-transport/src ./crates/qr-ur-transport/src
+
+COPY crates/firmware-qemu/Cargo.toml crates/firmware-qemu/Cargo.lock crates/firmware-qemu/build.rs crates/firmware-qemu/memory.x ./crates/firmware-qemu/
+COPY crates/firmware-qemu/.cargo ./crates/firmware-qemu/.cargo
+COPY crates/firmware-qemu/src ./crates/firmware-qemu/src
+COPY crates/firmware-qemu/test_vectors ./crates/firmware-qemu/test_vectors
+
+COPY crates/firmware-stm32u5/Cargo.toml crates/firmware-stm32u5/Cargo.lock crates/firmware-stm32u5/build.rs crates/firmware-stm32u5/memory.x ./crates/firmware-stm32u5/
+COPY crates/firmware-stm32u5/.cargo ./crates/firmware-stm32u5/.cargo
+COPY crates/firmware-stm32u5/src ./crates/firmware-stm32u5/src
+
+COPY tools/host-coordinator-cli/Cargo.toml ./tools/host-coordinator-cli/
+COPY tools/host-coordinator-cli/src ./tools/host-coordinator-cli/src
+
+# Preserve exact Cortex-M33 linker/size flags from crates/firmware-*/.cargo/config.toml
+# while remapping all build/toolchain paths for bit-for-bit deterministic output
+ENV CARGO_TARGET_THUMBV8M_MAIN_NONE_EABIHF_RUSTFLAGS="-C link-arg=-Tlink.x -C link-arg=--icf=all -C llvm-args=-enable-machine-outliner=always --remap-path-prefix=/workspace=/src --remap-path-prefix=/usr/local/cargo=/cargo --remap-path-prefix=/usr/local/rustup=/rustup"
+
+# 1. Build bare-metal Cortex-M33 QEMU verification binary (standalone excluded workspace)
+RUN cd /workspace/crates/firmware-qemu && \
+    cargo build --locked --release --target thumbv8m.main-none-eabihf
+
+# 2. Build STM32U585VIT6 bare-metal firmware — Route A (TROPIC01 primary, default features)
+RUN cd /workspace/crates/firmware-stm32u5 && \
+    cargo build --locked --release --target thumbv8m.main-none-eabihf && \
+    mkdir -p /out && \
+    cp /workspace/crates/firmware-qemu/target/thumbv8m.main-none-eabihf/release/firmware-qemu /out/firmware-qemu.elf && \
+    cp /workspace/crates/firmware-stm32u5/target/thumbv8m.main-none-eabihf/release/firmware-stm32u5 /out/firmware-stm32u5-tropic01.elf
+
+# 3. Build STM32U585VIT6 bare-metal firmware — Route B (OPTIGA Trust M fallback)
+RUN cd /workspace/crates/firmware-stm32u5 && \
+    cargo build --locked --release --target thumbv8m.main-none-eabihf --no-default-features --features se-optiga && \
+    cp /workspace/crates/firmware-stm32u5/target/thumbv8m.main-none-eabihf/release/firmware-stm32u5 /out/firmware-stm32u5-optiga.elf
+
+# Generate raw .bin flash images, section size tables, and deterministic SHA-256 manifest
+RUN arm-none-eabi-objcopy -O binary /out/firmware-qemu.elf /out/firmware-qemu.bin && \
+    arm-none-eabi-objcopy -O binary /out/firmware-stm32u5-tropic01.elf /out/firmware-stm32u5-tropic01.bin && \
+    arm-none-eabi-objcopy -O binary /out/firmware-stm32u5-optiga.elf /out/firmware-stm32u5-optiga.bin && \
+    arm-none-eabi-size -A /out/firmware-qemu.elf > /out/firmware-qemu.size.txt && \
+    arm-none-eabi-size -A /out/firmware-stm32u5-tropic01.elf > /out/firmware-stm32u5-tropic01.size.txt && \
+    arm-none-eabi-size -A /out/firmware-stm32u5-optiga.elf > /out/firmware-stm32u5-optiga.size.txt && \
+    cd /out && \
+    sha256sum \
+        firmware-qemu.elf \
+        firmware-qemu.bin \
+        firmware-stm32u5-tropic01.elf \
+        firmware-stm32u5-tropic01.bin \
+        firmware-stm32u5-optiga.elf \
+        firmware-stm32u5-optiga.bin > /out/SHA256SUMS.txt
+
+FROM scratch AS export
+COPY --from=builder /out /

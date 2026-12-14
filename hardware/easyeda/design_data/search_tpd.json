@@ -1,0 +1,31 @@
+﻿{
+  "id": "req_71",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-13T08:37:23.4349456Z",
+  "ok": true,
+  "result": {
+    "components": [],
+    "count": 0,
+    "query": "TESTPOINT-SMD_D"
+  },
+  "context": {
+    "projectUuid": "e6f1a900829a891aac572fdc79c13d71aca7e065eeaad4401bf07ebbb165bec9",
+    "projectName": "zcash-frost-hw-signer"
+  },
+  "seq": 48,
+  "seqAbandoned": 11,
+  "abandonedIds": [
+    "req_2",
+    "req_5",
+    "req_9",
+    "req_12",
+    "req_14",
+    "req_27",
+    "req_32",
+    "req_55",
+    "req_57",
+    "req_61",
+    "req_68"
+  ]
+}

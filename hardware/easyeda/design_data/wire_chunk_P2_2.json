@@ -1,0 +1,90 @@
+{
+  "connections": [
+    {
+      "pin": "R4:1",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "R5:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R5:1",
+      "kind": "net_port_bi",
+      "net": "BOOT0"
+    },
+    {
+      "pin": "C8:1",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "C8:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C9:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C9:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C10:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C10:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C11:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C11:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C12:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C12:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C13:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C13:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

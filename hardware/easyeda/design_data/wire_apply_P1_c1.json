@@ -1,0 +1,231 @@
+{
+  "ok": false,
+  "partial": true,
+  "succeeded": [
+    "R1:1",
+    "J1:A1B12",
+    "J1:A4B9"
+  ],
+  "failed": [
+    "R2:1"
+  ],
+  "connections": [
+    {
+      "pin": "R1:1",
+      "net": "USB_CC1",
+      "kind": "net_port_bi",
+      "pinX": 340,
+      "pinY": 700,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 320,
+          "y": 700
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000002492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "c2e7164654337d60",
+      "flagPrimitiveId": "f8894c059b0b4773",
+      "state": "new"
+    },
+    {
+      "pin": "J1:A1B12",
+      "net": "GND",
+      "kind": "gnd",
+      "pinX": 185,
+      "pinY": 675,
+      "selected": {
+        "direction": "left",
+        "offset": 48,
+        "endPoint": {
+          "x": 135,
+          "y": 675
+        },
+        "score": 84.8,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000101.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 78,
+          "score": 1000000607.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000012091.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "d3d7d2f9a12b7db4",
+      "flagPrimitiveId": "d78852fc0d1f86ea",
+      "state": "new"
+    },
+    {
+      "pin": "J1:A4B9",
+      "net": "VBUS_RAW",
+      "kind": "power",
+      "pinX": 185,
+      "pinY": 665,
+      "selected": {
+        "direction": "left",
+        "offset": 120,
+        "endPoint": {
+          "x": 65,
+          "y": 665
+        },
+        "score": 1092,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 12,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 108,
+          "score": 1000000610.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 3000000091.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 108,
+          "score": 3000001110.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "c6ba023a64c1ee9e",
+      "flagPrimitiveId": "e3036948151b70d9",
+      "warning": "落点带痕(score=1092):stub runs through an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "R2:1",
+      "net": "USB_CC2",
+      "kind": "net_port_bi",
+      "pinX": 340,
+      "pinY": 610,
+      "selected": {
+        "direction": "left",
+        "offset": 196,
+        "endPoint": {
+          "x": 145,
+          "y": 610
+        },
+        "score": 599.6,
+        "reasons": [
+          {
+            "cost": 500,
+            "desc": "stub passes through a component bbox"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 19.6,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000001151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000001492.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "error": "schematic.power.connect_pin failed: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (J1): wire segment 0 (340,610)→(145,610) enters component body",
+      "warning": "落点带痕(score=600):stub passes through a component bbox —— 建议挪件腾位后重连",
+      "state": "new"
+    }
+  ]
+}

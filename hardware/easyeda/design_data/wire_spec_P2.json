@@ -1,0 +1,590 @@
+{
+  "connections": [
+    {
+      "pin": "U1:1",
+      "kind": "net_port_bi",
+      "net": "LED_STATUS_G"
+    },
+    {
+      "pin": "U1:2",
+      "kind": "net_port_bi",
+      "net": "LED_TAMPER_R"
+    },
+    {
+      "pin": "U1:3",
+      "kind": "net_port_bi",
+      "net": "CAM_D4"
+    },
+    {
+      "pin": "U1:4",
+      "kind": "net_port_bi",
+      "net": "CAM_D6"
+    },
+    {
+      "pin": "U1:5",
+      "kind": "net_port_bi",
+      "net": "CAM_D7"
+    },
+    {
+      "pin": "U1:6",
+      "kind": "power",
+      "net": "VBAT_RET"
+    },
+    {
+      "pin": "U1:7",
+      "kind": "net_port_bi",
+      "net": "TAMP_IN1"
+    },
+    {
+      "pin": "U1:8",
+      "kind": "net_port_bi",
+      "net": "OSC32_IN"
+    },
+    {
+      "pin": "U1:9",
+      "kind": "net_port_bi",
+      "net": "OSC32_OUT"
+    },
+    {
+      "pin": "U1:10",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:11",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U1:12",
+      "kind": "net_port_bi",
+      "net": "OSC_IN"
+    },
+    {
+      "pin": "U1:13",
+      "kind": "net_port_bi",
+      "net": "OSC_OUT"
+    },
+    {
+      "pin": "U1:14",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "U1:15",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SCL"
+    },
+    {
+      "pin": "U1:16",
+      "kind": "net_port_bi",
+      "net": "SE_I2C_SDA"
+    },
+    {
+      "pin": "U1:17",
+      "kind": "net_port_bi",
+      "net": "SE_OPTIGA_RST_N"
+    },
+    {
+      "pin": "U1:19",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:20",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:21",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "U1:22",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "U1:23",
+      "kind": "net_port_bi",
+      "net": "TAMP_OUT1"
+    },
+    {
+      "pin": "U1:27",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:28",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U1:29",
+      "kind": "net_port_bi",
+      "net": "LCD_CS_N"
+    },
+    {
+      "pin": "U1:30",
+      "kind": "net_port_bi",
+      "net": "LCD_SCK"
+    },
+    {
+      "pin": "U1:32",
+      "kind": "net_port_bi",
+      "net": "LCD_MOSI"
+    },
+    {
+      "pin": "U1:33",
+      "kind": "net_port_bi",
+      "net": "LCD_DC"
+    },
+    {
+      "pin": "U1:34",
+      "kind": "net_port_bi",
+      "net": "LCD_RST_N"
+    },
+    {
+      "pin": "U1:35",
+      "kind": "net_port_bi",
+      "net": "LCD_BL_PWM"
+    },
+    {
+      "pin": "U1:38",
+      "kind": "net_port_bi",
+      "net": "BTN_UP"
+    },
+    {
+      "pin": "U1:39",
+      "kind": "net_port_bi",
+      "net": "BTN_DOWN"
+    },
+    {
+      "pin": "U1:40",
+      "kind": "net_port_bi",
+      "net": "BTN_LEFT"
+    },
+    {
+      "pin": "U1:42",
+      "kind": "net_port_bi",
+      "net": "BTN_RIGHT"
+    },
+    {
+      "pin": "U1:43",
+      "kind": "net_port_bi",
+      "net": "BTN_OK"
+    },
+    {
+      "pin": "U1:46",
+      "kind": "net_port_bi",
+      "net": "SE_PWR_EN_N"
+    },
+    {
+      "pin": "U1:47",
+      "kind": "net_port_bi",
+      "net": "SE_GPO_INT"
+    },
+    {
+      "pin": "U1:48",
+      "kind": "net_port_bi",
+      "net": "VCAP"
+    },
+    {
+      "pin": "U1:49",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:50",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U1:51",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_CS_N"
+    },
+    {
+      "pin": "U1:52",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_SCK"
+    },
+    {
+      "pin": "U1:53",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_MISO"
+    },
+    {
+      "pin": "U1:54",
+      "kind": "net_port_bi",
+      "net": "SE_SPI_MOSI"
+    },
+    {
+      "pin": "U1:55",
+      "kind": "net_port_bi",
+      "net": "CAM_HSYNC"
+    },
+    {
+      "pin": "U1:56",
+      "kind": "net_port_bi",
+      "net": "CAM_PIXCLK"
+    },
+    {
+      "pin": "U1:57",
+      "kind": "net_port_bi",
+      "net": "CAM_RST_N"
+    },
+    {
+      "pin": "U1:58",
+      "kind": "net_port_bi",
+      "net": "CAM_PWDN"
+    },
+    {
+      "pin": "U1:59",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SCL"
+    },
+    {
+      "pin": "U1:60",
+      "kind": "net_port_bi",
+      "net": "CAM_SCCB_SDA"
+    },
+    {
+      "pin": "U1:63",
+      "kind": "net_port_bi",
+      "net": "CAM_D0"
+    },
+    {
+      "pin": "U1:64",
+      "kind": "net_port_bi",
+      "net": "CAM_D1"
+    },
+    {
+      "pin": "U1:65",
+      "kind": "net_port_bi",
+      "net": "CAM_D2"
+    },
+    {
+      "pin": "U1:66",
+      "kind": "net_port_bi",
+      "net": "CAM_D3"
+    },
+    {
+      "pin": "U1:67",
+      "kind": "net_port_bi",
+      "net": "CAM_XCLK"
+    },
+    {
+      "pin": "U1:68",
+      "kind": "net_port_bi",
+      "net": "DBG_UART_TX"
+    },
+    {
+      "pin": "U1:69",
+      "kind": "net_port_bi",
+      "net": "DBG_UART_RX"
+    },
+    {
+      "pin": "U1:72",
+      "kind": "net_port_bi",
+      "net": "SWDIO"
+    },
+    {
+      "pin": "U1:73",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U1:74",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:75",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "U1:76",
+      "kind": "net_port_bi",
+      "net": "SWCLK"
+    },
+    {
+      "pin": "U1:84",
+      "kind": "net_port_bi",
+      "net": "CAM_D5"
+    },
+    {
+      "pin": "U1:89",
+      "kind": "net_port_bi",
+      "net": "SWO"
+    },
+    {
+      "pin": "U1:93",
+      "kind": "net_port_bi",
+      "net": "CAM_VSYNC"
+    },
+    {
+      "pin": "U1:94",
+      "kind": "net_port_bi",
+      "net": "BOOT0"
+    },
+    {
+      "pin": "U1:99",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:100",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "D3:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "D3:3",
+      "kind": "power",
+      "net": "VBAT_RET"
+    },
+    {
+      "pin": "D3:2",
+      "kind": "net_port_bi",
+      "net": "VBAT_CAP_OPT"
+    },
+    {
+      "pin": "FB1:2",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "FB1:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "Y1:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Y1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Y1:1",
+      "kind": "net_port_bi",
+      "net": "OSC_IN"
+    },
+    {
+      "pin": "Y1:3",
+      "kind": "net_port_bi",
+      "net": "OSC_OUT"
+    },
+    {
+      "pin": "Y2:1",
+      "kind": "net_port_bi",
+      "net": "OSC32_IN"
+    },
+    {
+      "pin": "Y2:2",
+      "kind": "net_port_bi",
+      "net": "OSC32_OUT"
+    },
+    {
+      "pin": "R4:2",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "R4:1",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "R5:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R5:1",
+      "kind": "net_port_bi",
+      "net": "BOOT0"
+    },
+    {
+      "pin": "C8:1",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "C8:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C9:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C9:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C10:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C10:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C11:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C11:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C12:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C12:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C13:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C13:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C14:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C14:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C15:1",
+      "kind": "power",
+      "net": "VBAT_RET"
+    },
+    {
+      "pin": "C15:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C16:1",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "C16:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C20:1",
+      "kind": "net_port_bi",
+      "net": "VCAP"
+    },
+    {
+      "pin": "C20:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C21:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "C21:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C24:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C24:1",
+      "kind": "power",
+      "net": "3V3A"
+    },
+    {
+      "pin": "C25:1",
+      "kind": "net_port_bi",
+      "net": "OSC_IN"
+    },
+    {
+      "pin": "C25:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C26:1",
+      "kind": "net_port_bi",
+      "net": "OSC_OUT"
+    },
+    {
+      "pin": "C26:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C27:1",
+      "kind": "net_port_bi",
+      "net": "OSC32_IN"
+    },
+    {
+      "pin": "C27:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C28:1",
+      "kind": "net_port_bi",
+      "net": "OSC32_OUT"
+    },
+    {
+      "pin": "C28:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

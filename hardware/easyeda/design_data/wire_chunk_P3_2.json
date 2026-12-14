@@ -1,0 +1,65 @@
+{
+  "connections": [
+    {
+      "pin": "C22:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "TP_SWDIO:1",
+      "kind": "net_port_bi",
+      "net": "SWDIO"
+    },
+    {
+      "pin": "TP_SWCLK:1",
+      "kind": "net_port_bi",
+      "net": "SWCLK"
+    },
+    {
+      "pin": "TP_SWO:1",
+      "kind": "net_port_bi",
+      "net": "SWO"
+    },
+    {
+      "pin": "TP_NRST:1",
+      "kind": "net_port_bi",
+      "net": "NRST"
+    },
+    {
+      "pin": "TP_UART_TX:1",
+      "kind": "net_port_bi",
+      "net": "DBG_UART_TX"
+    },
+    {
+      "pin": "TP_UART_RX:1",
+      "kind": "net_port_bi",
+      "net": "DBG_UART_RX"
+    },
+    {
+      "pin": "TP_BOOT0:1",
+      "kind": "net_port_bi",
+      "net": "BOOT0"
+    },
+    {
+      "pin": "TP_SWD_3V3:1",
+      "kind": "power",
+      "net": "3V3"
+    },
+    {
+      "pin": "TP_SWD_GND:1",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      90
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

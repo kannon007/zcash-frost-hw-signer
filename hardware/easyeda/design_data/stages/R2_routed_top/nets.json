@@ -1,0 +1,425 @@
+{
+  "count": 73,
+  "nets": [
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 3359.3483778411583,
+      "net": "GND"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 1271.3832060520874,
+      "net": "3V3"
+    },
+    {
+      "color": null,
+      "length": 2353.9438235098733,
+      "net": "CAM_SCCB_SDA"
+    },
+    {
+      "color": null,
+      "length": 2297.8731551346873,
+      "net": "CAM_SCCB_SCL"
+    },
+    {
+      "color": null,
+      "length": 1357.334631460405,
+      "net": "CAM_VSYNC"
+    },
+    {
+      "color": null,
+      "length": 191.99999999999946,
+      "net": "CAM_HSYNC"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 3986.484035994559,
+      "net": "2V8_CAM"
+    },
+    {
+      "color": null,
+      "length": 464.238516480713,
+      "net": "CAM_XCLK_FPC"
+    },
+    {
+      "color": null,
+      "length": 547.7540123943531,
+      "net": "CAM_PIXCLK_FPC"
+    },
+    {
+      "color": null,
+      "length": 1873.1043681981942,
+      "net": "CAM_D3"
+    },
+    {
+      "color": null,
+      "length": 153.29999999999956,
+      "net": "CAM_D2"
+    },
+    {
+      "color": null,
+      "length": 1060.7279596254007,
+      "net": "SWO"
+    },
+    {
+      "color": null,
+      "length": 980.2154048281923,
+      "net": "DBG_UART_RX"
+    },
+    {
+      "color": null,
+      "length": 1289.04395710888,
+      "net": "CAM_XCLK"
+    },
+    {
+      "color": null,
+      "length": 1833.311095679609,
+      "net": "CAM_D0"
+    },
+    {
+      "color": null,
+      "length": 2046.0334943541952,
+      "net": "CAM_RST_N"
+    },
+    {
+      "color": null,
+      "length": 79.5999999999998,
+      "net": "SE_SPI_MISO"
+    },
+    {
+      "color": null,
+      "length": 1356.1401711463782,
+      "net": "SE_GPO_INT"
+    },
+    {
+      "color": null,
+      "length": 601.4598005228443,
+      "net": "BTN_OK"
+    },
+    {
+      "color": null,
+      "length": 388.9662942420107,
+      "net": "BTN_DOWN"
+    },
+    {
+      "color": null,
+      "length": 1236.415421519133,
+      "net": "LCD_BL_PWM"
+    },
+    {
+      "color": null,
+      "length": 81.89999999999998,
+      "net": "LCD_DC"
+    },
+    {
+      "color": null,
+      "length": 1692.819990745877,
+      "net": "LCD_CS_N"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 1350.2071286038458,
+      "net": "3V3A"
+    },
+    {
+      "color": null,
+      "length": 1200.7505038061336,
+      "net": "SE_OPTIGA_RST_N"
+    },
+    {
+      "color": null,
+      "length": 183.00840429253955,
+      "net": "OSC_OUT"
+    },
+    {
+      "color": null,
+      "length": 1139.9065070226357,
+      "net": "OSC32_OUT"
+    },
+    {
+      "color": null,
+      "length": 193.85197635315646,
+      "net": "TAMP_IN1"
+    },
+    {
+      "color": null,
+      "length": 864.608140977378,
+      "net": "CAM_D7"
+    },
+    {
+      "color": null,
+      "length": 1905.4817768059506,
+      "net": "LED_STATUS_G"
+    },
+    {
+      "color": null,
+      "length": 1065.7013298870206,
+      "net": "SE_SPI_SCK"
+    },
+    {
+      "color": null,
+      "length": 1034.407498515395,
+      "net": "LCD_MOSI"
+    },
+    {
+      "color": null,
+      "length": 1458.551615472652,
+      "net": "LCD_RST_N"
+    },
+    {
+      "color": null,
+      "length": 2100.4352734541735,
+      "net": "NRST"
+    },
+    {
+      "color": null,
+      "length": 2081.1893656007883,
+      "net": "BTN_LEFT"
+    },
+    {
+      "color": null,
+      "length": 1749.305702069598,
+      "net": "TAMP_OUT1"
+    },
+    {
+      "color": null,
+      "length": 2285.3892277896516,
+      "net": "LED_TAMPER_R"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 910.5223361190665,
+      "net": "VBAT_RET"
+    },
+    {
+      "color": null,
+      "length": 242.66937969627145,
+      "net": "USB_CC2"
+    },
+    {
+      "color": null,
+      "length": 250.667360934347,
+      "net": "USB_CC1"
+    },
+    {
+      "color": null,
+      "length": 1087.5370786827918,
+      "net": "SE_SPI_MOSI"
+    },
+    {
+      "color": null,
+      "length": 383.06781415363525,
+      "net": "SE_SPI_CS_N"
+    },
+    {
+      "color": null,
+      "length": 1322.8083832768323,
+      "net": "SE_I2C_SDA"
+    },
+    {
+      "color": null,
+      "length": 1530.4417655519183,
+      "net": "SE_I2C_SCL"
+    },
+    {
+      "color": null,
+      "length": 852.0489894243066,
+      "net": "DBG_UART_TX"
+    },
+    {
+      "color": null,
+      "length": 810.5360146940114,
+      "net": "SWCLK"
+    },
+    {
+      "color": null,
+      "length": 902.2286902378421,
+      "net": "CAM_D6"
+    },
+    {
+      "color": null,
+      "length": 1146.571944521892,
+      "net": "OSC32_IN"
+    },
+    {
+      "color": null,
+      "length": 888.9860541875345,
+      "net": "SWDIO"
+    },
+    {
+      "color": null,
+      "length": 998.0719131039041,
+      "net": "CAM_D4"
+    },
+    {
+      "color": null,
+      "length": 1060.1393985524446,
+      "net": "OSC_IN"
+    },
+    {
+      "color": null,
+      "length": 1149.7205591217787,
+      "net": "CAM_PIXCLK"
+    },
+    {
+      "color": null,
+      "length": 1344.6111884891661,
+      "net": "LCD_SCK"
+    },
+    {
+      "color": null,
+      "length": 1342.1523950598958,
+      "net": "SE_PWR_EN_N"
+    },
+    {
+      "color": null,
+      "length": 1401.1362195132313,
+      "net": "CAM_D5"
+    },
+    {
+      "color": null,
+      "length": 1788.128189412727,
+      "net": "BTN_RIGHT"
+    },
+    {
+      "color": null,
+      "length": 1691.1545609425689,
+      "net": "BTN_UP"
+    },
+    {
+      "color": null,
+      "length": 2240.3584171779125,
+      "net": "BOOT0"
+    },
+    {
+      "color": null,
+      "length": 2008.6646201396436,
+      "net": "CAM_PWDN"
+    },
+    {
+      "color": null,
+      "length": 146.82538615564482,
+      "net": "LED_R_A"
+    },
+    {
+      "color": null,
+      "length": 143.73930575255443,
+      "net": "LED_G_A"
+    },
+    {
+      "color": null,
+      "length": 401.990422019174,
+      "net": "LCD_SCK_HDR"
+    },
+    {
+      "color": null,
+      "length": 632.2835151725012,
+      "net": "TAMP_COMMON"
+    },
+    {
+      "color": null,
+      "length": 387.2338874195957,
+      "net": "VBUS_GATE"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 670.9988294454774,
+      "net": "VBUS_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 593.1528529714826,
+      "net": "VBUS_FUSED"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 1276.977931678775,
+      "net": "SE_3V3"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 843.1601595968131,
+      "net": "VCAP"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 1956.0591625109598,
+      "net": "5V_PROT"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 255,
+        "g": 128,
+        "r": 0
+      },
+      "length": 1363.001231702181,
+      "net": "1V5_CAM"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "VBAT_CAP_OPT"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "VBAT_EXT_DNP"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "CAM_D1"
+    }
+  ]
+}

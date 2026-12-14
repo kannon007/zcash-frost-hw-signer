@@ -1,0 +1,27 @@
+[package]
+name = "host-coordinator-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kannon007/zcash-frost-hw-signer"
+description = "Host coordinator CLI demonstrating end-to-end 2-of-3 Zcash Orchard shielded FROST ceremonies over air-gapped animated UR 2.0 QR frames"
+
+[[bin]]
+name = "zcash-frost-coordinator"
+path = "src/main.rs"
+
+[dependencies]
+frost-signer-core = { path = "../../crates/frost-signer-core", default-features = false }
+se-sim = { path = "../../crates/se-sim", default-features = false }
+qr-ur-transport = { path = "../../crates/qr-ur-transport", default-features = false }
+
+pczt = { version = "0.10.0", features = ["std", "orchard", "signer", "io-finalizer", "zcp-builder", "spend-finalizer"] }
+orchard = { version = "0.16.0", features = ["std", "zeroize", "unstable-frost"] }
+zcash_primitives = { version = "0.31.1", features = ["std"] }
+zcash_protocol = { version = "0.11.0", features = ["std"] }
+zcash_note_encryption = { version = "0.5.1" }
+incrementalmerkletree = "0.9"
+rand_chacha = "0.3.1"
+rand_core = "0.6.4"
+rand_chacha_10 = { package = "rand_chacha", version = "0.10" }
+rand_core_10 = { package = "rand_core", version = "0.10.1" }

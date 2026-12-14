@@ -1,0 +1,3 @@
+{
+  "raw": "layout-lint: 28 components (28 with bbox), min-gap 2.54 mm\n  WARN  未判定 93 个非 part 图元(图框 / netflag / netport / 文字)——\n        本命令只判器件本体,**标签之间、标签压器件的重叠不在其中**;\n        跑 `easyeda sch clusters --strict` 才看得到(--include-non-parts 是粗筛,\n        它会把旗和它自己的桩线也算成一处重叠)\n✓ placement gate passed; 0 tight pair(s), 0 off-grid anchor(s), 0 out-of-sheet, zone-check=not-configured sheet-check=checked"
+}

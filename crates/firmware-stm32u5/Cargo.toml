@@ -1,0 +1,51 @@
+[workspace]
+
+[package]
+name = "firmware-stm32u5"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kannon007/zcash-frost-hw-signer"
+description = "STM32U585VIT6 (Cortex-M33 LQFP100) Embassy no_std firmware for Zcash Shielded FROST 2-of-3 Air-Gapped Hardware Signer"
+
+[features]
+default = ["se-tropic01"]
+se-tropic01 = []
+se-optiga = []
+passive-tamper = []
+
+[dependencies]
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+critical-section = "1.2"
+embassy-executor = { version = "0.10", features = ["platform-cortex-m", "executor-thread"] }
+embassy-futures = "0.1"
+embassy-stm32 = { version = "0.6", features = ["stm32u585vi", "time-driver-any", "exti", "unstable-pac"] }
+embassy-time = "0.5"
+embedded-alloc = "0.7"
+embedded-graphics = "0.8"
+embedded-hal = "1.0"
+embedded-hal-async = "1.0"
+heapless = "0.8"
+
+# Real Zcash FROST / PCZT core + pure-Rust optical QR transport (100% no_std)
+frost-signer-core = { path = "../frost-signer-core", default-features = false }
+qr-ur-transport = { path = "../qr-ur-transport", default-features = false }
+
+# Encrypted MCU-to-SE bus channel primitives (Noise_XX / Shielded I2C)
+blake2b_simd = { version = "1.0.5", default-features = false }
+chacha20poly1305 = { version = "0.10.1", default-features = false, features = ["alloc"] }
+hkdf = { version = "0.12.4", default-features = false }
+rand_chacha = { version = "0.3.1", default-features = false }
+rand_core = { version = "0.6.4", default-features = false }
+sha2 = { version = "0.10.8", default-features = false }
+x25519-dalek = { version = "2.0.1", default-features = false, features = ["static_secrets", "zeroize"] }
+zeroize = { version = "1.8.2", default-features = false, features = ["alloc", "derive"] }
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+overflow-checks = false
